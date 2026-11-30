@@ -100,15 +100,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2060516,
-    "summary": "\"Website address\" label is placed too close to the URL field in about:preferences#privacy VPN -> Manage Websites",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-08-04T13:25:05Z",
-    "resolvedAt": "2026-09-01T04:17:19Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2060820,
     "summary": "[META][QA][QA-5543] Built-in VPN summer promo offramp messaging rollout",
     "product": "Firefox",
@@ -286,6 +277,15 @@
     "component": "IP Protection",
     "filedAt": "2026-09-02T21:23:25Z",
     "resolvedAt": "2026-10-20T04:42:35Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2069141,
+    "summary": "Create new network error page for VPN failures when navigating to an inclusion",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-09-03T21:40:08Z",
+    "resolvedAt": "2026-11-30T16:12:42Z"
   },
   {
     "source": "bugzilla",
