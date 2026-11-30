@@ -73,6 +73,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2008180,
+    "summary": "Dialog lacks accessible name (Story topic sections > ••• disclosure > Block dialog)",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-12-31T18:38:11Z",
+    "resolvedAt": "2026-11-29T18:48:49Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2008189,
     "summary": "Dialog not programmatically identified as modal (Recent activity section > ••• disclosure > Delete from History dialog)",
     "product": "Firefox",
@@ -106,15 +115,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-01-22T19:50:53Z",
     "resolvedAt": "2026-09-21T20:04:27Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2016440,
-    "summary": "Stalled out download of trainhop XPI can still cause shutdown hangs / crashes",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-02-12T14:25:45Z",
-    "resolvedAt": "2026-09-01T04:16:13Z"
   },
   {
     "source": "bugzilla",
@@ -448,15 +448,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-07-20T17:46:13Z",
     "resolvedAt": "2026-10-29T03:45:05Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2056347,
-    "summary": "Weather widget [a11y] Missing alternative text",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-07-20T18:01:11Z",
-    "resolvedAt": "2026-09-01T04:16:59Z"
   },
   {
     "source": "bugzilla",
@@ -982,15 +973,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2066527,
-    "summary": "Auto-minimize the newtab widgets section after a short delay",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-25T17:28:25Z",
-    "resolvedAt": "2026-09-01T04:19:02Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066555,
     "summary": "Support Multiple Custom Wallpapers: Strings",
     "product": "Firefox",
@@ -1099,30 +1081,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2066890,
-    "summary": "Newtab's npm run testmc is doing a bundle and probably doesn't need to",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-26T19:12:10Z",
-    "resolvedAt": "2026-09-01T04:19:31Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066891,
     "summary": "Use of \"100%\" value for height and width of CSS element \".top-site-outer .tile .icon-wrapper\" produces BLANK tiles, with NO ICONSe",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-08-26T19:13:38Z",
     "resolvedAt": "2026-09-03T18:27:14Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066897,
-    "summary": "Implement topic navigation strip V1",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-26T19:30:43Z",
-    "resolvedAt": "2026-09-01T04:19:35Z"
   },
   {
     "source": "bugzilla",
@@ -1189,15 +1153,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2067758,
-    "summary": "Remove version 155 train-hop fallback for --panel-background-color in the Nova Top Sites dialog",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-31T14:01:57Z",
-    "resolvedAt": "2026-09-01T04:21:10Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2067812,
     "summary": "Update newtab trainhop documentation to refer to the new 2 week release cadence",
     "product": "Firefox",
@@ -1231,15 +1186,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-08-31T17:58:58Z",
     "resolvedAt": "2026-09-25T09:59:59Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067903,
-    "summary": "Back out newtab bundle during build for beta 156",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-31T19:54:11Z",
-    "resolvedAt": "2026-09-01T15:43:47Z"
   },
   {
     "source": "bugzilla",
