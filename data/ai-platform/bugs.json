@@ -1,6 +1,15 @@
 [
   {
     "source": "bugzilla",
+    "id": 1987878,
+    "summary": "Intermittent toolkit/components/ml/tests/browser/browser_ml_native.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2025-09-10T10:21:20Z",
+    "resolvedAt": "2026-11-30T19:10:09Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2019686,
     "summary": "[Models] Seeing markdown in a Smart Window chat",
     "product": "Core",
@@ -25,15 +34,6 @@
     "component": "Machine Learning: General",
     "filedAt": "2026-04-06T19:06:49Z",
     "resolvedAt": "2026-10-22T20:11:57Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2029729,
-    "summary": "Remove unused security layer components",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-04-06T20:42:34Z",
-    "resolvedAt": "2026-09-01T04:16:20Z"
   },
   {
     "source": "bugzilla",
@@ -70,15 +70,6 @@
     "component": "Machine Learning: General",
     "filedAt": "2026-06-18T14:53:12Z",
     "resolvedAt": "2026-09-08T22:17:21Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2054091,
-    "summary": "Define and agree on PUWYLO contract with FE",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-07-10T14:51:59Z",
-    "resolvedAt": "2026-08-31T19:04:59Z"
   },
   {
     "source": "bugzilla",
@@ -172,30 +163,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2065259,
-    "summary": "PUWYLO returns same pills over long periods of times",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-08-20T19:13:51Z",
-    "resolvedAt": "2026-09-01T21:49:51Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066110,
     "summary": "Design Journey object and storage",
     "product": "Core",
     "component": "Machine Learning: General",
     "filedAt": "2026-08-24T13:17:56Z",
     "resolvedAt": "2026-09-21T14:10:39Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066148,
-    "summary": "[Models] self-QA Smart form fill to identify weak scenarios and areas for prompt tuning",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-08-24T15:38:14Z",
-    "resolvedAt": "2026-08-31T13:07:01Z"
   },
   {
     "source": "bugzilla",
@@ -793,12 +766,30 @@
   },
   {
     "source": "bugzilla",
+    "id": 2093617,
+    "summary": "[Models - Discovery] PDF x SFF approaches",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-16T18:07:00Z",
+    "resolvedAt": "2026-11-30T21:40:45Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2093620,
     "summary": "[Models - Discovery] PDF evaluation dataset",
     "product": "Core",
     "component": "Machine Learning: General",
     "filedAt": "2026-11-16T18:08:34Z",
     "resolvedAt": "2026-11-23T22:36:26Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2093625,
+    "summary": "[Models - Discovery] PDF x SFF implementation based on suggested approach",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-16T18:11:50Z",
+    "resolvedAt": "2026-11-30T17:29:19Z"
   },
   {
     "source": "bugzilla",
@@ -817,6 +808,15 @@
     "component": "Machine Learning: General",
     "filedAt": "2026-11-17T17:38:26Z",
     "resolvedAt": "2026-11-18T03:52:08Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2099265,
+    "summary": "Prototype memories telemetry dashboard",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-30T14:47:25Z",
+    "resolvedAt": "2026-11-30T19:08:52Z"
   },
   {
     "source": "bugzilla",
@@ -1123,15 +1123,6 @@
     "component": "Machine Learning: On Device",
     "filedAt": "2026-08-20T22:29:54Z",
     "resolvedAt": "2026-09-15T15:32:37Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2065689,
-    "summary": "PageExtractor waits for the page to be ready twice during headless extraction",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-08-21T23:04:23Z",
-    "resolvedAt": "2026-09-01T04:18:41Z"
   },
   {
     "source": "bugzilla",
@@ -1765,6 +1756,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2045182,
+    "summary": "Intermittent TV TEST-UNEXPECTED-TIMEOUT | browser/components/aiwindow/ui/test/browser/browser_sidebar_aiwindow.js | application timed out after 740.0 seconds with no output",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-06-05T02:37:44Z",
+    "resolvedAt": "2026-11-30T20:16:03Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2045844,
     "summary": "Replace deprecated startMockOpenAI and stubEngineNetworkBoundaries with MockEngineManager in Smart Window tests",
     "product": "Core",
@@ -1825,15 +1825,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-07-08T17:02:34Z",
     "resolvedAt": "2026-11-04T09:45:45Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2053936,
-    "summary": "Define and implement Pickup Where You Left Off data contract",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-07-09T22:02:44Z",
-    "resolvedAt": "2026-08-31T19:05:07Z"
   },
   {
     "source": "bugzilla",
@@ -2347,15 +2338,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-08-20T18:43:09Z",
     "resolvedAt": "2026-10-12T18:18:09Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2065311,
-    "summary": "Make the starter prompts row scrollable",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-20T21:45:11Z",
-    "resolvedAt": "2026-09-01T04:18:26Z"
   },
   {
     "source": "bugzilla",
@@ -4825,6 +4807,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2095679,
+    "summary": "intermittent XPCOMShutdownFinal shutdown hang after Smart Window browser tests leave closed windows waiting on a model engine",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-20T17:04:36Z",
+    "resolvedAt": "2026-11-30T09:54:07Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2095742,
     "summary": "browser_link_preview.js connects to the real itisatrap.org when run twice in a row",
     "product": "Core",
@@ -4840,6 +4831,33 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-11-23T21:07:24Z",
     "resolvedAt": "2026-11-25T15:44:01Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2097039,
+    "summary": "Intermittent browser/components/genai/tests/browser/browser_chat_page_menus.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-24T13:07:22Z",
+    "resolvedAt": "2026-11-30T21:24:03Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2097594,
+    "summary": "keep Smart Window test stubs out of sinon's default sandbox and move tests that need a model server into ui/test/browser/http",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-25T10:50:41Z",
+    "resolvedAt": "2026-11-30T03:47:05Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2098413,
+    "summary": "Perma browser/components/aiwindow/ui/test/browser/browser_smartwindow_digest_form.js | smartwindow-digest-form / saving / saves the frequency, day and time chosen from the dropdowns - Test timed out | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-27T03:57:42Z",
+    "resolvedAt": "2026-11-30T03:47:08Z"
   },
   {
     "source": "bugzilla",
