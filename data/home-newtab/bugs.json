@@ -10,6 +10,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 1833127,
+    "summary": "[Windows] The icon of the context menu button from the \"Recommended by Pocket\" cards is barely visible if the system's \"High Contrast Mode\" is turned on",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2023-05-15T12:06:51Z",
+    "resolvedAt": "2026-12-01T20:51:50Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1875918,
     "summary": "Intermittent browser/components/newtab/test/xpcshell/test_TelemetryFeed.js | single tracking bug",
     "product": "Firefox",
@@ -19,12 +28,57 @@
   },
   {
     "source": "bugzilla",
+    "id": 1886357,
+    "summary": "No Response When Clicking clickable Empty Boxes in Main Page",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2024-03-20T07:00:35Z",
+    "resolvedAt": "2026-12-01T21:46:51Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1893056,
+    "summary": "Border of Shortcuts select control on the about:newtab page's settings dialog has low color contrast",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2024-04-23T20:41:50Z",
+    "resolvedAt": "2026-12-01T21:53:05Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1909524,
+    "summary": "All 3-dot-menus appear and then immediately fade away on shortcut tiles, after shift+reload on new-tab page",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2024-07-23T18:38:12Z",
+    "resolvedAt": "2026-12-01T21:01:57Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1951701,
+    "summary": "Change default # of lines for Shortcuts descriptions",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-03-04T16:27:59Z",
+    "resolvedAt": "2026-11-30T20:08:41Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1958336,
     "summary": "Intermittent browser/extensions/newtab/test/browser/browser_newtab_towindow.js | single tracking bug",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2025-04-03T16:31:44Z",
     "resolvedAt": "2026-09-21T20:04:06Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1958885,
+    "summary": "Weather widget three dot button disappears at small window width making settings unavailable",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-04-07T14:51:41Z",
+    "resolvedAt": "2026-12-01T20:57:40Z"
   },
   {
     "source": "bugzilla",
@@ -514,6 +568,33 @@
   },
   {
     "source": "bugzilla",
+    "id": 2059299,
+    "summary": "TopSitesFeed.refresh() passes an object where getLinksWithDefaults() expects a boolean isStartup, so screenshot updates are dropped in cached about:home",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-07-30T03:43:53Z",
+    "resolvedAt": "2026-12-01T22:57:27Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2059301,
+    "summary": "applyPostProcessing is dropped by FeatureModel.computeInterestVectors(), so click models lose interest-vector post-processing",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-07-30T03:43:58Z",
+    "resolvedAt": "2026-12-01T22:59:15Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2059304,
+    "summary": "MozNewTabRemoteRendererProtocolParent passes uri.scheme as Error's options argument, truncating the error message",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-07-30T03:44:01Z",
+    "resolvedAt": "2026-12-01T23:01:38Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2059567,
     "summary": "Exclude religious imagery from picture of the day widget",
     "product": "Firefox",
@@ -538,6 +619,15 @@
     "component": "New Tab Page",
     "filedAt": "2026-07-31T20:06:26Z",
     "resolvedAt": "2026-10-10T08:49:31Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2059885,
+    "summary": "Clicking the context menu of the 4th and 6th topsite is wrong alignment",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-07-31T23:22:44Z",
+    "resolvedAt": "2026-12-01T23:04:12Z"
   },
   {
     "source": "bugzilla",
@@ -781,15 +871,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-08-14T16:21:31Z",
     "resolvedAt": "2026-09-05T21:00:34Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2063708,
-    "summary": "Remove version 154 train-hop shim for TOP_SITES_MAX_ROWS in newtab",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-14T19:30:35Z",
-    "resolvedAt": "2026-09-02T08:50:33Z"
   },
   {
     "source": "bugzilla",
@@ -3196,6 +3277,24 @@
   },
   {
     "source": "bugzilla",
+    "id": 2090232,
+    "summary": "[Horoscopes] Zodiac sign selection menu is not fully visible (clipped) in medium widget view",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-06T17:17:21Z",
+    "resolvedAt": "2026-11-30T22:46:11Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2090234,
+    "summary": "[Horoscopes] Zodiac sign selection menu is not dismissable without selecting a value",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-06T17:19:42Z",
+    "resolvedAt": "2026-12-01T22:14:09Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2090242,
     "summary": "[Solitaire] Add static initial \"play now\" landing screen",
     "product": "Firefox",
@@ -3385,12 +3484,30 @@
   },
   {
     "source": "bugzilla",
+    "id": 2093750,
+    "summary": "[Horoscopes] Clicking on \"More on Yahoo\" does not emit a read_more_click event",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-16T21:58:12Z",
+    "resolvedAt": "2026-11-30T22:45:54Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2093769,
     "summary": "Framed New Tab widgets record load_timeout on preloaded tabs before they're shown",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-11-16T22:46:50Z",
     "resolvedAt": "2026-11-23T18:58:46Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2093771,
+    "summary": "The child frame should emit events from channel: horoscopes_widget",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-16T22:50:39Z",
+    "resolvedAt": "2026-12-01T22:16:01Z"
   },
   {
     "source": "bugzilla",
@@ -3457,6 +3574,51 @@
   },
   {
     "source": "bugzilla",
+    "id": 2094944,
+    "summary": "Horoscope widget should default to show the sign that corresponds to today's date",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-19T03:55:16Z",
+    "resolvedAt": "2026-12-01T22:17:28Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2094947,
+    "summary": "Add ellipsis for truncated text in Horoscopes Medium-size widget",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-19T04:05:52Z",
+    "resolvedAt": "2026-12-01T22:19:13Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2094953,
+    "summary": "remove \"Close\" button in Solitaire widget",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-19T04:22:50Z",
+    "resolvedAt": "2026-12-01T17:10:31Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2095459,
+    "summary": "Travel widget hotel specific Hotels search gives error on Kayak redirect",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-20T07:50:38Z",
+    "resolvedAt": "2026-12-01T17:22:04Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2095557,
+    "summary": "[macOS][Voiceover] Travel widget options are read and focused twice when selected by browsing via VO",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-20T13:28:27Z",
+    "resolvedAt": "2026-12-01T17:22:13Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2095634,
     "summary": "Travel widget returns to medium size when the user sets all widgets to medium while exploring",
     "product": "Firefox",
@@ -3490,5 +3652,50 @@
     "component": "New Tab Page",
     "filedAt": "2026-11-24T21:27:59Z",
     "resolvedAt": "2026-11-26T04:01:36Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2097931,
+    "summary": "Remove unifiedAds checks in PlacesFeed",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-26T02:27:36Z",
+    "resolvedAt": "2026-12-01T12:44:40Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2097934,
+    "summary": "Remove unifiedAds checks in TelemetryFeed",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-26T02:43:11Z",
+    "resolvedAt": "2026-12-01T12:44:43Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2098772,
+    "summary": "Remove the --popup-* fallback shims for the --dialog-* tokens in New Tab dialog styles",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-27T21:22:36Z",
+    "resolvedAt": "2026-11-30T19:18:29Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2098777,
+    "summary": "Remove the requestSpocAds fallback shim from DiscoveryStreamFeed",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-27T21:24:22Z",
+    "resolvedAt": "2026-11-30T19:18:32Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2099377,
+    "summary": "Record which control in a framed widget opened a new page",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-30T18:25:46Z",
+    "resolvedAt": "2026-12-01T09:13:43Z"
   }
 ]
