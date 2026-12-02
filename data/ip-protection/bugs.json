@@ -145,15 +145,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2066792,
-    "summary": "[Nova] Excessive bottom spacing inside warning banner when title wraps to two lines",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-08-26T13:32:32Z",
-    "resolvedAt": "2026-09-02T08:51:56Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066802,
     "summary": "Expand the ExceptionsManager to handle Inclusions",
     "product": "Firefox",
@@ -244,15 +235,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2068547,
-    "summary": "VPN location list fails to update dynamically after default browser change without a browser restart",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-09-02T11:34:49Z",
-    "resolvedAt": "2026-09-02T21:40:14Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2068550,
     "summary": "Not all Fetch() throws map to a NetworkError",
     "product": "Firefox",
@@ -304,6 +286,15 @@
     "component": "IP Protection",
     "filedAt": "2026-09-07T12:51:14Z",
     "resolvedAt": "2026-09-22T13:57:10Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2070173,
+    "summary": "Incorrect VPN \"No internet connection\" error panel displayed instead of \"Couldn't connect to VPN\" when using an invalid Guardian endpoint",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-09-08T12:41:40Z",
+    "resolvedAt": "2026-11-30T19:10:17Z"
   },
   {
     "source": "bugzilla",
@@ -1078,5 +1069,32 @@
     "component": "IP Protection",
     "filedAt": "2026-11-17T18:31:04Z",
     "resolvedAt": "2026-11-21T09:48:47Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2094783,
+    "summary": "Fix panel items shown when a catastrophic error occurs",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-11-18T19:36:04Z",
+    "resolvedAt": "2026-12-01T21:39:09Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2095292,
+    "summary": "When trying again from an inclusion, start in inclusions mode, not default mode",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-11-19T21:38:37Z",
+    "resolvedAt": "2026-12-01T18:47:42Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2095293,
+    "summary": "Open the panel to the retrying state after clicking Try Again on a vpn failure net error page",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-11-19T21:41:11Z",
+    "resolvedAt": "2026-12-01T21:39:14Z"
   }
 ]
