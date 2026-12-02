@@ -91,15 +91,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2062292,
-    "summary": "Write new memories usage evaluation scripts",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-08-10T15:04:41Z",
-    "resolvedAt": "2026-09-03T16:15:22Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2063636,
     "summary": "Create curated memories generation dataset",
     "product": "Core",
@@ -118,15 +109,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2063646,
-    "summary": "Create curated memories usage dataset",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-08-14T15:59:56Z",
-    "resolvedAt": "2026-09-02T16:03:27Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2063647,
     "summary": "Review and revamp the synthetic memories usage dataset",
     "product": "Core",
@@ -142,15 +124,6 @@
     "component": "Machine Learning: General",
     "filedAt": "2026-08-17T15:32:58Z",
     "resolvedAt": "2026-09-15T04:36:06Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2064508,
-    "summary": "AITab Evals - Validate path with OpenGraph images, page favicons and other page Metadata",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-08-18T19:55:58Z",
-    "resolvedAt": "2026-09-02T08:50:44Z"
   },
   {
     "source": "bugzilla",
@@ -181,15 +154,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2066538,
-    "summary": "SmartWindow BYOE routes some requests with pinned models to set custom endpoint",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-08-25T17:53:47Z",
-    "resolvedAt": "2026-09-02T08:51:44Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066808,
     "summary": "Permanently disable smart window on ESR153",
     "product": "Core",
@@ -205,15 +169,6 @@
     "component": "Machine Learning: General",
     "filedAt": "2026-08-26T19:37:25Z",
     "resolvedAt": "2026-09-16T19:19:20Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067986,
-    "summary": "Perma ml-security-perf |  FileNotFoundError: /opt/worker/tasks/cltbld/fetches/mochitest/browser/toolkit/components/ml/tests/browser/browser_ml_security_perf.js",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-09-01T07:12:21Z",
-    "resolvedAt": "2026-09-02T08:53:11Z"
   },
   {
     "source": "bugzilla",
@@ -685,6 +640,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2089715,
+    "summary": "intermittent browser/components/aiwindow/models/tests/browser/browser_JourneyManager.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-05T18:19:17Z",
+    "resolvedAt": "2026-12-01T18:47:33Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2090794,
     "summary": "Perma browser/components/aiwindow/models/tests/browser/browser_aitab.js | test_modification_keeps_links_from_earlier_turns - The stored exchange holds no URL tokens. - false == true",
     "product": "Core",
@@ -766,6 +730,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2093565,
+    "summary": "[models] allow model to call searchTheWeb 3 times beofre returning; dont call search_handoff",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-16T17:31:16Z",
+    "resolvedAt": "2026-12-02T04:07:09Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2093617,
     "summary": "[Models - Discovery] PDF x SFF approaches",
     "product": "Core",
@@ -817,6 +790,15 @@
     "component": "Machine Learning: General",
     "filedAt": "2026-11-30T14:47:25Z",
     "resolvedAt": "2026-11-30T19:08:52Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2099394,
+    "summary": "Allow Smart Pages (AI Tab) generation prompts to include the user's locale",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-30T19:21:06Z",
+    "resolvedAt": "2026-12-01T04:18:19Z"
   },
   {
     "source": "bugzilla",
@@ -964,15 +946,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2051973,
-    "summary": "Vendor an enable the Metal GGML backend",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-07-01T16:24:26Z",
-    "resolvedAt": "2026-09-02T21:27:08Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2054218,
     "summary": "Add support for PageExtractor in an initial check-in of ml-driver",
     "product": "Core",
@@ -1015,15 +988,6 @@
     "component": "Machine Learning: On Device",
     "filedAt": "2026-07-29T01:01:54Z",
     "resolvedAt": "2026-09-25T21:51:10Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2059534,
-    "summary": "Autofill spawns an unlimted number of ONNX workers when invoked",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-07-30T18:33:59Z",
-    "resolvedAt": "2026-09-03T16:23:28Z"
   },
   {
     "source": "bugzilla",
@@ -1123,15 +1087,6 @@
     "component": "Machine Learning: On Device",
     "filedAt": "2026-08-20T22:29:54Z",
     "resolvedAt": "2026-09-15T15:32:37Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066218,
-    "summary": "Update models, add smoke tests for ML Form Autofill",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-08-24T19:59:16Z",
-    "resolvedAt": "2026-09-03T04:23:28Z"
   },
   {
     "source": "bugzilla",
@@ -1774,15 +1729,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2048916,
-    "summary": "The AI logging Completed Steps text is not visible on Hover with High Contrast enabled",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-06-19T11:26:51Z",
-    "resolvedAt": "2026-09-03T04:23:00Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2050421,
     "summary": "[Nova] Summarize button in the Chatbot sidebar panel does not match the Nova Figma design",
     "product": "Core",
@@ -1972,15 +1918,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2059870,
-    "summary": "Smart Form Fill: determine a max fields cap and concurrency limit when generating values",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-07-31T21:14:06Z",
-    "resolvedAt": "2026-09-03T09:15:21Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2060584,
     "summary": "[Monitor Agent][FE] Add Telemetry for /command after V0",
     "product": "Core",
@@ -2059,24 +1996,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-08-06T01:56:55Z",
     "resolvedAt": "2026-09-05T21:00:22Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2061358,
-    "summary": "Smart Form Fill: Apply styling to tab context dialog",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-06T16:23:15Z",
-    "resolvedAt": "2026-09-02T21:27:37Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2061361,
-    "summary": "Smart Form Fill: Apply styling to form fill review and completion dialog",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-06T16:35:00Z",
-    "resolvedAt": "2026-09-03T22:08:09Z"
   },
   {
     "source": "bugzilla",
@@ -2242,15 +2161,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2064101,
-    "summary": "[Models] Identify various types of contextual inputs for SFF",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-17T15:37:51Z",
-    "resolvedAt": "2026-09-03T21:02:09Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2064128,
     "summary": "Show the Memories Applied button for PUWYLO responses",
     "product": "Core",
@@ -2296,39 +2206,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2064739,
-    "summary": "Add dismiss action to PUWYLO resume pills",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-19T15:16:48Z",
-    "resolvedAt": "2026-09-03T09:15:31Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2064902,
-    "summary": "register about: for aitab pages with actors and appears in history",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-19T20:27:41Z",
-    "resolvedAt": "2026-09-02T08:50:51Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2064907,
     "summary": "Smart Form Fill: update form fill process to determine success more accurately",
     "product": "Core",
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-08-19T20:40:10Z",
     "resolvedAt": "2026-09-05T21:00:53Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2064927,
-    "summary": "AITab - SPIKE: explore CSS approach for implementing Flare styles in AITab component context",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-19T21:45:54Z",
-    "resolvedAt": "2026-09-02T22:10:19Z"
   },
   {
     "source": "bugzilla",
@@ -2350,15 +2233,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2065639,
-    "summary": "Show 3 resume-activity pills from an undismissed candidate pool",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-21T19:50:09Z",
-    "resolvedAt": "2026-09-03T09:15:37Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066287,
     "summary": "AITab - hydrate about:aitab page with AITab JSON data",
     "product": "Core",
@@ -2374,24 +2248,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-08-25T15:24:14Z",
     "resolvedAt": "2026-09-24T04:56:29Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066576,
-    "summary": "[Monitor Agent] [FE] The Dot indicator",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-25T19:05:05Z",
-    "resolvedAt": "2026-09-02T21:36:33Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066894,
-    "summary": "smart window toggle / switcher disappears when updating from 153 with vertical tabs enabled until next restart",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-26T19:18:14Z",
-    "resolvedAt": "2026-09-03T16:32:01Z"
   },
   {
     "source": "bugzilla",
@@ -2455,15 +2311,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-08-31T15:48:12Z",
     "resolvedAt": "2026-09-10T04:46:14Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067823,
-    "summary": "[Monitor Agent] [FE] Monitor time default to user's current half hour",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-31T16:10:12Z",
-    "resolvedAt": "2026-09-02T08:52:54Z"
   },
   {
     "source": "bugzilla",
@@ -2575,15 +2422,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2068106,
-    "summary": "The Organize tabs menu does not work when moved to the Overflow panel",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-01T14:06:50Z",
-    "resolvedAt": "2026-09-02T08:53:22Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2068173,
     "summary": "Smart Form Fill: apply tigher rules for SFF autocomplete provider",
     "product": "Core",
@@ -2674,15 +2512,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2068789,
-    "summary": "Intermittent TV TEST-UNEXPECTED-TIMEOUT | browser/components/aiwindow/ui/test/browser/browser_smartwindow_smartformfill_autocomplete.js | application timed out after 740.0 seconds with no output",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-02T23:02:45Z",
-    "resolvedAt": "2026-09-02T23:22:22Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2068995,
     "summary": "The Organize tabs menu is misplaced inside the Overflow panel",
     "product": "Core",
@@ -2743,6 +2572,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-03T21:17:38Z",
     "resolvedAt": "2026-10-16T04:31:03Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2069130,
+    "summary": "AITab security - AITab tool call refusal based on security properties",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-09-03T21:20:25Z",
+    "resolvedAt": "2026-12-02T04:06:21Z"
   },
   {
     "source": "bugzilla",
@@ -3808,6 +3646,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2081211,
+    "summary": "The Manage Memories panel opens on top of the Pick up Tabs panel when memories are used for the first time",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-10-13T11:47:52Z",
+    "resolvedAt": "2026-12-01T09:13:12Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2081214,
     "summary": "The Hide for now button has no pressed state with High contrast enabled",
     "product": "Core",
@@ -4474,6 +4321,24 @@
   },
   {
     "source": "bugzilla",
+    "id": 2088307,
+    "summary": "AITab [FE] - Text block image integration",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-03T01:46:59Z",
+    "resolvedAt": "2026-12-02T04:06:46Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2088721,
+    "summary": "AITab [FE] - re-opening a chat conversation that generated a Smart Page still shows response card",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-04T00:18:50Z",
+    "resolvedAt": "2026-12-01T21:38:59Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2088877,
     "summary": "Perma browser/components/aiwindow/models/tests/browser/browser_prompt_loader_chat_system_prompt.js | test_buildChatSystemPrompt_uses_manifest_order - # Pages (generate_page) appears in manifest order - -1 > 9562 when Gecko 161 merges to beta on 2026-11-05",
     "product": "Core",
@@ -4489,6 +4354,24 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-11-04T17:39:44Z",
     "resolvedAt": "2026-11-11T21:51:32Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2089080,
+    "summary": "AITab [FE] - Table block image integration",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-04T19:21:48Z",
+    "resolvedAt": "2026-12-02T04:06:49Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2089089,
+    "summary": "AITab [FE] - Timeline component image integration",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-04T19:38:55Z",
+    "resolvedAt": "2026-12-02T04:06:51Z"
   },
   {
     "source": "bugzilla",
@@ -4753,6 +4636,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2092761,
+    "summary": "Create delete confirmation card and modal",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-13T23:24:48Z",
+    "resolvedAt": "2026-12-02T04:07:06Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2093273,
     "summary": "The Auto model is displayed when selecting Qwen from the Single page Onboarding model",
     "product": "Core",
@@ -4825,6 +4717,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2096659,
+    "summary": "Clean up Smart Window Tasks strings and the Tasks panel footer",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-23T20:46:37Z",
+    "resolvedAt": "2026-12-02T04:07:53Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2096669,
     "summary": "split large Smart Window modules and clean up test prompt fixtures and manifest prefs for aiwindow AGENTS.md",
     "product": "Core",
@@ -4861,6 +4762,24 @@
   },
   {
     "source": "bugzilla",
+    "id": 2099046,
+    "summary": "set the Smart Window test endpoint in the mochitest profile, make MockEngineManager cleanup order-proof, and scope session state so tests need no reset hooks",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-29T18:28:02Z",
+    "resolvedAt": "2026-12-01T12:45:02Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2099537,
+    "summary": "follow-up suggestions don't show after a Smart Window chat reply",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-01T07:17:42Z",
+    "resolvedAt": "2026-12-02T04:08:52Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2062747,
     "summary": "Open tab count is wrong and excludes other Firefox windows",
     "product": "Core",
@@ -4876,15 +4795,6 @@
     "component": "Machine Learning: Models",
     "filedAt": "2026-08-18T18:46:46Z",
     "resolvedAt": "2026-11-03T04:13:47Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2065298,
-    "summary": "Allow configuring maxRetries in OpenAI client via openaiEngine",
-    "product": "Core",
-    "component": "Machine Learning: Models",
-    "filedAt": "2026-08-20T20:58:37Z",
-    "resolvedAt": "2026-09-03T22:08:19Z"
   },
   {
     "source": "bugzilla",
@@ -5011,5 +4921,14 @@
     "component": "Machine Learning: Models",
     "filedAt": "2026-11-16T21:37:16Z",
     "resolvedAt": "2026-11-24T04:59:06Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2099171,
+    "summary": "Bridge gaps in generic prompt",
+    "product": "Core",
+    "component": "Machine Learning: Models",
+    "filedAt": "2026-11-30T11:25:15Z",
+    "resolvedAt": "2026-12-01T15:35:37Z"
   }
 ]
