@@ -19,15 +19,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2034669,
-    "summary": "Give a grace period after waking from sleep before enforcing compulsory restart",
-    "product": "Toolkit",
-    "component": "Application Update",
-    "filedAt": "2026-04-24T00:36:20Z",
-    "resolvedAt": "2026-09-03T22:07:48Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2043122,
     "summary": "Handle zucchini bad_alloc failures in the updater via C++ exceptions (SERVICE_STILL_APPLYING_ON_FAILURE) to avoid hard crashes on all platforms",
     "product": "Toolkit",
@@ -61,15 +52,6 @@
     "component": "Application Update",
     "filedAt": "2026-08-17T15:59:08Z",
     "resolvedAt": "2026-10-27T21:32:10Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066420,
-    "summary": "update.status_error_code_*_startup has recorded no updater error code since bug 1928229",
-    "product": "Toolkit",
-    "component": "Application Update",
-    "filedAt": "2026-08-25T12:25:35Z",
-    "resolvedAt": "2026-09-02T08:51:22Z"
   },
   {
     "source": "bugzilla",
@@ -178,6 +160,15 @@
     "component": "Application Update",
     "filedAt": "2026-10-30T23:02:04Z",
     "resolvedAt": "2026-11-23T09:03:23Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2088984,
+    "summary": "Use moz-src for the timermanager module",
+    "product": "Toolkit",
+    "component": "Application Update",
+    "filedAt": "2026-11-04T16:02:30Z",
+    "resolvedAt": "2026-12-01T04:16:50Z"
   },
   {
     "source": "bugzilla",
