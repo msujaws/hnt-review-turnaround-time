@@ -1,6 +1,15 @@
 [
   {
     "source": "bugzilla",
+    "id": 1667240,
+    "summary": "Intermittent toolkit/components/passwordmgr/test/browser/browser_autocomplete_import.js | Test timed out | Found a tab after previous test timed out: https://example.com/browser/toolkit/components/passwordmgr/test/browser/form_basic.html",
+    "product": "Toolkit",
+    "component": "Password Manager",
+    "filedAt": "2020-09-24T21:58:58Z",
+    "resolvedAt": "2026-12-01T04:16:20Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1883561,
     "summary": "Intermittent TV toolkit/components/passwordmgr/test/browser/browser_proxyAuth_prompt.js | single tracking bug",
     "product": "Toolkit",
@@ -52,24 +61,6 @@
     "component": "Password Manager",
     "filedAt": "2026-07-19T21:30:52Z",
     "resolvedAt": "2026-11-25T04:03:01Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2065079,
-    "summary": "Firefox 154.0 nags for primary password when started, but this cannot be disabled, even via 'about:config' and setting 'identity.fxaccounts' to 'false'",
-    "product": "Toolkit",
-    "component": "Password Manager",
-    "filedAt": "2026-08-20T10:23:29Z",
-    "resolvedAt": "2026-09-02T16:28:45Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2065441,
-    "summary": "Match logins before encrypting them",
-    "product": "Toolkit",
-    "component": "Password Manager",
-    "filedAt": "2026-08-21T11:06:23Z",
-    "resolvedAt": "2026-09-02T16:29:00Z"
   },
   {
     "source": "bugzilla",
@@ -331,5 +322,23 @@
     "component": "Password Manager",
     "filedAt": "2026-11-24T13:38:47Z",
     "resolvedAt": "2026-11-25T21:14:29Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2097924,
+    "summary": "Remove or update metrics expiring at the end of Firefox 164 (2027-01-07): pwmgr.doorhanger_submitted_*",
+    "product": "Toolkit",
+    "component": "Password Manager",
+    "filedAt": "2026-11-26T02:24:23Z",
+    "resolvedAt": "2026-12-01T16:10:58Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2098636,
+    "summary": "Login storage migration aborts with \"can't access property \"length\", cipherText is null\"",
+    "product": "Toolkit",
+    "component": "Password Manager",
+    "filedAt": "2026-11-27T16:00:46Z",
+    "resolvedAt": "2026-12-01T18:47:54Z"
   }
 ]
