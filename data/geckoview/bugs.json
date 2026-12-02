@@ -478,51 +478,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2067164,
-    "summary": "Improve JavaCallbackDelegate Crash Stacks",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-08-27T14:02:43Z",
-    "resolvedAt": "2026-09-02T08:52:12Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067260,
-    "summary": "[UI] Have the user autofocus into the signature field",
-    "product": "GeckoView",
-    "component": "PDF Viewer",
-    "filedAt": "2026-08-27T19:02:29Z",
-    "resolvedAt": "2026-09-02T08:52:17Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067261,
-    "summary": "[UI] In tablet mode, the signature box anchors to the top toolbar",
-    "product": "GeckoView",
-    "component": "PDF Viewer",
-    "filedAt": "2026-08-27T19:05:42Z",
-    "resolvedAt": "2026-09-02T21:37:19Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067263,
-    "summary": "[UI] Adjust \"Add a signature\" to Headline 7",
-    "product": "GeckoView",
-    "component": "PDF Viewer",
-    "filedAt": "2026-08-27T19:07:52Z",
-    "resolvedAt": "2026-09-02T08:52:21Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067339,
-    "summary": "Call DateFormat.is24HourFormat on non-UI/non-Gecko thread",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-08-28T05:26:35Z",
-    "resolvedAt": "2026-09-03T16:32:20Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2067617,
     "summary": "Forward shift+arrow selection intermittently reaches the Java InputConnection editable as a collapsed caret",
     "product": "GeckoView",
