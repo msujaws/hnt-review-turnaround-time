@@ -37,15 +37,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2061701,
-    "summary": "[Nova] Top right corner and right border of .browserContainer overlooked on maximized mode when sidebar on right and hidden",
-    "product": "Firefox",
-    "component": "Theme",
-    "filedAt": "2026-08-07T13:31:38Z",
-    "resolvedAt": "2026-09-02T08:50:20Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2063281,
     "summary": "Let content alert, confirm, and prompt dialogs use content's preferred color scheme",
     "product": "Firefox",
@@ -82,15 +73,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2068136,
-    "summary": "[Nova] Sidebar icons have become low contrast with some themes and are inconsistent with toolbar icons",
-    "product": "Firefox",
-    "component": "Theme",
-    "filedAt": "2026-09-01T15:28:05Z",
-    "resolvedAt": "2026-09-02T08:53:26Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2068635,
     "summary": "[Nova][HCM] \"Sign in to sync\" promo card is not visible when switching between Light/Dark mode with HCM themes",
     "product": "Firefox",
@@ -106,6 +88,15 @@
     "component": "Theme",
     "filedAt": "2026-09-03T18:52:10Z",
     "resolvedAt": "2026-09-07T21:13:40Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2069452,
+    "summary": "Defects in high contrast mode (HCM)",
+    "product": "Firefox",
+    "component": "Theme",
+    "filedAt": "2026-09-04T17:16:25Z",
+    "resolvedAt": "2026-12-02T04:06:24Z"
   },
   {
     "source": "bugzilla",
@@ -430,5 +421,14 @@
     "component": "Theme",
     "filedAt": "2026-11-26T09:33:12Z",
     "resolvedAt": "2026-11-26T19:37:31Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2098422,
+    "summary": "New Window (Ctrl+N) from a Private Browsing Window creates a window with dark-mode theme regardless of settings",
+    "product": "Firefox",
+    "component": "Theme",
+    "filedAt": "2026-11-27T05:13:52Z",
+    "resolvedAt": "2026-11-30T21:24:19Z"
   }
 ]
