@@ -263,7 +263,7 @@
   {
     "source": "bugzilla",
     "id": 2069141,
-    "summary": "Create new network error page for VPN failures when navigating to an inclusion",
+    "summary": "[meta] Create new network error page for VPN failures when navigating to an inclusion",
     "product": "Firefox",
     "component": "IP Protection",
     "filedAt": "2026-09-03T21:40:08Z",
@@ -1000,6 +1000,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2091469,
+    "summary": "Update status box and rule applied view in the VPN panel",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-11-10T16:32:38Z",
+    "resolvedAt": "2026-12-02T04:07:03Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2091550,
     "summary": "Use generic error for VPN_UNAVAILABLE",
     "product": "Firefox",
@@ -1072,12 +1081,30 @@
   },
   {
     "source": "bugzilla",
+    "id": 2094739,
+    "summary": "Restore Defaults stays enabled in Customize mode when IP Protection is enabled but unavailable",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-11-18T18:14:52Z",
+    "resolvedAt": "2026-12-02T19:49:25Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2094783,
     "summary": "Fix panel items shown when a catastrophic error occurs",
     "product": "Firefox",
     "component": "IP Protection",
     "filedAt": "2026-11-18T19:36:04Z",
     "resolvedAt": "2026-12-01T21:39:09Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2095290,
+    "summary": "Update new network error page and error states to final copy",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-11-19T21:36:46Z",
+    "resolvedAt": "2026-12-02T19:00:51Z"
   },
   {
     "source": "bugzilla",
@@ -1096,5 +1123,23 @@
     "component": "IP Protection",
     "filedAt": "2026-11-19T21:41:11Z",
     "resolvedAt": "2026-12-01T21:39:14Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2099368,
+    "summary": "Land strings for holiday promo offramp CFR",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-11-30T18:03:24Z",
+    "resolvedAt": "2026-12-02T19:01:29Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2100512,
+    "summary": "UI inconsistencies between Firefox Nightly and Figma specifications in the VPN panel loading state",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-12-02T15:15:31Z",
+    "resolvedAt": "2026-12-03T04:22:00Z"
   }
 ]
