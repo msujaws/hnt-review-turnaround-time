@@ -334,11 +334,29 @@
   },
   {
     "source": "bugzilla",
+    "id": 2098626,
+    "summary": "Password manager fails on every access when logins.json is valid JSON with an unexpected structure",
+    "product": "Toolkit",
+    "component": "Password Manager",
+    "filedAt": "2026-11-27T15:35:15Z",
+    "resolvedAt": "2026-12-02T16:12:02Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2098636,
     "summary": "Login storage migration aborts with \"can't access property \"length\", cipherText is null\"",
     "product": "Toolkit",
     "component": "Password Manager",
     "filedAt": "2026-11-27T16:00:46Z",
     "resolvedAt": "2026-12-01T18:47:54Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2100409,
+    "summary": "Login storage migration telemetry records raw login GUIDs in error messages for logins from Sync",
+    "product": "Toolkit",
+    "component": "Password Manager",
+    "filedAt": "2026-12-02T13:02:44Z",
+    "resolvedAt": "2026-12-02T19:01:52Z"
   }
 ]
