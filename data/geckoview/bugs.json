@@ -280,15 +280,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2051026,
-    "summary": "Problem with opening a local pdf file with FF 151 for Android 9",
-    "product": "GeckoView",
-    "component": "PDF Viewer",
-    "filedAt": "2026-06-27T10:39:38Z",
-    "resolvedAt": "2026-09-04T09:24:40Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2053907,
     "summary": "[2] Add a new GeckoView API endpoint for full page screenshots",
     "product": "GeckoView",
@@ -484,15 +475,6 @@
     "component": "IME",
     "filedAt": "2026-08-31T01:05:01Z",
     "resolvedAt": "2026-10-02T16:32:18Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067881,
-    "summary": "Remove deprecated geckoview telemetry mirrors",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-08-31T18:33:49Z",
-    "resolvedAt": "2026-09-04T09:25:54Z"
   },
   {
     "source": "bugzilla",
@@ -1321,5 +1303,14 @@
     "component": "Media",
     "filedAt": "2026-11-19T15:36:46Z",
     "resolvedAt": "2026-11-23T18:59:18Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2098913,
+    "summary": "Use one Android lint config for every project under mobile/android",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-11-28T16:36:17Z",
+    "resolvedAt": "2026-12-02T19:01:21Z"
   }
 ]
