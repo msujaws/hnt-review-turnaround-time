@@ -10,15 +10,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2019686,
-    "summary": "[Models] Seeing markdown in a Smart Window chat",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-02-26T16:50:49Z",
-    "resolvedAt": "2026-09-04T19:04:44Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2028611,
     "summary": "[Models] Evaluate exa.ai",
     "product": "Core",
@@ -784,6 +775,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2095693,
+    "summary": "[models] remove /answer path from searchTheWeb",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-20T17:51:38Z",
+    "resolvedAt": "2026-12-03T04:20:42Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2099265,
     "summary": "Prototype memories telemetry dashboard",
     "product": "Core",
@@ -799,6 +799,15 @@
     "component": "Machine Learning: General",
     "filedAt": "2026-11-30T19:21:06Z",
     "resolvedAt": "2026-12-01T04:18:19Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2100541,
+    "summary": "Perma browser/components/aiwindow/models/tests/browser/browser_DigestManager.js | test_disable_digest_deletes_its_page - Uncaught exception in test - {\"message\":\"No items were added to history.\"} when Gecko 163 merges beta in 2026-12-03",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-02T16:15:44Z",
+    "resolvedAt": "2026-12-03T04:22:07Z"
   },
   {
     "source": "bugzilla",
@@ -937,15 +946,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2049666,
-    "summary": "PROCESS-CRASH | MozPromise::ThenValue created from 'PullCallbackImpl' (dispatchRv: not dispatched) [@ mozilla::MozPromise<bool, nsresult, false>::ThenValueBase::AssertIsDead] | toolkit/components/ml/tests/browser/browser.toml",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-06-23T12:31:29Z",
-    "resolvedAt": "2026-09-04T16:08:37Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2054218,
     "summary": "Add support for PageExtractor in an initial check-in of ml-driver",
     "product": "Core",
@@ -1009,12 +1009,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2064737,
-    "summary": "onnxruntime toolchain task should use the sysroot",
+    "id": 2063339,
+    "summary": "Failure modes are conflated in telemetry",
     "product": "Core",
     "component": "Machine Learning: On Device",
-    "filedAt": "2026-08-19T15:13:22Z",
-    "resolvedAt": "2026-09-04T16:09:03Z"
+    "filedAt": "2026-08-13T15:01:50Z",
+    "resolvedAt": "2026-12-03T04:19:12Z"
   },
   {
     "source": "bugzilla",
@@ -1060,15 +1060,6 @@
     "component": "Machine Learning: On Device",
     "filedAt": "2026-08-20T19:18:07Z",
     "resolvedAt": "2026-09-15T04:36:30Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2065269,
-    "summary": "Decide Whether to Retain the Generic ML Engine Performance Tests",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-08-20T19:40:59Z",
-    "resolvedAt": "2026-09-04T17:33:05Z"
   },
   {
     "source": "bugzilla",
@@ -1477,6 +1468,33 @@
   },
   {
     "source": "bugzilla",
+    "id": 2092189,
+    "summary": "Pass purpose from MLEngine consumers",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-11-12T17:35:00Z",
+    "resolvedAt": "2026-12-03T04:20:14Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2092192,
+    "summary": "Add a purpose to MLEngine runs",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-11-12T17:37:55Z",
+    "resolvedAt": "2026-12-03T04:20:17Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2092194,
+    "summary": "Models are not consistently reported in telemetry",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-11-12T17:39:39Z",
+    "resolvedAt": "2026-12-03T04:20:19Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2092311,
     "summary": "Intermittent TV toolkit/components/pageextractor/tests/browser/browser_google_docs_extraction.js | This test exceeded the timeout threshold. It should be rewritten or split up. If that's not possible, use requestLongerTimeout(N), but only as a",
     "product": "Core",
@@ -1531,12 +1549,57 @@
   },
   {
     "source": "bugzilla",
+    "id": 2095815,
+    "summary": "Use contextual embeddings by default for Places semantic history and update its default settings",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-11-20T23:38:08Z",
+    "resolvedAt": "2026-12-02T21:59:44Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2097021,
+    "summary": "Unify MLTelemetry metrics",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-11-24T12:26:41Z",
+    "resolvedAt": "2026-12-03T04:20:59Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2097023,
+    "summary": "True-up MLTelemetry",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-11-24T12:31:29Z",
+    "resolvedAt": "2026-12-03T04:21:02Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2097025,
+    "summary": "Inference process going away during engine creation causes hangs",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-11-24T12:34:31Z",
+    "resolvedAt": "2026-12-03T04:21:05Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2097507,
     "summary": "Intermittent toolkit/components/ml/tests/browser/browser_ml_engine_lifetime.js | test_ml_engine_terminated_does_not_reopen - Uncaught exception in test - Error: Engine was terminated before the request completed.",
     "product": "Core",
     "component": "Machine Learning: On Device",
     "filedAt": "2026-11-25T06:16:28Z",
     "resolvedAt": "2026-11-25T21:14:53Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2100152,
+    "summary": "transformers.js ignores max length caps set by models",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-12-01T23:54:31Z",
+    "resolvedAt": "2026-12-02T22:00:25Z"
   },
   {
     "source": "bugzilla",
@@ -1780,15 +1843,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-07-13T12:36:21Z",
     "resolvedAt": "2026-09-07T21:12:49Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2055068,
-    "summary": "Smart Form Fill: implement tests for core form fill functionality",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-07-14T21:27:58Z",
-    "resolvedAt": "2026-09-04T09:24:50Z"
   },
   {
     "source": "bugzilla",
@@ -2431,15 +2485,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2068218,
-    "summary": "browser_aiwindow_*.js leak windows until shutdown, tripping the shutdown hang watchdog",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-01T18:52:43Z",
-    "resolvedAt": "2026-09-04T16:09:46Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2068246,
     "summary": "Turn off PUWYLO suggestions remotely",
     "product": "Core",
@@ -2527,15 +2572,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-03T17:31:29Z",
     "resolvedAt": "2026-09-15T09:19:41Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2069093,
-    "summary": "Report Split View usage preference in Nimbus targeting telemetry",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-03T19:02:26Z",
-    "resolvedAt": "2026-09-04T04:15:47Z"
   },
   {
     "source": "bugzilla",
@@ -2680,15 +2716,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-03T22:44:23Z",
     "resolvedAt": "2026-10-28T09:50:54Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2069453,
-    "summary": "[Monitor Agent][FE] launch nimbus experiment for promo card v0 by 9/1",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-04T17:21:31Z",
-    "resolvedAt": "2026-09-04T17:24:15Z"
   },
   {
     "source": "bugzilla",
@@ -2869,6 +2896,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-11T17:45:10Z",
     "resolvedAt": "2026-10-13T04:18:38Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2071432,
+    "summary": "SFF doesn't always show when regular autofill row shows",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-09-11T18:18:51Z",
+    "resolvedAt": "2026-12-02T21:59:05Z"
   },
   {
     "source": "bugzilla",
@@ -4366,6 +4402,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2089082,
+    "summary": "AITab [FE] - Highlights component image integration",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-04T19:26:06Z",
+    "resolvedAt": "2026-12-02T21:59:14Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2089089,
     "summary": "AITab [FE] - Timeline component image integration",
     "product": "Core",
@@ -4582,6 +4627,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2092513,
+    "summary": "The Ai models cannot find closed Smart Pages in history and it fails to provide a response",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-13T11:49:58Z",
+    "resolvedAt": "2026-12-02T21:59:27Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2092593,
     "summary": "Add a pref to control Smart Bar autofocus on Smart Window new tabs",
     "product": "Core",
@@ -4753,6 +4807,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2097962,
+    "summary": "Refresh expired guest tokens instead of dropping Smart Window guest access",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-26T06:48:55Z",
+    "resolvedAt": "2026-12-02T21:59:52Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2098413,
     "summary": "Perma browser/components/aiwindow/ui/test/browser/browser_smartwindow_digest_form.js | smartwindow-digest-form / saving / saves the frequency, day and time chosen from the dropdowns - Test timed out | single tracking bug",
     "product": "Core",
@@ -4771,12 +4834,48 @@
   },
   {
     "source": "bugzilla",
+    "id": 2099416,
+    "summary": "High frequency [Tier 2]  browser/components/genai/tests/browser/browser_chat_sidebar.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-30T20:40:18Z",
+    "resolvedAt": "2026-12-03T05:55:21Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2099522,
+    "summary": "take Smart Window test prompt fixture versions from FEATURE_MAJOR_VERSIONS, split AITab.sys.mjs, share storage from models/",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-01T05:10:10Z",
+    "resolvedAt": "2026-12-03T09:49:17Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2099537,
     "summary": "follow-up suggestions don't show after a Smart Window chat reply",
     "product": "Core",
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-12-01T07:17:42Z",
     "resolvedAt": "2026-12-02T04:08:52Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2099538,
+    "summary": "wait for the Smart Window chat browser to load `about:aichatcontent` before tests read it",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-01T07:18:07Z",
+    "resolvedAt": "2026-12-02T10:36:43Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2100532,
+    "summary": "[French + Monitor]]FE] Clean up Smart Window Tasks strings and the Tasks panel footer",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-02T16:03:47Z",
+    "resolvedAt": "2026-12-03T04:22:04Z"
   },
   {
     "source": "bugzilla",
