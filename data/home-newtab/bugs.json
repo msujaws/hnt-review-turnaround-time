@@ -1,6 +1,15 @@
 [
   {
     "source": "bugzilla",
+    "id": 1606277,
+    "summary": "Feed from cache load optimization",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2019-12-30T02:36:30Z",
+    "resolvedAt": "2026-12-03T04:18:50Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1781344,
     "summary": "Intermittent browser/components/newtab/test/browser/browser_getScreenshots.js | single tracking bug",
     "product": "Firefox",
@@ -46,12 +55,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 1909524,
-    "summary": "All 3-dot-menus appear and then immediately fade away on shortcut tiles, after shift+reload on new-tab page",
+    "id": 1922401,
+    "summary": "[HCM] New Tab: Settings button lacks focus indication and has improper styling on High Contrast themes",
     "product": "Firefox",
     "component": "New Tab Page",
-    "filedAt": "2024-07-23T18:38:12Z",
-    "resolvedAt": "2026-12-01T21:01:57Z"
+    "filedAt": "2024-10-02T21:41:19Z",
+    "resolvedAt": "2026-12-02T18:34:22Z"
   },
   {
     "source": "bugzilla",
@@ -70,15 +79,6 @@
     "component": "New Tab Page",
     "filedAt": "2025-04-03T16:31:44Z",
     "resolvedAt": "2026-09-21T20:04:06Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 1958885,
-    "summary": "Weather widget three dot button disappears at small window width making settings unavailable",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2025-04-07T14:51:41Z",
-    "resolvedAt": "2026-12-01T20:57:40Z"
   },
   {
     "source": "bugzilla",
@@ -109,6 +109,51 @@
   },
   {
     "source": "bugzilla",
+    "id": 1987625,
+    "summary": "New Tab context menus are not dismissed when opened with Keyboard navigation and the user Navigates backwards with Shift+Tab",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-09-09T10:35:58Z",
+    "resolvedAt": "2026-12-02T18:59:38Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1987630,
+    "summary": "Unable to Close the Weather Context menu with the Enter or Space keys",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-09-09T10:56:35Z",
+    "resolvedAt": "2026-12-02T19:00:23Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1987632,
+    "summary": "Screen Readers will not read out loud the Weather and Stories \"Expanded\" Context menu state",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-09-09T11:12:15Z",
+    "resolvedAt": "2026-12-02T19:01:52Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1987640,
+    "summary": "Voice Over will not focus on the Weather widget context menu after opening it",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-09-09T11:41:08Z",
+    "resolvedAt": "2026-12-02T19:14:31Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1990427,
+    "summary": "The Weather widget does not show the High contrast border lines on Ubuntu",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-09-24T09:55:41Z",
+    "resolvedAt": "2026-12-02T19:17:16Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1997684,
     "summary": "Convert browser/components/topsites to use moz-src",
     "product": "Firefox",
@@ -133,6 +178,15 @@
     "component": "New Tab Page",
     "filedAt": "2025-12-31T18:38:11Z",
     "resolvedAt": "2026-11-29T18:48:49Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2008181,
+    "summary": "Dialog lacks accessible name (Story topic sections > ••• disclosure > Report dialog)",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-12-31T18:38:41Z",
+    "resolvedAt": "2026-12-02T04:06:12Z"
   },
   {
     "source": "bugzilla",
@@ -352,15 +406,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2037467,
-    "summary": "Lists widget - The completed items does not have focus indicating that they are selected via keyboard controls",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-05-06T14:43:22Z",
-    "resolvedAt": "2026-09-03T16:31:14Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2037472,
     "summary": "Timer widget - Cannot switch between focus / break via keyboard controls",
     "product": "Firefox",
@@ -478,24 +523,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2055858,
-    "summary": "Respect wallpaper \"visible\" and \"visibility_group\" fields in the New Tab Customize picker",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-07-17T13:59:07Z",
-    "resolvedAt": "2026-09-03T09:15:13Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2056317,
-    "summary": "[a11y] Button lacks accessible name",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-07-20T16:53:17Z",
-    "resolvedAt": "2026-09-03T09:15:16Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2056341,
     "summary": "Timer widget [a11y] Inaccessible radio group",
     "product": "Firefox",
@@ -556,15 +583,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-07-24T21:37:50Z",
     "resolvedAt": "2026-10-22T21:53:42Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2058284,
-    "summary": "Add Section Layout Name (String) telemetry to newtab content impression & click events",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-07-27T20:21:28Z",
-    "resolvedAt": "2026-09-03T04:23:12Z"
   },
   {
     "source": "bugzilla",
@@ -1054,15 +1072,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2066555,
-    "summary": "Support Multiple Custom Wallpapers: Strings",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-25T18:30:28Z",
-    "resolvedAt": "2026-09-03T09:15:43Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066556,
     "summary": "Update API contract to return previous day's POTD",
     "product": "Firefox",
@@ -1144,30 +1153,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2066846,
-    "summary": "Update the zero state copy for the New Tab Privacy widget",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-26T15:55:03Z",
-    "resolvedAt": "2026-09-03T09:15:46Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066847,
     "summary": "Record which surface opened the New Tab customize panel",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-08-26T15:56:01Z",
     "resolvedAt": "2026-11-12T09:54:26Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066891,
-    "summary": "Use of \"100%\" value for height and width of CSS element \".top-site-outer .tile .icon-wrapper\" produces BLANK tiles, with NO ICONSe",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-26T19:13:38Z",
-    "resolvedAt": "2026-09-03T18:27:14Z"
   },
   {
     "source": "bugzilla",
@@ -1270,15 +1261,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2067937,
-    "summary": "section_position telemetry for newtab_content impression and click events comes back undefined after randomization",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-31T21:33:28Z",
-    "resolvedAt": "2026-09-03T04:23:48Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2068016,
     "summary": "New tab page preloading in the tabbed browser (new tab caching) means widget state can be outdated when opening new tabs",
     "product": "Firefox",
@@ -1303,15 +1285,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-01T21:18:24Z",
     "resolvedAt": "2026-09-23T04:32:50Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2068409,
-    "summary": "Weather widget - remove dead CSS code for weather description",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-02T05:33:13Z",
-    "resolvedAt": "2026-09-03T09:16:26Z"
   },
   {
     "source": "bugzilla",
@@ -2539,6 +2512,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2080449,
+    "summary": "Privacy widget daily-cap message shows text in parentheses",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-10-10T13:24:12Z",
+    "resolvedAt": "2026-12-02T04:06:32Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2080654,
     "summary": "Some New Tab dialogs are transparent when the train-hop is applied to Firefox 158 and 159",
     "product": "Firefox",
@@ -3403,6 +3385,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2093386,
+    "summary": "Add seasonal wallpapers for desktop New Tab",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-16T13:57:08Z",
+    "resolvedAt": "2026-12-02T19:00:43Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2093530,
     "summary": "The underline on the active tab in the Travel widget search field is too narrow",
     "product": "Firefox",
@@ -3655,6 +3646,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2097850,
+    "summary": "Remove TopSitesFeed code paths that call Contile",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-25T21:24:50Z",
+    "resolvedAt": "2026-12-03T04:21:10Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2097931,
     "summary": "Remove unifiedAds checks in PlacesFeed",
     "product": "Firefox",
@@ -3670,6 +3670,24 @@
     "component": "New Tab Page",
     "filedAt": "2026-11-26T02:43:11Z",
     "resolvedAt": "2026-12-01T12:44:43Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2098427,
+    "summary": "Remove unifiedAds checks in NewTabAttributionFeed",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-27T05:53:40Z",
+    "resolvedAt": "2026-12-02T04:08:12Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2098428,
+    "summary": "Remove unifiedAds checks in AdsFeed",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-27T05:54:08Z",
+    "resolvedAt": "2026-12-02T04:08:15Z"
   },
   {
     "source": "bugzilla",
@@ -3697,5 +3715,14 @@
     "component": "New Tab Page",
     "filedAt": "2026-11-30T18:25:46Z",
     "resolvedAt": "2026-12-01T09:13:43Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2100090,
+    "summary": "Add images for the seasonal wallpaper feature callouts on New Tab",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-01T21:20:07Z",
+    "resolvedAt": "2026-12-02T19:01:37Z"
   }
 ]
