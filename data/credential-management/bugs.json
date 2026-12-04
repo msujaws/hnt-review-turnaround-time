@@ -1,6 +1,15 @@
 [
   {
     "source": "bugzilla",
+    "id": 1313136,
+    "summary": "Intermittent toolkit/components/passwordmgr/test/browser/browser_capture_doorhanger_window_open.js, browser_doorhanger_window_open.js | single tracking bug",
+    "product": "Toolkit",
+    "component": "Password Manager",
+    "filedAt": "2016-10-26T18:01:53Z",
+    "resolvedAt": "2026-12-04T03:45:21Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1667240,
     "summary": "Intermittent toolkit/components/passwordmgr/test/browser/browser_autocomplete_import.js | Test timed out | Found a tab after previous test timed out: https://example.com/browser/toolkit/components/passwordmgr/test/browser/form_basic.html",
     "product": "Toolkit",
