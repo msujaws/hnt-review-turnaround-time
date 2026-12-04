@@ -154,6 +154,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 1997008,
+    "summary": "New Tab Page's \"block-topic\" popup sometimes briefly renders with no text in buttons, and shorter height as a result",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-10-28T23:06:14Z",
+    "resolvedAt": "2026-12-04T03:02:27Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1997684,
     "summary": "Convert browser/components/topsites to use moz-src",
     "product": "Firefox",
@@ -883,15 +892,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2063662,
-    "summary": "Add number of columns to Glean telemetry",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-14T16:21:31Z",
-    "resolvedAt": "2026-09-05T21:00:34Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2063771,
     "summary": "Perma central PROCESS-CRASH | 79a6a3a8-aafb-aa8e-cb4e-0630193cd670 | Attempting to connect to non-local address! opener is [resource://newtab/lib/TemporaryMerinoClientShim.sys.mjs:895:30], uri is [https://merino.services.mozilla.com/api/v1/rss/picture-",
     "product": "Firefox",
@@ -1090,15 +1090,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2066559,
-    "summary": "Newtab stories unblock global Spanish and global English feeds client-side",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-25T18:39:56Z",
-    "resolvedAt": "2026-09-04T09:25:18Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066561,
     "summary": "Support Multiple Custom Wallpapers: Add a \"Your images\" folder to the wallpaper picker",
     "product": "Firefox",
@@ -1189,24 +1180,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2067754,
-    "summary": "Remove version 155 train-hop shims for the homepage/customHomepage fallback in AboutPreferences",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-31T13:57:01Z",
-    "resolvedAt": "2026-09-04T09:25:46Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067755,
-    "summary": "Remove version 155 train-hop plumbing that re-injects preferences.ftl strings into the newtab XPI",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-31T13:58:36Z",
-    "resolvedAt": "2026-09-04T09:25:50Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2067756,
     "summary": "Remove version 155 train-hop host gate for the New Tab theme picker",
     "product": "Firefox",
@@ -1222,15 +1195,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-08-31T14:01:19Z",
     "resolvedAt": "2026-09-09T21:13:36Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067812,
-    "summary": "Update newtab trainhop documentation to refer to the new 2 week release cadence",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-31T15:47:41Z",
-    "resolvedAt": "2026-09-04T04:15:12Z"
   },
   {
     "source": "bugzilla",
@@ -3340,6 +3304,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2091515,
+    "summary": "Render newtab layouts from a resize observer",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-10T19:12:04Z",
+    "resolvedAt": "2026-12-03T09:48:24Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2091785,
     "summary": "Lock browser.newtabpage.activity-stream.nova.enabled pref",
     "product": "Firefox",
@@ -3502,6 +3475,24 @@
   },
   {
     "source": "bugzilla",
+    "id": 2093851,
+    "summary": "Record error metrics when the New Tab weather widget fails to reach Merino",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-17T02:18:45Z",
+    "resolvedAt": "2026-12-03T09:48:38Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2093855,
+    "summary": "Record error metrics when the New Tab Picture of the Day widget fails to reach Merino",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-17T02:29:17Z",
+    "resolvedAt": "2026-12-03T09:48:42Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2093869,
     "summary": "Placements with mismatched counts causes failures when using MAC to fetch tiles/spocs",
     "product": "Firefox",
@@ -3517,6 +3508,15 @@
     "component": "New Tab Page",
     "filedAt": "2026-11-17T17:33:56Z",
     "resolvedAt": "2026-11-20T03:50:59Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2094275,
+    "summary": "Land strings for seasonal New Tab wallpapers",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-17T18:36:08Z",
+    "resolvedAt": "2026-12-03T19:54:02Z"
   },
   {
     "source": "bugzilla",
@@ -3709,6 +3709,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2098822,
+    "summary": "Remove code path for \"sponsored-topsites\" placement that used to fetch sponsored tiles as spocs",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-28T03:49:28Z",
+    "resolvedAt": "2026-12-03T09:49:00Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2099377,
     "summary": "Record which control in a framed widget opened a new page",
     "product": "Firefox",
@@ -3718,11 +3727,56 @@
   },
   {
     "source": "bugzilla",
+    "id": 2099459,
+    "summary": "[World Clocks] [light mode] Placeholder text has low contrast",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-30T22:26:56Z",
+    "resolvedAt": "2026-12-03T09:49:04Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2099460,
+    "summary": "[Timer] [light and dark mode] Progress ring colors have low contrast",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-30T22:27:14Z",
+    "resolvedAt": "2026-12-03T09:49:10Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2099906,
+    "summary": "Generated widget cards stay opaque over a New Tab wallpaper",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-01T14:43:12Z",
+    "resolvedAt": "2026-12-04T03:46:59Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2100010,
+    "summary": "Locale changes jank the parent main thread for hundreds of milliseconds when many langpacks are installed",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-01T17:21:03Z",
+    "resolvedAt": "2026-12-04T03:47:05Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2100090,
     "summary": "Add images for the seasonal wallpaper feature callouts on New Tab",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-12-01T21:20:07Z",
     "resolvedAt": "2026-12-02T19:01:37Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2100760,
+    "summary": "Update seasonal wallpaper strings to include light/dark descriptions",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-03T00:17:52Z",
+    "resolvedAt": "2026-12-03T09:49:22Z"
   }
 ]
