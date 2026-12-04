@@ -2510,14 +2510,14 @@
   {
     "source": "github",
     "id": 347,
+    "repo": "Firefox-AI/MLPA",
     "author": "noahpodgurski",
     "createdAt": "2026-11-30T19:41:36Z",
     "firstReviewAt": "2026-11-30T20:02:35Z",
     "landedAt": "2026-11-30T20:18:49Z",
-    "reviewRounds": 1,
-    "repo": "Firefox-AI/MLPA",
     "cycleBusinessHours": 0.6202777777777778,
-    "postReviewBusinessHours": 0.27055555555555555
+    "postReviewBusinessHours": 0.27055555555555555,
+    "reviewRounds": 1
   },
   {
     "source": "phab",
@@ -2794,5 +2794,41 @@
     "repo": "Firefox-AI/MLPA",
     "cycleBusinessHours": 4.139722222222222,
     "postReviewBusinessHours": 3.736388888888889
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-it2xodb7oeogzrdh2yfb",
+    "revisionId": 348541,
+    "author": "valentinp",
+    "createdAt": "2026-12-03T13:05:16.000Z",
+    "firstReviewAt": "2026-12-03T13:06:33.000Z",
+    "landedAt": "2026-12-03T19:56:26.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 5.940555555555556,
+    "postReviewBusinessHours": 5.940555555555556
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-tggxwzhsq65endttqbpm",
+    "revisionId": 348542,
+    "author": "valentinp",
+    "createdAt": "2026-12-03T13:05:18.000Z",
+    "firstReviewAt": "2026-12-03T13:06:29.000Z",
+    "landedAt": "2026-12-03T19:56:16.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 5.937777777777778,
+    "postReviewBusinessHours": 5.937777777777778
+  },
+  {
+    "source": "github",
+    "id": 348,
+    "author": "github-actions",
+    "createdAt": "2026-11-30T20:22:10Z",
+    "firstReviewAt": null,
+    "landedAt": "2026-12-03T14:41:14Z",
+    "reviewRounds": 1,
+    "repo": "Firefox-AI/MLPA",
+    "cycleBusinessHours": 18.31777777777778,
+    "postReviewBusinessHours": null
   }
 ]

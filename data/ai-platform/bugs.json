@@ -1,6 +1,15 @@
 [
   {
     "source": "bugzilla",
+    "id": 1904431,
+    "summary": "Intermittent browser/components/genai/tests/browser/browser_chat_contextmenu.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2024-06-24T20:09:07Z",
+    "resolvedAt": "2026-12-04T07:15:42Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1987878,
     "summary": "Intermittent toolkit/components/ml/tests/browser/browser_ml_native.js | single tracking bug",
     "product": "Core",
@@ -133,15 +142,6 @@
     "component": "Machine Learning: General",
     "filedAt": "2026-08-24T13:17:56Z",
     "resolvedAt": "2026-09-21T14:10:39Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066194,
-    "summary": "Create reproducible smoke test for testing smart window intent model outputs in Fx CI",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-08-24T18:41:27Z",
-    "resolvedAt": "2026-09-05T09:07:51Z"
   },
   {
     "source": "bugzilla",
@@ -586,6 +586,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2085181,
+    "summary": "Implement Digest suggestion generation",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-10-22T22:29:45Z",
+    "resolvedAt": "2026-12-04T03:45:54Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2085184,
     "summary": "Create basic evaluation setup for Digest suggestion generation",
     "product": "Core",
@@ -757,6 +766,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2093765,
+    "summary": "[models] separate prepare from submit logic in runTelemetryByName",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-16T22:39:20Z",
+    "resolvedAt": "2026-12-04T07:16:11Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2094207,
     "summary": "[Monitor Agent][Models] Suggest creating a monitor as a follow-up chip in chat",
     "product": "Core",
@@ -772,6 +790,24 @@
     "component": "Machine Learning: General",
     "filedAt": "2026-11-17T17:38:26Z",
     "resolvedAt": "2026-11-18T03:52:08Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2094388,
+    "summary": "[models] update runTelemetry to return fully LLMaJ-ready object",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-17T22:52:28Z",
+    "resolvedAt": "2026-12-04T07:16:13Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2094794,
+    "summary": "[models] add LLMaJ telemetry queue",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-18T19:46:29Z",
+    "resolvedAt": "2026-12-04T07:16:15Z"
   },
   {
     "source": "bugzilla",
@@ -1603,6 +1639,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2100863,
+    "summary": "Perma [tier 2] toolkit/components/ml/tests/browser/browser_ml_textgeneration_telemetry.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-12-03T07:37:04Z",
+    "resolvedAt": "2026-12-04T03:47:41Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1972935,
     "summary": "include url for page prompts instead of sending page content",
     "product": "Core",
@@ -1744,6 +1789,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-04-09T21:05:01Z",
     "resolvedAt": "2026-11-25T04:02:50Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2034208,
+    "summary": "Update smart bar cta intent test",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-04-22T19:36:54Z",
+    "resolvedAt": "2026-12-04T07:15:48Z"
   },
   {
     "source": "bugzilla",
@@ -2044,15 +2098,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2061059,
-    "summary": "Smart Form Fill - style SFF UI trigger autocomplete row item",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-06T01:56:55Z",
-    "resolvedAt": "2026-09-05T21:00:22Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2061458,
     "summary": "Smart Window NL action telemetry gaps",
     "product": "Core",
@@ -2140,15 +2185,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-08-12T22:30:12Z",
     "resolvedAt": "2026-09-12T09:40:25Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2063153,
-    "summary": "Resume-activity prompts use a different chat_id from the originating conversation",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-13T03:05:57Z",
-    "resolvedAt": "2026-09-05T21:00:26Z"
   },
   {
     "source": "bugzilla",
@@ -2260,15 +2296,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2064907,
-    "summary": "Smart Form Fill: update form fill process to determine success more accurately",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-19T20:40:10Z",
-    "resolvedAt": "2026-09-05T21:00:53Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2065248,
     "summary": "[meta] PUWYLO MVP follow ups",
     "product": "Core",
@@ -2284,15 +2311,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-08-21T15:37:10Z",
     "resolvedAt": "2026-09-30T04:48:30Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066287,
-    "summary": "AITab - hydrate about:aitab page with AITab JSON data",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-24T23:07:53Z",
-    "resolvedAt": "2026-09-05T21:01:10Z"
   },
   {
     "source": "bugzilla",
@@ -2338,15 +2356,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-08-27T15:51:33Z",
     "resolvedAt": "2026-09-16T04:14:59Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067217,
-    "summary": "Make the chat tab card responsive with a max width in full-width chat",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-27T16:06:48Z",
-    "resolvedAt": "2026-09-05T21:01:26Z"
   },
   {
     "source": "bugzilla",
@@ -4366,6 +4375,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2088708,
+    "summary": "[French + Monitor Agent][FE] Allow the smartbar /watch command to be typed in the user's language",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-03T23:31:56Z",
+    "resolvedAt": "2026-12-04T03:45:58Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2088721,
     "summary": "AITab [FE] - re-opening a chat conversation that generated a Smart Page still shows response card",
     "product": "Core",
@@ -4789,6 +4807,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2096722,
+    "summary": "Show save feedback after the digest settings form saves",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-23T23:28:51Z",
+    "resolvedAt": "2026-12-04T03:46:30Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2097039,
     "summary": "Intermittent browser/components/genai/tests/browser/browser_chat_page_menus.js | single tracking bug",
     "product": "Core",
@@ -4876,6 +4903,24 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-12-02T16:03:47Z",
     "resolvedAt": "2026-12-03T04:22:04Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2100963,
+    "summary": "browser_smartwindow_recentchats.js times out on slow disks: its cleanup deletes every leftover conversation one at a time",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-03T12:10:11Z",
+    "resolvedAt": "2026-12-04T03:47:53Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2100992,
+    "summary": "Smart Window sidebar doesn't load starter prompts for a tab while another tab's reply is still generating",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-03T12:48:38Z",
+    "resolvedAt": "2026-12-04T13:05:13Z"
   },
   {
     "source": "bugzilla",
@@ -5020,6 +5065,15 @@
     "component": "Machine Learning: Models",
     "filedAt": "2026-11-16T21:37:16Z",
     "resolvedAt": "2026-11-24T04:59:06Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2093748,
+    "summary": "[models] move renderPrompt out of telemetryEngine.run",
+    "product": "Core",
+    "component": "Machine Learning: Models",
+    "filedAt": "2026-11-16T21:48:30Z",
+    "resolvedAt": "2026-12-04T07:16:05Z"
   },
   {
     "source": "bugzilla",
