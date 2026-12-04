@@ -55,15 +55,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2068635,
-    "summary": "[Nova][HCM] \"Sign in to sync\" promo card is not visible when switching between Light/Dark mode with HCM themes",
-    "product": "Firefox",
-    "component": "Theme",
-    "filedAt": "2026-09-02T15:16:13Z",
-    "resolvedAt": "2026-09-05T09:08:26Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2069090,
     "summary": "[nova] Consider extending the theme background into the sidebar",
     "product": "Firefox",
@@ -385,6 +376,15 @@
     "component": "Theme",
     "filedAt": "2026-11-08T02:59:28Z",
     "resolvedAt": "2026-11-11T16:16:18Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2092411,
+    "summary": "Bookmarks toolbar item spacing changed after the toolbarbuttons.css design token update",
+    "product": "Firefox",
+    "component": "Theme",
+    "filedAt": "2026-11-13T03:58:17Z",
+    "resolvedAt": "2026-12-04T03:46:05Z"
   },
   {
     "source": "bugzilla",
