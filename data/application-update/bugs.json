@@ -37,6 +37,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2054404,
+    "summary": "Migrate the macOS privileged updater helper from NSConnection to NSXPCConnection",
+    "product": "Toolkit",
+    "component": "Application Update",
+    "filedAt": "2026-07-13T02:39:36Z",
+    "resolvedAt": "2026-12-04T19:43:02Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2063878,
     "summary": "Fix component in modules/xz-embedded/moz.yaml",
     "product": "Toolkit",
@@ -142,6 +151,15 @@
     "component": "Application Update",
     "filedAt": "2026-10-22T23:12:29Z",
     "resolvedAt": "2026-11-11T09:13:51Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2086258,
+    "summary": "[macOS] update.status is left root-owned after an elevated update, so the next update check shows \"Update failed\"",
+    "product": "Toolkit",
+    "component": "Application Update",
+    "filedAt": "2026-10-27T19:58:05Z",
+    "resolvedAt": "2026-12-04T19:43:21Z"
   },
   {
     "source": "bugzilla",
