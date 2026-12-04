@@ -19,6 +19,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 1580919,
+    "summary": "Generate Java constants from C++ or idl",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2019-09-12T18:55:05Z",
+    "resolvedAt": "2026-12-04T03:45:24Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1607766,
     "summary": "Intermittent org.mozilla.geckoview.test.ExtensionActionTest <test name> | single tracking bug",
     "product": "GeckoView",
@@ -358,15 +367,6 @@
     "component": "General",
     "filedAt": "2026-07-28T15:48:12Z",
     "resolvedAt": "2026-09-21T20:13:28Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2061832,
-    "summary": "[Toolkit] Turn on pdfjs.annotationEditorMode for Nightly",
-    "product": "GeckoView",
-    "component": "PDF Viewer",
-    "filedAt": "2026-08-07T19:00:41Z",
-    "resolvedAt": "2026-09-05T09:07:25Z"
   },
   {
     "source": "bugzilla",
@@ -1312,5 +1312,23 @@
     "component": "General",
     "filedAt": "2026-11-28T16:36:17Z",
     "resolvedAt": "2026-12-02T19:01:21Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2100239,
+    "summary": "Make the constructors of GeckoView's static API classes and runtime-owned controllers private",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-12-02T02:41:27Z",
+    "resolvedAt": "2026-12-04T13:02:48Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2101150,
+    "summary": "Annotate the GeckoView web notification and extension download callbacks as @UiThread",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-12-03T17:54:13Z",
+    "resolvedAt": "2026-12-04T03:48:23Z"
   }
 ]
