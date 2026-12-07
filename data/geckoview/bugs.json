@@ -289,6 +289,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2037881,
+    "summary": "[meta][WPT] Remove `-nofis` variant for WPT tests",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-05-07T13:49:50Z",
+    "resolvedAt": "2026-12-07T21:54:09Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2053907,
     "summary": "[2] Add a new GeckoView API endpoint for full page screenshots",
     "product": "GeckoView",
@@ -538,15 +547,6 @@
     "component": "PDF Viewer",
     "filedAt": "2026-09-04T15:19:49Z",
     "resolvedAt": "2026-09-10T04:46:54Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2069463,
-    "summary": "Make the widget/android JNI helper templates inline to fix -Wunused-template with clang 23",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-09-04T17:56:54Z",
-    "resolvedAt": "2026-09-08T15:41:51Z"
   },
   {
     "source": "bugzilla",
@@ -1243,6 +1243,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2091634,
+    "summary": "*.properties files for multi-locale aren't used",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-11-11T06:30:42Z",
+    "resolvedAt": "2026-12-07T09:58:38Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2092236,
     "summary": "Treat GeckoView Android lint warnings as errors",
     "product": "GeckoView",
@@ -1315,6 +1324,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2098944,
+    "summary": "Move GeckoView off the deprecated Build.CPU_ABI and Build.CPU_ABI2",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-11-28T20:54:22Z",
+    "resolvedAt": "2026-12-04T19:45:12Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2100239,
     "summary": "Make the constructors of GeckoView's static API classes and runtime-owned controllers private",
     "product": "GeckoView",
@@ -1330,5 +1348,14 @@
     "component": "General",
     "filedAt": "2026-12-03T17:54:13Z",
     "resolvedAt": "2026-12-04T03:48:23Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2101542,
+    "summary": "GeckoSession.Loader.equals ignores the app link launch type",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-12-04T15:14:41Z",
+    "resolvedAt": "2026-12-05T09:49:02Z"
   }
 ]
