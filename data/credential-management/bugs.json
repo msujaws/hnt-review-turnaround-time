@@ -73,6 +73,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2061461,
+    "summary": "Forged PasswordManager:removeLogin from content process deletes any site's saved login without password knowledge on the rust storage backend",
+    "product": "Toolkit",
+    "component": "Password Manager",
+    "filedAt": "2026-08-06T19:07:18Z",
+    "resolvedAt": "2026-09-09T16:39:46Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2066368,
     "summary": "Non-decrypting logins candidate Rust logins API in a-s",
     "product": "Toolkit",
@@ -124,6 +133,15 @@
     "component": "Password Manager",
     "filedAt": "2026-09-08T10:17:01Z",
     "resolvedAt": "2026-09-14T16:22:24Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2070159,
+    "summary": "removeLoginAsync on the Rust storage backend deletes a login matched without comparing the password",
+    "product": "Toolkit",
+    "component": "Password Manager",
+    "filedAt": "2026-09-08T12:07:13Z",
+    "resolvedAt": "2026-09-09T21:22:03Z"
   },
   {
     "source": "bugzilla",
@@ -268,6 +286,15 @@
     "component": "Password Manager",
     "filedAt": "2026-10-30T15:32:03Z",
     "resolvedAt": "2026-10-30T21:48:16Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2087579,
+    "summary": "Setting signon.debug does not change the log level of the login manager consoles that already exist",
+    "product": "Toolkit",
+    "component": "Password Manager",
+    "filedAt": "2026-10-30T17:00:01Z",
+    "resolvedAt": "2026-12-07T18:59:44Z"
   },
   {
     "source": "bugzilla",
