@@ -145,15 +145,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 1990427,
-    "summary": "The Weather widget does not show the High contrast border lines on Ubuntu",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2025-09-24T09:55:41Z",
-    "resolvedAt": "2026-12-02T19:17:16Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 1997008,
     "summary": "New Tab Page's \"block-topic\" popup sometimes briefly renders with no text in buttons, and shorter height as a result",
     "product": "Firefox",
@@ -631,15 +622,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2059851,
-    "summary": "[a11y] HNT Customize panel back buttons lack accessible name",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-07-31T20:02:01Z",
-    "resolvedAt": "2026-09-07T09:28:13Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2059852,
     "summary": "[a11y] Dialog fails to contain keyboard focus",
     "product": "Firefox",
@@ -673,15 +655,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-08-03T18:24:50Z",
     "resolvedAt": "2026-10-09T04:22:40Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2060731,
-    "summary": "Widgets that show content in an iframe appear blank while being dragged on New Tab",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-05T03:27:50Z",
-    "resolvedAt": "2026-09-07T09:28:18Z"
   },
   {
     "source": "bugzilla",
@@ -943,24 +916,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-08-23T02:33:52Z",
     "resolvedAt": "2026-10-16T16:12:56Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066037,
-    "summary": "Stocks widget drop down and menu not visible with HCM",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-24T08:45:40Z",
-    "resolvedAt": "2026-09-08T04:28:49Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066039,
-    "summary": "Searching for a long characters query overflows the results text in the stocks widget",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-24T08:58:10Z",
-    "resolvedAt": "2026-09-07T09:28:34Z"
   },
   {
     "source": "bugzilla",
@@ -3457,6 +3412,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2093763,
+    "summary": "The Solitaire widget does not open to the correct size during game play",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-16T22:29:09Z",
+    "resolvedAt": "2026-12-04T07:16:07Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2093769,
     "summary": "Framed New Tab widgets record load_timeout on preloaded tabs before they're shown",
     "product": "Firefox",
@@ -3700,6 +3664,24 @@
   },
   {
     "source": "bugzilla",
+    "id": 2098774,
+    "summary": "Remove the pre-160 skip from browser_wrexhamafc_widget.js now that Firefox 160 has reached Release",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-27T21:23:30Z",
+    "resolvedAt": "2026-12-04T07:16:43Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2098775,
+    "summary": "Remove adsNewReportReasonsSupported shim",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-27T21:24:04Z",
+    "resolvedAt": "2026-12-04T07:16:46Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2098777,
     "summary": "Remove the requestSpocAds fallback shim from DiscoveryStreamFeed",
     "product": "Firefox",
@@ -3709,12 +3691,39 @@
   },
   {
     "source": "bugzilla",
+    "id": 2098778,
+    "summary": "Remove the DownloadsCommon.strings fallback shims from DownloadsManager",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-27T21:24:44Z",
+    "resolvedAt": "2026-12-04T07:16:49Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2098779,
+    "summary": "Remove the Firefox 160 compatibility notes from MozWidgetCard and FramedWidgetCard",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-27T21:25:12Z",
+    "resolvedAt": "2026-12-04T07:16:52Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2098822,
     "summary": "Remove code path for \"sponsored-topsites\" placement that used to fetch sponsored tiles as spocs",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-11-28T03:49:28Z",
     "resolvedAt": "2026-12-03T09:49:00Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2099364,
+    "summary": "[Weather] [light mode] Sun icon has low contrast against its tile",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-30T17:55:16Z",
+    "resolvedAt": "2026-12-06T21:35:47Z"
   },
   {
     "source": "bugzilla",
@@ -3778,5 +3787,23 @@
     "component": "New Tab Page",
     "filedAt": "2026-12-03T00:17:52Z",
     "resolvedAt": "2026-12-03T09:49:22Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2101074,
+    "summary": "Add a dedicated trainhopConfig.widgetOrder payload for widget order",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-03T15:08:09Z",
+    "resolvedAt": "2026-12-04T07:17:29Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2101080,
+    "summary": "Update the default widget order",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-03T15:23:22Z",
+    "resolvedAt": "2026-12-04T07:17:33Z"
   }
 ]
