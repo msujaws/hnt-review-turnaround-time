@@ -253,6 +253,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2090311,
+    "summary": "[macOS] Stop documenting files inside the app bundle in the in-tree distribution and update server docs",
+    "product": "Toolkit",
+    "component": "Application Update",
+    "filedAt": "2026-11-06T20:47:25Z",
+    "resolvedAt": "2026-12-08T18:39:44Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2090625,
     "summary": "zucchini fails to build with clang 23 and libc++: unused attribute in #pragma clang attribute push region",
     "product": "Toolkit",
@@ -268,5 +277,14 @@
     "component": "Application Update",
     "filedAt": "2026-11-18T10:39:01Z",
     "resolvedAt": "2026-12-04T20:39:13Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2102585,
+    "summary": "Update xz embedded to new version 52f2742ffcc8e19ad8fed94c03b8b16337b28bd0 from 2026-11-20 15:33:06 UTC",
+    "product": "Toolkit",
+    "component": "Application Update",
+    "filedAt": "2026-12-08T00:27:16Z",
+    "resolvedAt": "2026-12-08T08:59:38Z"
   }
 ]
