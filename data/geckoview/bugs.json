@@ -514,15 +514,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2069043,
-    "summary": "[GeckoView] Implement GeckoView API to pass typed signature to PDF.js",
-    "product": "GeckoView",
-    "component": "PDF Viewer",
-    "filedAt": "2026-09-03T16:22:32Z",
-    "resolvedAt": "2026-09-09T04:18:21Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2069045,
     "summary": "[GeckoView] Interface and behavior for adding a signature in PDF.js",
     "product": "GeckoView",
@@ -532,30 +523,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2069060,
-    "summary": "[AC/Fenix] Wire through signature API for Fenix use",
-    "product": "GeckoView",
-    "component": "PDF Viewer",
-    "filedAt": "2026-09-03T17:00:31Z",
-    "resolvedAt": "2026-09-09T04:18:24Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2069407,
     "summary": "[UI] Change color when typed to primary",
     "product": "GeckoView",
     "component": "PDF Viewer",
     "filedAt": "2026-09-04T15:19:49Z",
     "resolvedAt": "2026-09-10T04:46:54Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2069485,
-    "summary": "[PDF.js] Logic for placing a signature on Android in viewer-geckoview.mjs",
-    "product": "GeckoView",
-    "component": "PDF Viewer",
-    "filedAt": "2026-09-04T18:52:25Z",
-    "resolvedAt": "2026-09-09T20:22:35Z"
   },
   {
     "source": "bugzilla",
@@ -1315,6 +1288,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2097718,
+    "summary": "Avoid eagerly launching RDD process on Android",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-11-25T15:26:30Z",
+    "resolvedAt": "2026-12-08T18:40:00Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2098913,
     "summary": "Use one Android lint config for every project under mobile/android",
     "product": "GeckoView",
@@ -1339,6 +1321,15 @@
     "component": "General",
     "filedAt": "2026-12-02T02:41:27Z",
     "resolvedAt": "2026-12-04T13:02:48Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2101135,
+    "summary": "GeckoInputStream.read() consumes four bytes and returns them as an int instead of returning one byte",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-12-03T17:11:16Z",
+    "resolvedAt": "2026-12-08T04:18:54Z"
   },
   {
     "source": "bugzilla",
