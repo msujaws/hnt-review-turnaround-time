@@ -1648,12 +1648,39 @@
   },
   {
     "source": "bugzilla",
+    "id": 2097247,
+    "summary": "Add type checking to MLEngine.worker.mjs",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-11-24T15:26:19Z",
+    "resolvedAt": "2026-12-08T04:18:39Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2097403,
+    "summary": "Perma: [tier2] ES-B lint toolkit/components/pageextractor/tests/browser/browser_google_docs_extraction.js:386:9 | Use of unknown property Ci.nsICookieService.BEHAVIOR_REJECT_TRACKER_AND_PARTITION_FOREIGN (mozilla/valid-ci-uses)",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-11-24T21:01:36Z",
+    "resolvedAt": "2026-12-08T12:44:57Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2097507,
     "summary": "Intermittent toolkit/components/ml/tests/browser/browser_ml_engine_lifetime.js | test_ml_engine_terminated_does_not_reopen - Uncaught exception in test - Error: Engine was terminated before the request completed.",
     "product": "Core",
     "component": "Machine Learning: On Device",
     "filedAt": "2026-11-25T06:16:28Z",
     "resolvedAt": "2026-11-25T21:14:53Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2097849,
+    "summary": "Convert MiniLM-V6 to GGUF and upload to ModelHub",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-11-25T21:20:02Z",
+    "resolvedAt": "2026-12-08T16:31:26Z"
   },
   {
     "source": "bugzilla",
@@ -3031,6 +3058,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-16T04:40:05Z",
     "resolvedAt": "2026-11-21T09:44:48Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2072614,
+    "summary": "The Sidebar will overlap the Edit Smart autofill Sources modal when Resizing the Window",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-09-16T13:07:26Z",
+    "resolvedAt": "2026-12-08T21:46:21Z"
   },
   {
     "source": "bugzilla",
@@ -4984,6 +5020,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-12-03T12:48:38Z",
     "resolvedAt": "2026-12-04T13:05:13Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2101548,
+    "summary": "AITab [FE] - RankedTable spacing is odd when we have multiple images",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-04T15:29:19Z",
+    "resolvedAt": "2026-12-08T04:19:04Z"
   },
   {
     "source": "bugzilla",
