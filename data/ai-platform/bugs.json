@@ -64,15 +64,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2048659,
-    "summary": "Add 'topic' argument to get_topn_tabs tool",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-06-18T14:53:12Z",
-    "resolvedAt": "2026-09-08T22:17:21Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2054482,
     "summary": "Improve Mistral Memory Tagging",
     "product": "Core",
@@ -820,6 +811,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2097437,
+    "summary": "Add a three-dot context menu with actions to the Resume Card",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-24T22:54:00Z",
+    "resolvedAt": "2026-12-07T21:54:53Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2099265,
     "summary": "Prototype memories telemetry dashboard",
     "product": "Core",
@@ -847,6 +847,24 @@
   },
   {
     "source": "bugzilla",
+    "id": 2101105,
+    "summary": "Smart Window memories scheduler retries after 2 minutes on engine creation failure",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-03T16:13:39Z",
+    "resolvedAt": "2026-12-04T19:45:38Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1973906,
+    "summary": "Ensure every backend reports a token count",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2025-06-25T09:21:38Z",
+    "resolvedAt": "2026-12-06T13:09:52Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1990708,
     "summary": "Crash in [@ mozilla::dom::InferenceSession::Init]",
     "product": "Core",
@@ -862,6 +880,15 @@
     "component": "Machine Learning: On Device",
     "filedAt": "2025-10-03T14:17:29Z",
     "resolvedAt": "2026-10-16T04:30:23Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1993422,
+    "summary": "ml/OPFS.sys.mjs: getDirectoryHandleFromOPFS: Failed to fetch https://model-hub.mozilla.org/...: DOMException: Security error when calling GetDirectory",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2025-10-09T08:06:18Z",
+    "resolvedAt": "2026-12-07T14:54:18Z"
   },
   {
     "source": "bugzilla",
@@ -1123,15 +1150,6 @@
     "component": "Machine Learning: On Device",
     "filedAt": "2026-08-24T23:08:50Z",
     "resolvedAt": "2026-09-25T04:41:39Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067113,
-    "summary": "Implement End-to-End Performance Coverage for Smart Window overhead",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-08-27T12:28:31Z",
-    "resolvedAt": "2026-09-08T22:23:03Z"
   },
   {
     "source": "bugzilla",
@@ -1504,6 +1522,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2091535,
+    "summary": "Allow PageExtractor consumers read the metadata a page declares about itself",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-11-10T20:31:09Z",
+    "resolvedAt": "2026-12-05T21:04:22Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2092189,
     "summary": "Pass purpose from MLEngine consumers",
     "product": "Core",
@@ -1627,6 +1654,15 @@
     "component": "Machine Learning: On Device",
     "filedAt": "2026-11-25T06:16:28Z",
     "resolvedAt": "2026-11-25T21:14:53Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2099419,
+    "summary": "Decommission old llama.cpp infrastructures in the JS Inference process",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-11-30T20:50:42Z",
+    "resolvedAt": "2026-12-05T21:04:44Z"
   },
   {
     "source": "bugzilla",
@@ -1846,6 +1882,33 @@
   },
   {
     "source": "bugzilla",
+    "id": 2046531,
+    "summary": "Intermittent TV TEST-UNEXPECTED-TIMEOUT | browser/components/aiwindow/ui/test/browser/browser_aiwindow_smartbar_input_cta.js | application timed out after 740.0 seconds with no output",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-06-10T18:00:44Z",
+    "resolvedAt": "2026-12-05T06:36:03Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2046533,
+    "summary": "Intermittent TV browser/components/aiwindow/ui/test/browser/browser_smartwindow_history_thumbnails.js | smartwindow history thumbnails / when user searches for history results / when the user clicks on an item / records a history_click event - Tes",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-06-10T18:07:43Z",
+    "resolvedAt": "2026-12-05T06:46:47Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2048743,
+    "summary": "Intermittent browser/components/aiwindow/ui/test/browser/browser_smartwindow_smartbar_model_select.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-06-18T19:58:17Z",
+    "resolvedAt": "2026-12-05T06:34:49Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2050421,
     "summary": "[Nova] Summarize button in the Chatbot sidebar panel does not match the Nova Figma design",
     "product": "Core",
@@ -1873,30 +1936,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2052369,
-    "summary": "Smart Window perf: eliminate per-keystroke full-doc work in the smartbar / multiline editor",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-07-02T21:13:39Z",
-    "resolvedAt": "2026-09-06T09:35:37Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2053495,
     "summary": "Remove mistralRelease pref after Fx155 releases",
     "product": "Core",
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-07-08T17:02:34Z",
     "resolvedAt": "2026-11-04T09:45:45Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2054460,
-    "summary": "The Tab groups are not properly displayed for the Smart bar suggestions list",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-07-13T12:36:21Z",
-    "resolvedAt": "2026-09-07T21:12:49Z"
   },
   {
     "source": "bugzilla",
@@ -1960,6 +2005,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-07-27T13:05:47Z",
     "resolvedAt": "2026-09-26T04:28:38Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2058303,
+    "summary": "Assistant response concludes / cuts off early",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-07-27T21:26:12Z",
+    "resolvedAt": "2026-12-07T18:59:25Z"
   },
   {
     "source": "bugzilla",
@@ -2095,24 +2149,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-08-06T01:24:21Z",
     "resolvedAt": "2026-09-25T04:41:20Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2061458,
-    "summary": "Smart Window NL action telemetry gaps",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-06T19:01:59Z",
-    "resolvedAt": "2026-09-06T20:39:26Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2061465,
-    "summary": "Add the browser action `close_tabs` and `group_tabs` to NL actions telemetry",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-06T19:10:53Z",
-    "resolvedAt": "2026-09-06T20:39:29Z"
   },
   {
     "source": "bugzilla",
@@ -2278,15 +2314,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2064649,
-    "summary": "The Exa Source Citations More panel will now show all citations after resizing the Sidebar",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-19T10:11:01Z",
-    "resolvedAt": "2026-09-06T20:39:32Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2064735,
     "summary": "PUWYLO confirmation cards become non-functional \"Retry\" prompts after restart",
     "product": "Core",
@@ -2446,15 +2473,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-08-31T18:21:46Z",
     "resolvedAt": "2026-10-17T03:43:08Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067905,
-    "summary": "Transition AITab schema to A2UI type schema for a more LLM friendly architecture",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-31T19:56:11Z",
-    "resolvedAt": "2026-09-06T09:35:40Z"
   },
   {
     "source": "bugzilla",
@@ -2770,15 +2788,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-07T14:58:21Z",
     "resolvedAt": "2026-09-24T04:56:39Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2070138,
-    "summary": "Black border around smartbar",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-08T10:54:40Z",
-    "resolvedAt": "2026-09-08T22:28:46Z"
   },
   {
     "source": "bugzilla",
@@ -4447,6 +4456,24 @@
   },
   {
     "source": "bugzilla",
+    "id": 2089218,
+    "summary": "Smart Window user feedback metadata fails Glean validation",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-04T22:42:01Z",
+    "resolvedAt": "2026-12-07T18:59:49Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2089221,
+    "summary": "Some Smart Window feedback chat logs fail Glean validation",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-04T23:03:47Z",
+    "resolvedAt": "2026-12-07T18:59:52Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2089668,
     "summary": "[Research Agent][FE] Recommended badge on the Smart Window clarifying question card has insufficient color contrast",
     "product": "Core",
@@ -4480,6 +4507,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-11-06T12:57:18Z",
     "resolvedAt": "2026-11-12T22:06:16Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2090220,
+    "summary": "AI chatbot sidebar onboarding shows the \"Choose an AI chatbot\" heading twice",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-06T16:46:04Z",
+    "resolvedAt": "2026-12-05T21:04:19Z"
   },
   {
     "source": "bugzilla",
@@ -4717,6 +4753,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2092785,
+    "summary": "Make Smart Window sub-features use RegionLocaleMap for region and locale availability",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-14T00:47:50Z",
+    "resolvedAt": "2026-12-06T09:06:42Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2093273,
     "summary": "The Auto model is displayed when selecting Qwen from the Single page Onboarding model",
     "product": "Core",
@@ -4768,6 +4813,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-11-19T01:22:31Z",
     "resolvedAt": "2026-11-25T04:04:23Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2094966,
+    "summary": "Intermittent browser/components/aiwindow/ui/test/browser/browser_smartwindow_action_log_model.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-19T05:36:21Z",
+    "resolvedAt": "2026-12-05T21:54:36Z"
   },
   {
     "source": "bugzilla",
@@ -4903,6 +4957,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-12-02T16:03:47Z",
     "resolvedAt": "2026-12-03T04:22:04Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2100896,
+    "summary": "make Smartbar test submits pick chat, move feature test helpers into mochia subdirectories for aiwindow AGENTS.md and TESTING.md",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-03T09:38:15Z",
+    "resolvedAt": "2026-12-05T21:04:51Z"
   },
   {
     "source": "bugzilla",
