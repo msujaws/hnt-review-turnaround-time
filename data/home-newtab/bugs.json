@@ -397,6 +397,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2035181,
+    "summary": "[macOS] Weather widget size options context menu can't be accessed via Screen Reader commands",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-04-27T12:25:36Z",
+    "resolvedAt": "2026-12-07T23:29:26Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2035476,
     "summary": "Billboard card context menu opens outside the card instead of being anchored to the Contextual menu button",
     "product": "Firefox",
@@ -439,15 +448,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-05-25T12:25:28Z",
     "resolvedAt": "2026-11-13T04:50:59Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2042496,
-    "summary": "Fx wallpapers lack accessible names in Customize panel",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-05-26T17:46:04Z",
-    "resolvedAt": "2026-09-09T04:17:08Z"
   },
   {
     "source": "bugzilla",
@@ -1090,15 +1090,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2066639,
-    "summary": "Privacy widget - Update CTA and spacing around the widget",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-25T23:58:11Z",
-    "resolvedAt": "2026-09-09T16:33:58Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066847,
     "summary": "Record which surface opened the New Tab customize panel",
     "product": "Firefox",
@@ -1141,15 +1132,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-08-31T13:59:26Z",
     "resolvedAt": "2026-09-17T13:19:59Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067757,
-    "summary": "Remove version 155 train-hop shim for the trending.svg icon rename in newtab",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-31T14:01:19Z",
-    "resolvedAt": "2026-09-09T21:13:36Z"
   },
   {
     "source": "bugzilla",
@@ -1339,15 +1321,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-08T17:05:46Z",
     "resolvedAt": "2026-09-10T09:12:30Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2070290,
-    "summary": "Newtab context menus no longer match user theme",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-08T17:19:33Z",
-    "resolvedAt": "2026-09-09T04:19:47Z"
   },
   {
     "source": "bugzilla",
@@ -3295,6 +3268,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2092605,
+    "summary": "Setting ntp_text doesn't update search field text in Nova",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-13T16:09:15Z",
+    "resolvedAt": "2026-12-07T21:54:42Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2092722,
     "summary": "getUserMonthlyActivity reads all the history visits instead of the last 28 days",
     "product": "Firefox",
@@ -3556,6 +3538,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2095247,
+    "summary": "Always restore the generateFeedUrl stub in withFullyLoadedAboutHome() in the about:home cache tests",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-19T19:42:03Z",
+    "resolvedAt": "2026-12-08T04:18:36Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2095459,
     "summary": "Travel widget hotel specific Hotels search gives error on Kayak redirect",
     "product": "Firefox",
@@ -3598,6 +3589,15 @@
     "component": "New Tab Page",
     "filedAt": "2026-11-23T20:57:33Z",
     "resolvedAt": "2026-11-25T04:05:14Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2097270,
+    "summary": "Ads-Client can throw an error if an unrecognized MozAdsIabContentTaxonomy is passed",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-24T16:20:50Z",
+    "resolvedAt": "2026-12-08T08:58:15Z"
   },
   {
     "source": "bugzilla",
@@ -3661,6 +3661,15 @@
     "component": "New Tab Page",
     "filedAt": "2026-11-27T21:22:36Z",
     "resolvedAt": "2026-11-30T19:18:29Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2098773,
+    "summary": "Remove the WidgetManager version check shim from ExtensionWidgetsFeed",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-27T21:23:01Z",
+    "resolvedAt": "2026-12-08T04:18:45Z"
   },
   {
     "source": "bugzilla",
