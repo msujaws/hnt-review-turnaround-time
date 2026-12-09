@@ -451,6 +451,24 @@
   },
   {
     "source": "bugzilla",
+    "id": 2044733,
+    "summary": "On new-tab page tasks widget, the Completed section has a focus-outline that's clipped on left side",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-06-03T16:33:04Z",
+    "resolvedAt": "2026-12-09T15:08:21Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2044943,
+    "summary": "Weather widget MIA (enabled but not visible on the new tab page)",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-06-04T09:55:57Z",
+    "resolvedAt": "2026-12-09T18:09:38Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2046503,
     "summary": "Widgets listed in about:preferences should be dynamically rendered from WidgetsRegistry.mjs",
     "product": "Firefox",
@@ -514,6 +532,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2054937,
+    "summary": "Delay in loading widget picture of the day image when tab is opened in a container",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-07-14T14:05:37Z",
+    "resolvedAt": "2026-12-08T23:34:03Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2054943,
     "summary": "Picture of the day widget: Author/License label should be truncated to two lines and … when extra long",
     "product": "Firefox",
@@ -529,6 +556,15 @@
     "component": "New Tab Page",
     "filedAt": "2026-07-20T17:46:13Z",
     "resolvedAt": "2026-10-29T03:45:05Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2056437,
+    "summary": "New Tab panel-list menu separators are not flush with the menu edges",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-07-21T01:31:55Z",
+    "resolvedAt": "2026-12-09T18:34:00Z"
   },
   {
     "source": "bugzilla",
@@ -550,30 +586,30 @@
   },
   {
     "source": "bugzilla",
-    "id": 2057274,
-    "summary": "Add \"sponsored position\" Flag to pocket.impression Glean event",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-07-23T16:07:48Z",
-    "resolvedAt": "2026-09-10T09:10:38Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2057279,
-    "summary": "Add \"sponsored position\" Flag to topsites.impression Glean event",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-07-23T16:27:23Z",
-    "resolvedAt": "2026-09-10T04:45:02Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2057302,
     "summary": "Crossword widget - Add \"See theme articles\" menu item",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-07-23T17:59:01Z",
     "resolvedAt": "2026-11-25T09:09:44Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2057402,
+    "summary": "\"Picture of the Day\" widget's 3-dot-menu button jumps rightward when clicked",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-07-24T05:12:09Z",
+    "resolvedAt": "2026-12-08T23:19:25Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2057404,
+    "summary": "New-tab page widgets 3-dot-menu contents spill out of the menu, if the viewport is too short for the full menu to be shown anchored to the button",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-07-24T05:30:23Z",
+    "resolvedAt": "2026-12-08T23:16:44Z"
   },
   {
     "source": "bugzilla",
@@ -811,15 +847,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2063266,
-    "summary": "error installing newtab after bug 2025793",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-13T12:48:35Z",
-    "resolvedAt": "2026-09-10T19:35:28Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2063320,
     "summary": "Per-widget Jest fixtures for Stocks, Privacy and Picture of the Day omit widgets.enabled",
     "product": "Firefox",
@@ -880,15 +907,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-08-17T12:32:08Z",
     "resolvedAt": "2026-11-20T13:36:03Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2064543,
-    "summary": "Ads telemetry UniFFI callback leak on quit",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-18T21:38:15Z",
-    "resolvedAt": "2026-09-10T09:11:05Z"
   },
   {
     "source": "bugzilla",
@@ -1036,60 +1054,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2066557,
-    "summary": "Support Multiple Custom Wallpapers: Storage and migration",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-25T18:38:24Z",
-    "resolvedAt": "2026-09-10T04:45:39Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066561,
-    "summary": "Support Multiple Custom Wallpapers: Add a \"Your images\" folder to the wallpaper picker",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-25T18:40:58Z",
-    "resolvedAt": "2026-09-10T04:45:43Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066562,
-    "summary": "Support Multiple Custom Wallpapers: Allow deleting a saved custom wallpaper",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-25T18:42:16Z",
-    "resolvedAt": "2026-09-10T04:45:46Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066565,
-    "summary": "Support Multiple Custom Wallpapers: Preserve retired shipped used wallpapers",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-25T18:46:33Z",
-    "resolvedAt": "2026-09-10T04:45:50Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066566,
-    "summary": "Support Multiple Custom Wallpapers: Back up every saved custom wallpaper",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-25T18:48:18Z",
-    "resolvedAt": "2026-09-10T04:45:54Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066567,
-    "summary": "Support Multiple Custom Wallpapers: Save POTD images into \"Your images\"",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-25T18:50:00Z",
-    "resolvedAt": "2026-09-10T04:46:00Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066847,
     "summary": "Record which surface opened the New Tab customize panel",
     "product": "Firefox",
@@ -1132,15 +1096,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-08-31T13:59:26Z",
     "resolvedAt": "2026-09-17T13:19:59Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067845,
-    "summary": "Support Multiple Custom Wallpapers: Add telemetry",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-31T17:10:55Z",
-    "resolvedAt": "2026-09-10T04:46:17Z"
   },
   {
     "source": "bugzilla",
@@ -1225,24 +1180,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2069119,
-    "summary": "Remove the unused partner link attribution paths from newtab",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-03T21:02:19Z",
-    "resolvedAt": "2026-09-10T09:12:05Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2069383,
-    "summary": "New Tab does not pick up High Contrast Mode on Linux and macOS",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-04T14:37:13Z",
-    "resolvedAt": "2026-09-10T16:31:48Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2069430,
     "summary": "Newtab layouts with different number of rows/cards per col breakpoints",
     "product": "Firefox",
@@ -1315,15 +1252,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2070284,
-    "summary": "The customization panel should reset when closed",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-08T17:05:46Z",
-    "resolvedAt": "2026-09-10T09:12:30Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2070294,
     "summary": "Newtab section context menu buttons are wrong colour",
     "product": "Firefox",
@@ -1351,30 +1279,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2070362,
-    "summary": "Add section variantId and sourceSectionId telemetry to newtab content impression & click events",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-08T21:27:30Z",
-    "resolvedAt": "2026-09-10T21:48:30Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2070368,
     "summary": "Update WallpaperFeatureHighlight to allow for alternate strings to be injected",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-09-08T21:58:20Z",
     "resolvedAt": "2026-10-10T08:49:52Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2070615,
-    "summary": "Remove leftover comment",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-09T16:46:52Z",
-    "resolvedAt": "2026-09-10T09:12:49Z"
   },
   {
     "source": "bugzilla",
@@ -3814,5 +3724,23 @@
     "component": "New Tab Page",
     "filedAt": "2026-12-03T15:23:22Z",
     "resolvedAt": "2026-12-04T07:17:33Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2102974,
+    "summary": "Remove mediaIconsPath and use resource://content-accessible/media/ for New Tab play/pause icons now that Firefox 162 is on Release",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-08T20:12:45Z",
+    "resolvedAt": "2026-12-09T08:53:38Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2102980,
+    "summary": "Remove the Firefox 162 version check for the Custom Widgets sidebar call to action now that 162 is on Release",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-08T20:14:15Z",
+    "resolvedAt": "2026-12-09T03:40:53Z"
   }
 ]
