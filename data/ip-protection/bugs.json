@@ -181,51 +181,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2068264,
-    "summary": "Add a new component to the IP Protection panel for rule applied",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-09-01T20:56:17Z",
-    "resolvedAt": "2026-09-10T04:46:29Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2068268,
-    "summary": "Add a new section to the IP Protection panel for setting/managing site rules",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-09-01T21:01:27Z",
-    "resolvedAt": "2026-09-10T04:46:32Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2068276,
-    "summary": "Add new toolbar icon state for applied inclusion",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-09-01T21:25:50Z",
-    "resolvedAt": "2026-09-10T04:46:36Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2068281,
-    "summary": "Update copy for the Get Started state of the IP Protection panel",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-09-01T21:49:31Z",
-    "resolvedAt": "2026-09-10T04:46:40Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2068287,
-    "summary": "Create a new sub-pane for built-in VPN rules in settings",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-09-01T22:13:32Z",
-    "resolvedAt": "2026-09-10T04:46:43Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2068545,
     "summary": "[META] [QA] [QA-5684] QA request for Free VPN integration (Fx 157)",
     "product": "Firefox",
@@ -646,6 +601,15 @@
     "component": "IP Protection",
     "filedAt": "2026-10-16T18:10:37Z",
     "resolvedAt": "2026-10-17T09:58:42Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2083074,
+    "summary": "Remove unused strings from ipProtection.ftl",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-10-16T18:15:17Z",
+    "resolvedAt": "2026-12-08T18:39:40Z"
   },
   {
     "source": "bugzilla",
@@ -1141,5 +1105,23 @@
     "component": "IP Protection",
     "filedAt": "2026-12-03T14:38:15Z",
     "resolvedAt": "2026-12-04T03:48:11Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2101572,
+    "summary": "Remove custom large font sizes in VPN panel (network error state, paused state, panel header)",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-12-04T16:05:38Z",
+    "resolvedAt": "2026-12-08T18:40:28Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2102331,
+    "summary": "Add preview file for auto-on strings",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-12-07T14:57:01Z",
+    "resolvedAt": "2026-12-09T03:40:13Z"
   }
 ]
