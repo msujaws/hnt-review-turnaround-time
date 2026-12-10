@@ -721,6 +721,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2093439,
+    "summary": "Rerun on-device Memories generation evals",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-16T15:04:47Z",
+    "resolvedAt": "2026-12-09T15:03:22Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2093565,
     "summary": "[models] allow model to call searchTheWeb 3 times beofre returning; dont call search_handoff",
     "product": "Core",
@@ -853,6 +862,15 @@
     "component": "Machine Learning: General",
     "filedAt": "2026-12-03T16:13:39Z",
     "resolvedAt": "2026-12-04T19:45:38Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2102543,
+    "summary": "Allow multiple / in model provider name for OpenAI backend",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-07T21:53:42Z",
+    "resolvedAt": "2026-12-09T03:40:31Z"
   },
   {
     "source": "bugzilla",
@@ -1153,24 +1171,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2068580,
-    "summary": "Update llama.cpp metal backend",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-09-02T13:02:21Z",
-    "resolvedAt": "2026-09-10T21:47:51Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2068758,
-    "summary": "Perma macosx 15 opt toolkit/components/ml/tests/browser/browser_ml_native.js | This test exceeded the timeout threshold. It should be rewritten or split up. If that's not possible, use requestLongerTimeout(N), but only | single tracking bug",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-09-02T20:32:06Z",
-    "resolvedAt": "2026-09-10T21:47:54Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2069021,
     "summary": "Add perftesting utilities to support end-to-end performance testing",
     "product": "Core",
@@ -1195,15 +1195,6 @@
     "component": "Machine Learning: On Device",
     "filedAt": "2026-09-08T13:38:41Z",
     "resolvedAt": "2026-09-25T21:52:06Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2070374,
-    "summary": "Update ML Form Autofill processing achiecture to remove tags that appear in all fields in the form",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-09-08T22:34:08Z",
-    "resolvedAt": "2026-09-10T04:47:10Z"
   },
   {
     "source": "bugzilla",
@@ -1756,6 +1747,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2014489,
+    "summary": "Intermittent TV browser/components/aiwindow/ui/test/browser/browser_smartwindow_tab_move.js | Shutdown - leaked 1 window(s) until shutdown [url = about:blank]",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-02-04T16:30:15Z",
+    "resolvedAt": "2026-12-09T09:31:08Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2014499,
     "summary": "Add a Groups section to the Smart Window mentions panel",
     "product": "Core",
@@ -1765,12 +1765,30 @@
   },
   {
     "source": "bugzilla",
+    "id": 2016647,
+    "summary": "Frequent browser/components/aiwindow/ui/test/browser/browser_smartwindow_shortcut.js | test_addressbar_shortcut_smartwindow - Uncaught exception in test - Waiting for URL bar input field to be focused - timed out after 50 tries.",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-02-13T07:59:39Z",
+    "resolvedAt": "2026-12-09T09:31:07Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2017819,
     "summary": "Intermittent TV browser/components/aiwindow/ui/test/browser/browser_smartwindow_tab_switching.js | test_tab_switch_shows_starters_for_empty_conversation - Uncaught exception in test - Starters should be hidden for conversation with messages - threw except",
     "product": "Core",
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-02-19T06:57:14Z",
     "resolvedAt": "2026-11-25T09:48:57Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2018229,
+    "summary": "Intermittent browser/components/aiwindow/ui/test/browser/browser_aiwindow_smartbar_mentions.js | This test exceeded the timeout threshold. It should be rewritten or split up. If that's not possible, use requestLongerTimeout(N) | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-02-20T15:03:58Z",
+    "resolvedAt": "2026-12-09T09:31:12Z"
   },
   {
     "source": "bugzilla",
@@ -1792,12 +1810,39 @@
   },
   {
     "source": "bugzilla",
+    "id": 2021807,
+    "summary": "Intermittent TV browser/components/aiwindow/ui/test/browser/browser_smartwindow_disclaimer.js | test_smartwindow_disclaimer_visibility - Test timed out",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-03-08T23:46:40Z",
+    "resolvedAt": "2026-12-09T09:31:10Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2022097,
     "summary": "Intermittent browser/components/aiwindow/ui/test/browser/browser_smartwindow_prompts.js | single tracking bug",
     "product": "Core",
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-03-10T02:59:46Z",
     "resolvedAt": "2026-11-25T15:42:33Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2023047,
+    "summary": "Intermittent TV browser/components/aiwindow/ui/test/browser/browser_aiwindow_smartbar_keyboard_navigation.js | test_smartbar_sidebar_keyboard_horizontal_arrows - Test timed out",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-03-13T04:14:57Z",
+    "resolvedAt": "2026-12-09T09:31:08Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2024675,
+    "summary": "Intermittent leakcheck large nsGlobalWindowInner | browser/components/aiwindow/ui/test/browser/browser.toml",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-03-19T14:58:59Z",
+    "resolvedAt": "2026-12-09T09:31:09Z"
   },
   {
     "source": "bugzilla",
@@ -1819,6 +1864,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2027143,
+    "summary": "Intermittent TV browser/components/aiwindow/ui/test/browser/browser_aiwindow_smartbar_context_chips.js | This test exceeded the timeout threshold. It should be rewritten or split up. If that's not possible, use requestLongerTimeout(N), bu",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-03-27T20:49:15Z",
+    "resolvedAt": "2026-12-09T09:31:12Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2027583,
     "summary": "High frequency browser/components/aiwindow/ui/test/browser/browser_smartwindow_tab_switching.js | This test exceeded the timeout threshold. It should be rewritten or split up. If that's not possible, use requestLongerTimeout(N) | single tracking bug",
     "product": "Core",
@@ -1834,6 +1888,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-03-30T04:41:59Z",
     "resolvedAt": "2026-11-25T09:49:21Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2028287,
+    "summary": "High frequency browser/components/aiwindow/ui/test/browser/browser_smartwindow_tab_move.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-03-31T22:03:05Z",
+    "resolvedAt": "2026-12-09T09:21:57Z"
   },
   {
     "source": "bugzilla",
@@ -1873,6 +1936,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2036570,
+    "summary": "Intermittent browser/components/aiwindow/ui/test/browser/browser_smartwindow_chat_browser_tabbable.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-05-02T10:04:34Z",
+    "resolvedAt": "2026-12-09T09:31:13Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2041489,
     "summary": "High frequency  browser/components/aiwindow/ui/test/browser/browser_aiwindow_switcher.js | Shutdown - leaked window until shutdown [url = about:newtab]",
     "product": "Core",
@@ -1888,6 +1960,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-05-27T04:20:04Z",
     "resolvedAt": "2026-11-25T09:49:33Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2044240,
+    "summary": "Intermittent TV browser/components/aiwindow/ui/test/browser/browser_run_search_back_navigation.js | test_runSearch_marks_serp_entry_as_interacted - Uncaught exception in test - NotSupportedError: WindowGlobalParent.getActor: Window protocol 'PageExtractor",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-06-02T07:45:11Z",
+    "resolvedAt": "2026-12-09T09:31:07Z"
   },
   {
     "source": "bugzilla",
@@ -1927,12 +2008,30 @@
   },
   {
     "source": "bugzilla",
+    "id": 2047773,
+    "summary": "Intermittent TV TEST-UNEXPECTED-TIMEOUT | browser/components/aiwindow/ui/test/browser/browser_aiwindow_smartbar_context_paste.js | application timed out after 740.0 seconds with no output",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-06-15T22:27:31Z",
+    "resolvedAt": "2026-12-09T09:31:09Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2048743,
     "summary": "Intermittent browser/components/aiwindow/ui/test/browser/browser_smartwindow_smartbar_model_select.js | single tracking bug",
     "product": "Core",
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-06-18T19:58:17Z",
     "resolvedAt": "2026-12-05T06:34:49Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2049556,
+    "summary": "TV  | browser/components/aiwindow/ui/test/browser/browser_aiwindow_ask_button.js | application timed out after 740.0 seconds with no output - single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-06-23T05:25:57Z",
+    "resolvedAt": "2026-12-09T09:31:10Z"
   },
   {
     "source": "bugzilla",
@@ -1972,6 +2071,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2053903,
+    "summary": "Perma TV TEST-UNEXPECTED-TIMEOUT | browser/components/aiwindow/ui/test/browser/browser_aiwindow_immersive.js | application timed out after 740.0 seconds with no output",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-07-09T19:45:25Z",
+    "resolvedAt": "2026-12-09T09:31:05Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2055099,
     "summary": "Frequent win asan browser/components/aiwindow/ui/test/browser/browser_aiwindow_smartbar_telemetry.js | This test exceeded the timeout threshold. It should be rewritten or split up. If that's not possible, use requestLongerTimeout(N), but only as",
     "product": "Core",
@@ -2008,6 +2116,33 @@
   },
   {
     "source": "bugzilla",
+    "id": 2057483,
+    "summary": "Intermittent TV TEST-UNEXPECTED-TIMEOUT | browser/components/aiwindow/ui/test/browser/browser_smartwindow_manage_tabs_tool.js | application timed out after 740.0 seconds with no output",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-07-24T10:53:46Z",
+    "resolvedAt": "2026-12-09T09:31:07Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2057548,
+    "summary": "browser_aiwindow_smartbar_context_paste.js fails on Linux 22.04 when browser.nova.enabled is true",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-07-24T13:54:59Z",
+    "resolvedAt": "2026-12-09T09:21:54Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2057552,
+    "summary": "browser/components/aiwindow/ui/test/browser/browser.toml fails on Linux TSan when browser.nova.enabled is true",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-07-24T13:55:31Z",
+    "resolvedAt": "2026-12-09T09:21:57Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2057573,
     "summary": "[Monitor Agent][FE] Add Monitor Feature callout",
     "product": "Core",
@@ -2017,12 +2152,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2058028,
-    "summary": "The Menus/Panels from the Smart Window homepage will move position if the user Holds the left mouse click and releases it anywhere else",
+    "id": 2057824,
+    "summary": "Intermittent TV browser/components/aiwindow/ui/test/browser/browser_aiwindow_new_chat_button.js | single tracking bug",
     "product": "Core",
     "component": "Machine Learning: Frontend",
-    "filedAt": "2026-07-27T09:35:10Z",
-    "resolvedAt": "2026-09-10T04:45:16Z"
+    "filedAt": "2026-07-26T11:07:41Z",
+    "resolvedAt": "2026-12-09T09:31:10Z"
   },
   {
     "source": "bugzilla",
@@ -2260,15 +2395,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2063156,
-    "summary": "Audit skipped submitChatMessage behavior for resume conversations",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-13T03:33:09Z",
-    "resolvedAt": "2026-09-10T09:10:53Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2063562,
     "summary": "Restoring a Closed Tab group from the Organize Tabs panel will see some tabs as dupes",
     "product": "Core",
@@ -2284,6 +2410,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-08-14T11:00:00Z",
     "resolvedAt": "2026-09-12T09:40:38Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2063755,
+    "summary": "Intermittent TV browser/components/aiwindow/ui/test/browser/browser_aiwindow_agent_monitor_chat.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-08-15T00:01:30Z",
+    "resolvedAt": "2026-12-09T09:31:12Z"
   },
   {
     "source": "bugzilla",
@@ -2422,15 +2557,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2067813,
-    "summary": "Make \"Pages to watch\" URL a clickable context chip in the monitor task flow",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-31T15:48:12Z",
-    "resolvedAt": "2026-09-10T04:46:14Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2067865,
     "summary": "PUWYLO: card component on New Tab",
     "product": "Core",
@@ -2500,15 +2626,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-08-31T18:21:46Z",
     "resolvedAt": "2026-10-17T03:43:08Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067919,
-    "summary": "Frequent out of memory: 0x0000000000101000 bytes requested [@ mozalloc_handle_oom] | single tracking bug",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-31T20:22:54Z",
-    "resolvedAt": "2026-09-10T04:46:21Z"
   },
   {
     "source": "bugzilla",
@@ -3070,6 +3187,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2072644,
+    "summary": "Sometimes the switch button from the edit sources smart form fill panel is moved to the right",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-09-16T14:19:46Z",
+    "resolvedAt": "2026-12-09T19:18:17Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2072664,
     "summary": "The Edit Sources button from the Smart autofill should be disabled when there are no sources available",
     "product": "Core",
@@ -3103,6 +3229,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-17T00:36:22Z",
     "resolvedAt": "2026-09-19T09:10:57Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2072805,
+    "summary": "AITab [FE] - page loading/generated state after trigger from tab/tabgroup/tabselection menu",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-09-17T02:01:29Z",
+    "resolvedAt": "2026-12-09T03:38:35Z"
   },
   {
     "source": "bugzilla",
@@ -3961,6 +4096,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2083436,
+    "summary": "Intermittent TV browser/components/aiwindow/ui/test/browser/browser_aiwindow_smartbar_focus.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-10-18T08:10:58Z",
+    "resolvedAt": "2026-12-09T09:31:11Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2083764,
     "summary": "Update the memories sensitive info keywords regex list for UK items",
     "product": "Core",
@@ -4438,6 +4582,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2088733,
+    "summary": "Intermittent TEST-UNEXPECTED-TIMEOUT | browser/components/aiwindow/ui/test/browser/browser_smartwindow_aitab_callout.js | application timed out after 740.0 seconds with no output",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-04T01:34:58Z",
+    "resolvedAt": "2026-12-09T09:31:11Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2088877,
     "summary": "Perma browser/components/aiwindow/models/tests/browser/browser_prompt_loader_chat_system_prompt.js | test_buildChatSystemPrompt_uses_manifest_order - # Pages (generate_page) appears in manifest order - -1 > 9562 when Gecko 161 merges to beta on 2026-11-05",
     "product": "Core",
@@ -4570,6 +4723,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-11-06T18:36:38Z",
     "resolvedAt": "2026-11-18T22:39:02Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2090284,
+    "summary": "Intermittent TV browser/components/aiwindow/ui/test/browser/aitab/browser_aitab_heading_font.js | AI Tab heading font / downloading / downloads the font and renders the h1 with it - The font is downloaded once - 0 == 1",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-06T19:13:52Z",
+    "resolvedAt": "2026-12-09T09:21:56Z"
   },
   {
     "source": "bugzilla",
@@ -4951,6 +5113,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2099247,
+    "summary": "Remove \"deciding best model\" text",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-30T14:36:24Z",
+    "resolvedAt": "2026-12-09T03:39:20Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2099416,
     "summary": "High frequency [Tier 2]  browser/components/genai/tests/browser/browser_chat_sidebar.js | single tracking bug",
     "product": "Core",
@@ -4984,6 +5155,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-12-01T07:18:07Z",
     "resolvedAt": "2026-12-02T10:36:43Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2099539,
+    "summary": "intermittent browser/components/aiwindow/ui/test/browser/browser_aiwindow_agent_monitor_item.js | test_check_now_button_re_enables_itself - The button starts out unavailable - false == true",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-01T07:18:27Z",
+    "resolvedAt": "2026-12-09T03:39:29Z"
   },
   {
     "source": "bugzilla",
@@ -5029,6 +5209,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-12-04T15:29:19Z",
     "resolvedAt": "2026-12-08T04:19:04Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2101961,
+    "summary": "move the root Smart Window browser tests into Mochia subdirectories with shared setup helpers",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-06T00:57:07Z",
+    "resolvedAt": "2026-12-09T08:53:28Z"
   },
   {
     "source": "bugzilla",
@@ -5191,5 +5380,14 @@
     "component": "Machine Learning: Models",
     "filedAt": "2026-11-30T11:25:15Z",
     "resolvedAt": "2026-12-01T15:35:37Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2099427,
+    "summary": "[models] limit chat length to 50",
+    "product": "Core",
+    "component": "Machine Learning: Models",
+    "filedAt": "2026-11-30T21:18:26Z",
+    "resolvedAt": "2026-12-09T03:39:27Z"
   }
 ]

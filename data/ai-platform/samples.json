@@ -1,26 +1,6 @@
 [
   {
     "source": "phab",
-    "id": "PHID-DREV-tf3tcb23ukfuj3wp3nhe",
-    "revisionId": 322474,
-    "author": "nordzilla",
-    "reviewer": "valentinp",
-    "requestedAt": "2026-09-10T17:31:11.000Z",
-    "firstActionAt": "2026-09-11T14:08:37.000Z",
-    "tatBusinessHours": 4.623888888888889
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-ho5jskwvvkivii2pqcsd",
-    "revisionId": 323155,
-    "author": "nordzilla",
-    "reviewer": "valentinp",
-    "requestedAt": "2026-09-10T17:31:13.000Z",
-    "firstActionAt": "2026-09-11T14:08:12.000Z",
-    "tatBusinessHours": 4.616388888888889
-  },
-  {
-    "source": "phab",
     "id": "PHID-DREV-nm73duzdnktukxqxa5wb",
     "revisionId": 325375,
     "author": "valentinp",
@@ -81,16 +61,6 @@
   },
   {
     "source": "phab",
-    "id": "PHID-DREV-4aasgus5mo6vr7tkwwsz",
-    "revisionId": 325104,
-    "author": "gregtatum",
-    "reviewer": "nordzilla",
-    "requestedAt": "2026-09-10T18:22:15.000Z",
-    "firstActionAt": "2026-09-14T21:57:09.000Z",
-    "tatBusinessHours": 18.629166666666666
-  },
-  {
-    "source": "phab",
     "id": "PHID-DREV-mwa6cg3pig7kn5ajixnl",
     "revisionId": 326298,
     "author": "nordzilla",
@@ -118,16 +88,6 @@
     "requestedAt": "2026-09-15T17:52:46Z",
     "firstActionAt": "2026-09-15T18:38:20Z",
     "tatBusinessHours": 0.7594444444444445
-  },
-  {
-    "source": "github",
-    "id": 259,
-    "repo": "Firefox-AI/MLPA",
-    "author": "noahpodgurski",
-    "reviewer": "subpath",
-    "requestedAt": "2026-09-10T19:08:43Z",
-    "firstActionAt": "2026-09-16T08:39:36Z",
-    "tatBusinessHours": 25.85472222222222
   },
   {
     "source": "github",
@@ -188,16 +148,6 @@
     "requestedAt": "2026-09-17T16:44:40.000Z",
     "firstActionAt": "2026-09-17T17:42:45.000Z",
     "tatBusinessHours": 0.9680555555555556
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-mityomwjaybm5n2ua6on",
-    "revisionId": 325105,
-    "author": "gregtatum",
-    "reviewer": "nordzilla",
-    "requestedAt": "2026-09-10T18:22:18.000Z",
-    "firstActionAt": "2026-09-17T23:21:44.000Z",
-    "tatBusinessHours": 42.62833333333333
   },
   {
     "source": "phab",
@@ -318,16 +268,6 @@
     "requestedAt": "2026-09-16T22:15:23.000Z",
     "firstActionAt": "2026-09-22T13:00:58.000Z",
     "tatBusinessHours": 24.016111111111112
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-ntz2i4oncb66bi4s7jyi",
-    "revisionId": 325106,
-    "author": "gregtatum",
-    "reviewer": "nordzilla",
-    "requestedAt": "2026-09-10T18:22:20.000Z",
-    "firstActionAt": "2026-09-22T00:06:02.000Z",
-    "tatBusinessHours": 58.62777777777777
   },
   {
     "source": "github",
@@ -2848,5 +2788,25 @@
     "firstActionAt": "2026-12-08T13:40:31Z",
     "repo": "Firefox-AI/MLPA",
     "tatBusinessHours": 0
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-hhrhokwbsavdmtkeyenc",
+    "revisionId": 349966,
+    "author": "tetchart",
+    "reviewer": "txia",
+    "requestedAt": "2026-12-07T21:56:58.000Z",
+    "firstActionAt": "2026-12-08T22:11:17.000Z",
+    "tatBusinessHours": 8.050555555555556
+  },
+  {
+    "source": "github",
+    "id": 361,
+    "author": "subpath",
+    "reviewer": "noahpodgurski",
+    "requestedAt": "2026-12-09T15:01:11Z",
+    "firstActionAt": "2026-12-09T18:55:38Z",
+    "repo": "Firefox-AI/MLPA",
+    "tatBusinessHours": 3.9074999999999998
   }
 ]
