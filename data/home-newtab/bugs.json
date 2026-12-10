@@ -10,6 +10,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 1727365,
+    "summary": "Merge CollapsibleSection with Section",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2021-08-24T15:53:23Z",
+    "resolvedAt": "2026-12-10T05:17:05Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1781344,
     "summary": "Intermittent browser/components/newtab/test/browser/browser_getScreenshots.js | single tracking bug",
     "product": "Firefox",
@@ -235,42 +244,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2018708,
-    "summary": "Migrate TopSites unit tests to Jest/RTL",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-02-23T18:14:25Z",
-    "resolvedAt": "2026-09-11T20:14:09Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2018711,
-    "summary": "Migrate Widgets unit tests to Jest/RTL",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-02-23T18:16:04Z",
-    "resolvedAt": "2026-09-11T20:14:13Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2018712,
-    "summary": "Migrate CustomizeMenu unit tests to Jest/RTL",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-02-23T18:16:35Z",
-    "resolvedAt": "2026-09-11T20:14:18Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2018713,
-    "summary": "Migrate DiscoveryStreamComponents unit tests to Jest/RTL",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-02-23T18:17:13Z",
-    "resolvedAt": "2026-09-11T20:14:22Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2018718,
     "summary": "Remove previous unit tests once fully migrated to Jest/RTL",
     "product": "Firefox",
@@ -343,15 +316,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2024070,
-    "summary": "Migrate common/ Enzyme unit tests",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-03-17T22:37:36Z",
-    "resolvedAt": "2026-09-11T20:14:26Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2024073,
     "summary": "Remove Enzyme/Karma test infrastructure",
     "product": "Firefox",
@@ -412,15 +376,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-04-28T12:37:55Z",
     "resolvedAt": "2026-10-22T18:41:32Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2037472,
-    "summary": "Timer widget - Cannot switch between focus / break via keyboard controls",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-05-06T14:52:54Z",
-    "resolvedAt": "2026-09-11T09:43:43Z"
   },
   {
     "source": "bugzilla",
@@ -565,6 +520,15 @@
     "component": "New Tab Page",
     "filedAt": "2026-07-21T01:31:55Z",
     "resolvedAt": "2026-12-09T18:34:00Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2056703,
+    "summary": "Remove the nova.enabled pref from New Tab",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-07-21T20:14:13Z",
+    "resolvedAt": "2026-12-10T05:17:35Z"
   },
   {
     "source": "bugzilla",
@@ -745,87 +709,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-08-07T17:43:44Z",
     "resolvedAt": "2026-11-02T15:34:09Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2062299,
-    "summary": "Migrate DiscoveryStreamFeed unit tests to Jest",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-10T15:32:53Z",
-    "resolvedAt": "2026-09-11T20:15:07Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2062300,
-    "summary": "Migrate PrefsFeed unit tests to Jest",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-10T15:33:41Z",
-    "resolvedAt": "2026-09-11T20:15:12Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2062301,
-    "summary": "Migrate ActivityStream unit tests to Jest",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-10T15:33:56Z",
-    "resolvedAt": "2026-09-11T20:15:16Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2062302,
-    "summary": "Migrate AboutPreferences and SectionsManager unit tests to Jest",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-10T15:34:14Z",
-    "resolvedAt": "2026-09-11T20:15:20Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2062303,
-    "summary": "Migrate ActivityStreamMessageChannel and DownloadsManager unit tests to Jest",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-10T15:34:30Z",
-    "resolvedAt": "2026-09-11T20:15:24Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2062304,
-    "summary": "Migrate simple lib/ unit tests to Jest",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-10T15:34:48Z",
-    "resolvedAt": "2026-09-11T20:15:27Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2062305,
-    "summary": "Migrate Widgets container and Nova WidgetsManagementPanel unit tests to Jest/RTL",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-10T15:35:06Z",
-    "resolvedAt": "2026-09-11T20:15:31Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2062306,
-    "summary": "Migrate TopSites hover card and web notification unit tests to Jest/RTL",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-10T15:35:23Z",
-    "resolvedAt": "2026-09-11T20:15:35Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2062307,
-    "summary": "Migrate content-src/lib unit tests to Jest/RTL",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-10T15:35:37Z",
-    "resolvedAt": "2026-09-11T20:15:39Z"
   },
   {
     "source": "bugzilla",
@@ -1024,15 +907,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-08-25T03:02:27Z",
     "resolvedAt": "2026-09-22T04:37:11Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066344,
-    "summary": "Add telemetry for theme selection in the New Tab customization panel",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-25T04:40:39Z",
-    "resolvedAt": "2026-09-11T09:44:36Z"
   },
   {
     "source": "bugzilla",
@@ -1252,15 +1126,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2070294,
-    "summary": "Newtab section context menu buttons are wrong colour",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-08T17:24:32Z",
-    "resolvedAt": "2026-09-11T09:45:19Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2070336,
     "summary": "Remove non-co-enrolling newtabTrainhopAddon Nimbus deployment mechanism",
     "product": "Firefox",
@@ -1288,39 +1153,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2070627,
-    "summary": "New Tab serves MARS and cached ads when the ads-client is enabled",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-09T17:13:52Z",
-    "resolvedAt": "2026-09-11T09:45:32Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2070696,
-    "summary": "Newtab sections pref for all launched markets",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-09T20:48:28Z",
-    "resolvedAt": "2026-09-11T09:45:41Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2071112,
     "summary": "Picture-of-the-day briefly flashes its alt-text on new window, and new-tabs that bypass preload",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-09-10T21:49:33Z",
     "resolvedAt": "2026-10-22T08:47:43Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2071368,
-    "summary": "Newtab tests are reporting a lint error that slipped through",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-11T15:38:57Z",
-    "resolvedAt": "2026-09-11T20:21:34Z"
   },
   {
     "source": "bugzilla",
@@ -1879,6 +1717,15 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-30T12:59:08Z",
     "resolvedAt": "2026-10-27T09:21:06Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2076842,
+    "summary": "Always render the Nova New Tab layout and remove  browser.newtabpage.activity-stream.nova.enabled",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-09-30T18:03:48Z",
+    "resolvedAt": "2026-12-10T05:17:42Z"
   },
   {
     "source": "bugzilla",
@@ -3331,6 +3178,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2093850,
+    "summary": "[meta] Record error metrics when New Tab widgets fail to reach Merino",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-17T02:10:51Z",
+    "resolvedAt": "2026-12-10T17:28:56Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2093851,
     "summary": "Record error metrics when the New Tab weather widget fails to reach Merino",
     "product": "Firefox",
@@ -3691,6 +3547,24 @@
   },
   {
     "source": "bugzilla",
+    "id": 2100075,
+    "summary": "Ad banner context menu re-renders on every store update",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-01T20:12:00Z",
+    "resolvedAt": "2026-12-10T05:18:27Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2100076,
+    "summary": "Mock `ExternalComponentWrapper` in the `Base` and `Search` Jest tests",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-01T20:13:38Z",
+    "resolvedAt": "2026-12-10T05:18:30Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2100090,
     "summary": "Add images for the seasonal wallpaper feature callouts on New Tab",
     "product": "Firefox",
@@ -3727,12 +3601,30 @@
   },
   {
     "source": "bugzilla",
+    "id": 2101620,
+    "summary": "Remove browser.newtabpage.activity-stream.nova.enabled from firefox.js",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-04T18:38:08Z",
+    "resolvedAt": "2026-12-10T05:18:53Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2102974,
     "summary": "Remove mediaIconsPath and use resource://content-accessible/media/ for New Tab play/pause icons now that Firefox 162 is on Release",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-12-08T20:12:45Z",
     "resolvedAt": "2026-12-09T08:53:38Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2102976,
+    "summary": "Switch New Tab back to plain imports of the moz-src topsites modules now that Firefox 162 is on Release",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-08T20:13:45Z",
+    "resolvedAt": "2026-12-09T19:20:00Z"
   },
   {
     "source": "bugzilla",
