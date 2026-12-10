@@ -100,15 +100,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2060820,
-    "summary": "[META][QA][QA-5543] Built-in VPN summer promo offramp messaging rollout",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-08-05T10:42:54Z",
-    "resolvedAt": "2026-09-11T06:46:34Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2062343,
     "summary": "Update Remote Settings to handle end of summer promo server availability changes",
     "product": "Firefox",
@@ -1069,6 +1060,15 @@
     "component": "IP Protection",
     "filedAt": "2026-11-19T21:41:11Z",
     "resolvedAt": "2026-12-01T21:39:14Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2098117,
+    "summary": "IP Protection reports an unreachable VPN service as a network error",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-11-26T13:34:18Z",
+    "resolvedAt": "2026-12-10T19:15:55Z"
   },
   {
     "source": "bugzilla",
