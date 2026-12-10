@@ -19,6 +19,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 1869024,
+    "summary": "Convert passwordmgr.properties to Fluent",
+    "product": "Toolkit",
+    "component": "Password Manager",
+    "filedAt": "2023-12-08T17:55:03Z",
+    "resolvedAt": "2026-12-09T08:57:07Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1883561,
     "summary": "Intermittent TV toolkit/components/passwordmgr/test/browser/browser_proxyAuth_prompt.js | single tracking bug",
     "product": "Toolkit",
@@ -52,15 +61,6 @@
     "component": "Password Manager",
     "filedAt": "2025-12-08T16:37:48Z",
     "resolvedAt": "2026-11-24T04:57:15Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2040812,
-    "summary": "Passkey autofill entries not shown on autocomplete=\"webauthn\" form",
-    "product": "Toolkit",
-    "component": "Password Manager",
-    "filedAt": "2026-05-19T23:37:11Z",
-    "resolvedAt": "2026-09-10T21:47:24Z"
   },
   {
     "source": "bugzilla",
@@ -106,15 +106,6 @@
     "component": "Password Manager",
     "filedAt": "2026-09-07T16:10:32Z",
     "resolvedAt": "2026-09-16T20:24:46Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2070108,
-    "summary": "Improve Primary Password telemetry",
-    "product": "Toolkit",
-    "component": "Password Manager",
-    "filedAt": "2026-09-08T08:46:04Z",
-    "resolvedAt": "2026-09-10T16:32:14Z"
   },
   {
     "source": "bugzilla",
@@ -385,5 +376,14 @@
     "component": "Password Manager",
     "filedAt": "2026-12-02T13:02:44Z",
     "resolvedAt": "2026-12-02T19:01:52Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2101090,
+    "summary": "Login storage migration aborts for the whole profile when one saved login has a null origin",
+    "product": "Toolkit",
+    "component": "Password Manager",
+    "filedAt": "2026-12-03T15:41:06Z",
+    "resolvedAt": "2026-12-09T16:36:30Z"
   }
 ]
