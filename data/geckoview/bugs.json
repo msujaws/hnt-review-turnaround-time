@@ -523,15 +523,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2069407,
-    "summary": "[UI] Change color when typed to primary",
-    "product": "GeckoView",
-    "component": "PDF Viewer",
-    "filedAt": "2026-09-04T15:19:49Z",
-    "resolvedAt": "2026-09-10T04:46:54Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2069504,
     "summary": "[Telemetry] Add telemetry if signature succeedes or fails to add",
     "product": "GeckoView",
@@ -1297,6 +1288,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2098565,
+    "summary": "Intermittent test_ext_tabs_events.html | tabs.onActivated listener expected to be primed - false == true",
+    "product": "GeckoView",
+    "component": "Extensions",
+    "filedAt": "2026-11-27T13:08:57Z",
+    "resolvedAt": "2026-12-09T12:59:57Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2098913,
     "summary": "Use one Android lint config for every project under mobile/android",
     "product": "GeckoView",
@@ -1342,11 +1342,38 @@
   },
   {
     "source": "bugzilla",
+    "id": 2101191,
+    "summary": "Enable checkTestSources for Android lint under mobile/android",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-12-03T19:12:38Z",
+    "resolvedAt": "2026-12-09T03:39:54Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2101542,
     "summary": "GeckoSession.Loader.equals ignores the app link launch type",
     "product": "GeckoView",
     "component": "General",
     "filedAt": "2026-12-04T15:14:41Z",
     "resolvedAt": "2026-12-05T09:49:02Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2102211,
+    "summary": "Progress bar stays visible longer when the page paints before DOMContentLoaded",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-12-07T10:47:09Z",
+    "resolvedAt": "2026-12-09T16:39:10Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2103021,
+    "summary": "Run Android lint on the GeckoView test runner and messaging examples in CI",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-12-08T21:26:02Z",
+    "resolvedAt": "2026-12-09T03:40:57Z"
   }
 ]

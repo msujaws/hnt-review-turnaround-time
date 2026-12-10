@@ -24568,5 +24568,215 @@
         "pctUnderSLA": 30.612244897959183
       }
     }
+  },
+  {
+    "date": "2026-12-09",
+    "phab": {
+      "window7d": {
+        "n": 12,
+        "median": 0.3523611111111111,
+        "mean": 4.216597222222222,
+        "p90": 15.57313888888889,
+        "pctUnderSLA": 75
+      },
+      "window14d": {
+        "n": 35,
+        "median": 7.040277777777778,
+        "mean": 11.953857142857142,
+        "p90": 23.142444444444447,
+        "pctUnderSLA": 48.57142857142857
+      },
+      "window30d": {
+        "n": 108,
+        "median": 14.504166666666666,
+        "mean": 22.477286522633744,
+        "p90": 58.191083333333324,
+        "pctUnderSLA": 29.629629629629626
+      }
+    },
+    "github": {
+      "window7d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      },
+      "window14d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      },
+      "window30d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      }
+    },
+    "phabCycle": {
+      "window7d": {
+        "n": 2,
+        "median": 73.55875,
+        "mean": 73.55875,
+        "p90": 129.91174999999998,
+        "pctUnderSLA": 50
+      },
+      "window14d": {
+        "n": 4,
+        "median": 96,
+        "mean": 84.779375,
+        "p90": 129.60000000000002,
+        "pctUnderSLA": 25
+      },
+      "window30d": {
+        "n": 24,
+        "median": 21.123472222222222,
+        "mean": 72.37886574074075,
+        "p90": 171.99999999999997,
+        "pctUnderSLA": 50
+      }
+    },
+    "githubCycle": {
+      "window7d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      },
+      "window14d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      },
+      "window30d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      }
+    },
+    "phabPostReview": {
+      "window7d": {
+        "n": 2,
+        "median": 60.88513888888889,
+        "mean": 60.88513888888889,
+        "p90": 107.13547222222222,
+        "pctUnderSLA": 50
+      },
+      "window14d": {
+        "n": 4,
+        "median": 96,
+        "mean": 78.44256944444444,
+        "p90": 111.88863888888889,
+        "pctUnderSLA": 25
+      },
+      "window30d": {
+        "n": 24,
+        "median": 6.019722222222223,
+        "mean": 63.24900462962963,
+        "p90": 169.90091666666663,
+        "pctUnderSLA": 50
+      }
+    },
+    "githubPostReview": {
+      "window7d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      },
+      "window14d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      },
+      "window30d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      }
+    },
+    "phabRounds": {
+      "window7d": {
+        "n": 2,
+        "median": 1,
+        "mean": 1,
+        "p90": 1,
+        "pctUnderSLA": 100
+      },
+      "window14d": {
+        "n": 4,
+        "median": 1,
+        "mean": 1,
+        "p90": 1,
+        "pctUnderSLA": 100
+      },
+      "window30d": {
+        "n": 24,
+        "median": 1,
+        "mean": 1.125,
+        "p90": 1,
+        "pctUnderSLA": 91.66666666666666
+      }
+    },
+    "githubRounds": {
+      "window7d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      },
+      "window14d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      },
+      "window30d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      }
+    },
+    "bugFix": {
+      "window7d": {
+        "n": 13,
+        "median": 5.352268518518518,
+        "mean": 225.14367521367524,
+        "p90": 176.69794444444457,
+        "pctUnderSLA": 61.53846153846154
+      },
+      "window14d": {
+        "n": 23,
+        "median": 13.511585648148149,
+        "mean": 584.3696442230273,
+        "p90": 2030.7233564814815,
+        "pctUnderSLA": 39.130434782608695
+      },
+      "window30d": {
+        "n": 52,
+        "median": 20.994409722222223,
+        "mean": 361.9904573985043,
+        "p90": 2030.2721157407407,
+        "pctUnderSLA": 32.69230769230769
+      }
+    }
   }
 ]
