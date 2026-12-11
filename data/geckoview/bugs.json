@@ -577,15 +577,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2071392,
-    "summary": "Intermittent dom/media/webspeech/recognition/test/browser_speech_recognition_telemetry.js | single tracking bug",
-    "product": "GeckoView",
-    "component": "Media",
-    "filedAt": "2026-09-11T16:34:02Z",
-    "resolvedAt": "2026-09-11T17:34:19Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2071616,
     "summary": "Update to Android NDK r30",
     "product": "GeckoView",
@@ -1018,6 +1009,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2085630,
+    "summary": "Crash in [@ com.android.internal.util.SyncResultReceiver$TimeoutException: at com.android.internal.util.SyncResultReceiver.waitResult(SyncResultReceiver.java)]",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-10-25T13:30:31Z",
+    "resolvedAt": "2026-12-10T10:18:23Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2085966,
     "summary": "Group the parameters of GeckoSession.Compositor.notifyCompositorScrollUpdate into a single object",
     "product": "GeckoView",
@@ -1123,6 +1123,15 @@
     "component": "General",
     "filedAt": "2026-11-01T22:07:17Z",
     "resolvedAt": "2026-11-05T16:14:55Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2087961,
+    "summary": "Set Tilt values when stylus is hover status",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-11-02T07:23:31Z",
+    "resolvedAt": "2026-12-10T21:34:50Z"
   },
   {
     "source": "bugzilla",
