@@ -910,15 +910,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2066474,
-    "summary": "Lists widget switcher menu no longer shows a checkmark on the selected list",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-25T15:07:25Z",
-    "resolvedAt": "2026-09-12T09:40:51Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066556,
     "summary": "Update API contract to return previous day's POTD",
     "product": "Firefox",
@@ -1024,15 +1015,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-02T18:43:39Z",
     "resolvedAt": "2026-10-13T04:18:03Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2068811,
-    "summary": "Land Fluent strings for the Nova launch New Tab customization callout",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-03T01:56:36Z",
-    "resolvedAt": "2026-09-12T09:41:17Z"
   },
   {
     "source": "bugzilla",
@@ -1168,15 +1150,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-11T15:49:03Z",
     "resolvedAt": "2026-10-27T22:40:05Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2071406,
-    "summary": "Restore transparency to New Tab card backgrounds",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-11T17:06:10Z",
-    "resolvedAt": "2026-09-12T09:43:16Z"
   },
   {
     "source": "bugzilla",
@@ -3601,12 +3574,30 @@
   },
   {
     "source": "bugzilla",
+    "id": 2101377,
+    "summary": "0.16 - 0.12% installer size + 1 more (Linux, OSX) regression on Wed December 2 2026",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-04T08:47:30Z",
+    "resolvedAt": "2026-12-11T04:48:16Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2101620,
     "summary": "Remove browser.newtabpage.activity-stream.nova.enabled from firefox.js",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-12-04T18:38:08Z",
     "resolvedAt": "2026-12-10T05:18:53Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2102549,
+    "summary": "Remove frontend handling for SponsoredTiles from spoc source",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-07T22:08:12Z",
+    "resolvedAt": "2026-12-10T21:35:21Z"
   },
   {
     "source": "bugzilla",
@@ -3634,5 +3625,32 @@
     "component": "New Tab Page",
     "filedAt": "2026-12-08T20:14:15Z",
     "resolvedAt": "2026-12-09T03:40:53Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2103091,
+    "summary": "Perma [tier 2] /builds/worker/checkouts/gecko/browser/extensions/newtab/lib/ActivityStream.sys.mjs:3228:48 | Unknown property access Services.locale.appLocaleAsBCP47, Interfaces: mozILocaleService (mozilla/valid-services-property)",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-09T00:18:40Z",
+    "resolvedAt": "2026-12-11T15:01:43Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2103109,
+    "summary": "Stop sending noop DELETE /v1/delete_user to MARS",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-09T01:34:10Z",
+    "resolvedAt": "2026-12-11T04:48:40Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2103532,
+    "summary": "Stop sending noop DELETE /v1/delete_user to MARS from ContextIdCallback.rotated",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-09T20:51:45Z",
+    "resolvedAt": "2026-12-11T04:48:45Z"
   }
 ]
