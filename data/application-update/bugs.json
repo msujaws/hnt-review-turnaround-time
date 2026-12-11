@@ -280,6 +280,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2098486,
+    "summary": "Update comments and docs that say the background update task runs in a temporary profile",
+    "product": "Toolkit",
+    "component": "Application Update",
+    "filedAt": "2026-11-27T09:38:05Z",
+    "resolvedAt": "2026-12-10T15:54:02Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2100017,
     "summary": "Run app update xpcshell tests sequentially on Windows, or give each test run its own update directory",
     "product": "Toolkit",

@@ -679,9 +679,9 @@
     "createdAt": "2026-11-06T03:17:51.000Z",
     "firstReviewAt": "2026-11-06T03:27:36.000Z",
     "landedAt": "2026-12-07T08:25:13.000Z",
-    "reviewRounds": 2,
     "cycleBusinessHours": 168,
-    "postReviewBusinessHours": 168
+    "postReviewBusinessHours": 168,
+    "reviewRounds": 2
   },
   {
     "source": "phab",
@@ -742,5 +742,17 @@
     "reviewRounds": 1,
     "cycleBusinessHours": 1.468888888888889,
     "postReviewBusinessHours": 1.4491666666666667
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-ql7h6bdh5phy3d4gz7ib",
+    "revisionId": 346818,
+    "author": "yjuglaret",
+    "createdAt": "2026-11-27T11:27:52.000Z",
+    "firstReviewAt": "2026-11-27T11:32:36.000Z",
+    "landedAt": "2026-12-10T13:18:34.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 72,
+    "postReviewBusinessHours": 72
   }
 ]
