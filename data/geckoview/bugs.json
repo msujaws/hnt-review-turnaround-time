@@ -712,6 +712,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2075425,
+    "summary": "[3.2] Code cleanup and adding tests",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-09-24T23:37:39Z",
+    "resolvedAt": "2026-12-11T23:49:34Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2075427,
     "summary": "[3.1.1.1] Add a backend function to return a Surface to Java from Gecko",
     "product": "GeckoView",
@@ -754,6 +763,15 @@
     "component": "General",
     "filedAt": "2026-09-30T17:47:56Z",
     "resolvedAt": "2026-10-03T21:11:16Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2077660,
+    "summary": "Move MOZ_ANDROID_CONTENT_SERVICE_ISOLATED_WITH_ZYGOTE check from test runners to GeckoRuntime",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-10-03T08:32:42Z",
+    "resolvedAt": "2026-12-11T04:47:31Z"
   },
   {
     "source": "bugzilla",
@@ -1189,6 +1207,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2091057,
+    "summary": "Stop disabling the deprecation javac lint in Android Java",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-11-09T18:35:24Z",
+    "resolvedAt": "2026-12-11T21:52:31Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2091077,
     "summary": "GeckoView tests use deprecated junit and androidx.test APIs",
     "product": "GeckoView",
@@ -1321,6 +1348,15 @@
     "component": "General",
     "filedAt": "2026-11-28T20:54:22Z",
     "resolvedAt": "2026-12-04T19:45:12Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2099296,
+    "summary": "Move GeckoView's network state detection off the deprecated NetworkInfo APIs",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-11-30T15:22:48Z",
+    "resolvedAt": "2026-12-11T04:48:01Z"
   },
   {
     "source": "bugzilla",
