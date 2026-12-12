@@ -343,6 +343,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2097556,
+    "summary": "Deleted password does not get synced",
+    "product": "Toolkit",
+    "component": "Password Manager",
+    "filedAt": "2026-11-25T09:17:48Z",
+    "resolvedAt": "2026-12-11T18:56:43Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2097924,
     "summary": "Remove or update metrics expiring at the end of Firefox 164 (2027-01-07): pwmgr.doorhanger_submitted_*",
     "product": "Toolkit",
