@@ -379,6 +379,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2036369,
+    "summary": "Hiding all items on New Tab when weather is medium or large causes the search bar to distend vertically",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-05-01T14:18:58Z",
+    "resolvedAt": "2026-12-11T22:13:54Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2040635,
     "summary": "Clock widget shifts slightly  while adjusting its position when resizing widgets",
     "product": "Firefox",
@@ -586,6 +595,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2058520,
+    "summary": "Migrate widgets.weather.size off the classic weather prefs",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-07-28T14:34:04Z",
+    "resolvedAt": "2026-12-14T10:04:19Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2059299,
     "summary": "TopSitesFeed.refresh() passes an object where getLinksWithDefaults() expects a boolean isStartup, so screenshot updates are dropped in cached about:home",
     "product": "Firefox",
@@ -709,15 +727,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-08-07T17:43:44Z",
     "resolvedAt": "2026-11-02T15:34:09Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2062310,
-    "summary": "[meta] Migrate Karma tests to Jest/RTL",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-10T15:39:25Z",
-    "resolvedAt": "2026-09-14T18:54:49Z"
   },
   {
     "source": "bugzilla",
@@ -1018,15 +1027,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2068990,
-    "summary": "DiscoveryStreamFeed still sends `impressionId` as `pocket_id` to the decommissioned spocs.getpocket.com endpoints",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-03T14:16:27Z",
-    "resolvedAt": "2026-09-15T04:36:56Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2069075,
     "summary": "Stocks: switch Merino calls to the new API",
     "product": "Firefox",
@@ -1051,6 +1051,15 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-04T19:53:45Z",
     "resolvedAt": "2026-09-22T04:37:59Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2069542,
+    "summary": "GIF wallpapers freezing in homepage (new tab)",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-09-04T22:13:57Z",
+    "resolvedAt": "2026-12-12T09:18:00Z"
   },
   {
     "source": "bugzilla",
@@ -3589,6 +3598,15 @@
     "component": "New Tab Page",
     "filedAt": "2026-12-04T18:38:08Z",
     "resolvedAt": "2026-12-10T05:18:53Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2101637,
+    "summary": "Remove classic New Tab layout code from weather",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-04T19:00:05Z",
+    "resolvedAt": "2026-12-14T10:04:38Z"
   },
   {
     "source": "bugzilla",

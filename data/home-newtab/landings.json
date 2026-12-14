@@ -1,90 +1,6 @@
 [
   {
     "source": "phab",
-    "id": "PHID-DREV-ajc2kkqiwfjh6cfbktpd",
-    "revisionId": 325726,
-    "author": "nina-py",
-    "createdAt": "2026-09-13T21:54:40.000Z",
-    "firstReviewAt": "2026-09-13T21:54:46.000Z",
-    "landedAt": "2026-09-15T05:43:11.000Z",
-    "cycleBusinessHours": 14.719722222222224,
-    "postReviewBusinessHours": 14.719722222222224,
-    "reviewRounds": 1
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-36thl3npfksn72pszipr",
-    "revisionId": 323276,
-    "author": "mconley",
-    "createdAt": "2026-09-03T14:46:28.000Z",
-    "firstReviewAt": "2026-09-03T15:39:42.000Z",
-    "landedAt": "2026-09-14T23:17:57.000Z",
-    "cycleBusinessHours": 62.22555555555555,
-    "postReviewBusinessHours": 61.33833333333334,
-    "reviewRounds": 1
-  },
-  {
-    "source": "github",
-    "id": 23,
-    "repo": "mozilla/hnt-content",
-    "author": "mmiermans",
-    "createdAt": "2026-07-06T11:26:58Z",
-    "firstReviewAt": "2026-09-11T21:29:20Z",
-    "landedAt": "2026-09-14T14:24:05Z",
-    "cycleBusinessHours": 400,
-    "postReviewBusinessHours": 2.511111111111111,
-    "reviewRounds": 1
-  },
-  {
-    "source": "github",
-    "id": 21,
-    "repo": "mozilla/hnt-content",
-    "author": "mmiermans",
-    "createdAt": "2026-07-06T11:26:54Z",
-    "firstReviewAt": "2026-09-14T14:23:30Z",
-    "landedAt": "2026-09-14T14:23:37Z",
-    "cycleBusinessHours": 400,
-    "postReviewBusinessHours": 0,
-    "reviewRounds": 1
-  },
-  {
-    "source": "github",
-    "id": 1746,
-    "repo": "mozilla-services/merino-py",
-    "author": "mmiermans",
-    "createdAt": "2026-08-24T16:14:11Z",
-    "firstReviewAt": "2026-09-14T19:24:57Z",
-    "landedAt": "2026-09-14T20:10:27Z",
-    "cycleBusinessHours": 123.93777777777777,
-    "postReviewBusinessHours": 0.7583333333333333,
-    "reviewRounds": 1
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-xrly7clpuigejeqardbd",
-    "revisionId": 326239,
-    "author": "thecount",
-    "createdAt": "2026-09-15T16:19:34.000Z",
-    "firstReviewAt": "2026-09-15T16:20:19.000Z",
-    "landedAt": "2026-09-15T20:37:30.000Z",
-    "cycleBusinessHours": 4.2988888888888885,
-    "postReviewBusinessHours": 4.286388888888889,
-    "reviewRounds": 1
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-xer366i5arr773onpm6i",
-    "revisionId": 323962,
-    "author": "reemhamz",
-    "createdAt": "2026-09-07T06:04:46.000Z",
-    "firstReviewAt": "2026-09-11T02:53:33.000Z",
-    "landedAt": "2026-09-15T19:05:43.000Z",
-    "cycleBusinessHours": 48.92055555555556,
-    "postReviewBusinessHours": 20.1075,
-    "reviewRounds": 1
-  },
-  {
-    "source": "phab",
     "id": "PHID-DREV-ycmdnerwxyzkht7ockmg",
     "revisionId": 326285,
     "author": "mconley",
@@ -110,38 +26,38 @@
   {
     "source": "github",
     "id": 55,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-09-16T23:30:19Z",
     "firstReviewAt": "2026-09-16T23:52:03Z",
     "landedAt": "2026-09-17T00:00:41Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 0.49472222222222223,
-    "postReviewBusinessHours": 0.1325,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 0.1325
   },
   {
     "source": "github",
     "id": 31,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-07-06T11:27:14Z",
     "firstReviewAt": "2026-09-15T18:42:48Z",
     "landedAt": "2026-09-16T23:55:06Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 423.9183333333333,
-    "postReviewBusinessHours": 13.205,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 13.205
   },
   {
     "source": "github",
     "id": 54,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-09-14T23:29:16Z",
     "firstReviewAt": "2026-09-16T19:03:14Z",
     "landedAt": "2026-09-16T19:03:42Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 11.57388888888889,
-    "postReviewBusinessHours": 0.0077777777777777776,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 0.0077777777777777776
   },
   {
     "source": "phab",
@@ -206,26 +122,26 @@
   {
     "source": "github",
     "id": 53,
-    "repo": "mozilla/hnt-content",
     "author": "jpetto",
     "createdAt": "2026-09-11T16:08:32Z",
     "firstReviewAt": "2026-09-18T19:03:49Z",
     "landedAt": "2026-09-18T19:09:57Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 43.02361111111111,
-    "postReviewBusinessHours": 0.10222222222222223,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 0.10222222222222223
   },
   {
     "source": "github",
     "id": 56,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-09-17T17:21:04Z",
     "firstReviewAt": "2026-09-18T17:49:14Z",
     "landedAt": "2026-09-18T17:49:21Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 8.471388888888889,
-    "postReviewBusinessHours": 0.0019444444444444444,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 0.0019444444444444444
   },
   {
     "source": "phab",
@@ -350,14 +266,14 @@
   {
     "source": "github",
     "id": 32,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-07-06T11:27:16Z",
     "firstReviewAt": "2026-09-22T18:19:09Z",
     "landedAt": "2026-09-22T18:19:16Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 450.3211111111111,
-    "postReviewBusinessHours": 0.0019444444444444444,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 0.0019444444444444444
   },
   {
     "source": "phab",
@@ -578,14 +494,14 @@
   {
     "source": "github",
     "id": 58,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-09-22T18:49:13Z",
     "firstReviewAt": "2026-09-24T19:38:28Z",
     "landedAt": "2026-09-24T19:39:08Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 16.831944444444442,
-    "postReviewBusinessHours": 0.01111111111111111,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 0.01111111111111111
   },
   {
     "source": "phab",
@@ -998,14 +914,14 @@
   {
     "source": "github",
     "id": 59,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-09-22T18:59:16Z",
     "firstReviewAt": "2026-10-08T17:13:53Z",
     "landedAt": "2026-10-08T17:31:19Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 94.53416666666666,
-    "postReviewBusinessHours": 0.29055555555555557,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 0.29055555555555557
   },
   {
     "source": "github",
@@ -1274,26 +1190,26 @@
   {
     "source": "github",
     "id": 63,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-10-14T19:40:45Z",
     "firstReviewAt": "2026-10-16T18:12:55Z",
     "landedAt": "2026-10-16T19:04:01Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 15.387777777777778,
-    "postReviewBusinessHours": 0.8516666666666667,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 0.8516666666666667
   },
   {
     "source": "github",
     "id": 65,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-10-15T23:27:53Z",
     "firstReviewAt": "2026-10-16T15:28:54Z",
     "landedAt": "2026-10-16T17:46:42Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 2.313611111111111,
-    "postReviewBusinessHours": 1.7783333333333333,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 1.7783333333333333
   },
   {
     "source": "github",
@@ -1334,14 +1250,14 @@
   {
     "source": "github",
     "id": 30,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-07-06T11:27:12Z",
     "firstReviewAt": "2026-10-13T19:22:42Z",
     "landedAt": "2026-10-19T23:26:15Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 607.4375,
-    "postReviewBusinessHours": 36.05916666666667,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 36.05916666666667
   },
   {
     "source": "phab",
@@ -1586,26 +1502,26 @@
   {
     "source": "github",
     "id": 67,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-10-27T18:22:10Z",
     "firstReviewAt": "2026-10-27T21:37:31Z",
     "landedAt": "2026-10-28T00:42:58Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 5.6305555555555555,
-    "postReviewBusinessHours": 2.374722222222222,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 2.374722222222222
   },
   {
     "source": "github",
     "id": 66,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-10-19T20:49:30Z",
     "firstReviewAt": "2026-10-22T15:40:00Z",
     "landedAt": "2026-10-27T16:54:37Z",
+    "reviewRounds": 2,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 44.08527777777778,
-    "postReviewBusinessHours": 24.910277777777775,
-    "reviewRounds": 2
+    "postReviewBusinessHours": 24.910277777777775
   },
   {
     "source": "phab",
@@ -1874,26 +1790,26 @@
   {
     "source": "github",
     "id": 72,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-02T23:52:21Z",
     "firstReviewAt": "2026-11-03T15:59:32Z",
     "landedAt": "2026-11-03T16:43:09Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 1.1275000000000002,
-    "postReviewBusinessHours": 0,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 0
   },
   {
     "source": "github",
     "id": 68,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-10-29T23:41:40Z",
     "firstReviewAt": "2026-11-03T20:17:18Z",
     "landedAt": "2026-11-03T20:17:29Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 19.596944444444443,
-    "postReviewBusinessHours": 0.0030555555555555553,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 0.0030555555555555553
   },
   {
     "source": "github",
@@ -2054,14 +1970,14 @@
   {
     "source": "github",
     "id": 71,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-01T23:31:40Z",
     "firstReviewAt": "2026-11-04T20:36:46Z",
     "landedAt": "2026-11-04T22:08:55Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 21.148611111111112,
-    "postReviewBusinessHours": 1.5358333333333334,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 1.5358333333333334
   },
   {
     "source": "github",
@@ -2150,14 +2066,14 @@
   {
     "source": "github",
     "id": 73,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-03T21:01:50Z",
     "firstReviewAt": "2026-11-04T16:20:06Z",
     "landedAt": "2026-11-05T17:30:05Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 12.470833333333333,
-    "postReviewBusinessHours": 8.501388888888888,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 8.501388888888888
   },
   {
     "source": "phab",
@@ -2234,14 +2150,14 @@
   {
     "source": "github",
     "id": 29,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-07-06T11:27:10Z",
     "firstReviewAt": "2026-11-05T21:15:26Z",
     "landedAt": "2026-11-06T16:28:25Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 712,
-    "postReviewBusinessHours": 3.7427777777777775,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 3.7427777777777775
   },
   {
     "source": "phab",
@@ -2342,26 +2258,26 @@
   {
     "source": "github",
     "id": 77,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-10T20:05:39Z",
     "firstReviewAt": "2026-11-10T20:11:35Z",
     "landedAt": "2026-11-10T20:12:37Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 0.11611111111111111,
-    "postReviewBusinessHours": 0.017222222222222226,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 0.017222222222222226
   },
   {
     "source": "github",
     "id": 74,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-05T00:27:15Z",
     "firstReviewAt": "2026-11-10T19:13:45Z",
     "landedAt": "2026-11-10T19:28:24Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 27.019166666666667,
-    "postReviewBusinessHours": 0.24416666666666667,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 0.24416666666666667
   },
   {
     "source": "github",
@@ -2462,14 +2378,14 @@
   {
     "source": "github",
     "id": 79,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-12T16:23:41Z",
     "firstReviewAt": null,
     "landedAt": "2026-11-12T16:28:10Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 0,
-    "postReviewBusinessHours": null,
-    "reviewRounds": 1
+    "postReviewBusinessHours": null
   },
   {
     "source": "github",
@@ -2546,26 +2462,26 @@
   {
     "source": "github",
     "id": 80,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-12T16:44:12Z",
     "firstReviewAt": "2026-11-13T16:59:02Z",
     "landedAt": "2026-11-13T17:37:07Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 8.618611111111111,
-    "postReviewBusinessHours": 0.6186111111111111,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 0.6186111111111111
   },
   {
     "source": "github",
     "id": 81,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-13T01:03:58Z",
     "firstReviewAt": "2026-11-13T15:12:07Z",
     "landedAt": "2026-11-13T16:55:24Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 0,
-    "postReviewBusinessHours": 0,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 0
   },
   {
     "source": "github",
@@ -2654,38 +2570,38 @@
   {
     "source": "github",
     "id": 84,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-16T20:51:45Z",
     "firstReviewAt": "2026-11-16T20:52:23Z",
     "landedAt": "2026-11-16T20:55:44Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 0.06638888888888889,
-    "postReviewBusinessHours": 0.05583333333333333,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 0.05583333333333333
   },
   {
     "source": "github",
     "id": 78,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-10T21:07:16Z",
     "firstReviewAt": null,
     "landedAt": "2026-11-16T17:16:42Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 28.157222222222224,
-    "postReviewBusinessHours": null,
-    "reviewRounds": 1
+    "postReviewBusinessHours": null
   },
   {
     "source": "github",
     "id": 82,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-13T04:44:25Z",
     "firstReviewAt": null,
     "landedAt": "2026-11-16T17:16:15Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 8.270833333333334,
-    "postReviewBusinessHours": null,
-    "reviewRounds": 1
+    "postReviewBusinessHours": null
   },
   {
     "source": "phab",
@@ -2786,26 +2702,26 @@
   {
     "source": "github",
     "id": 85,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-17T23:08:54Z",
     "firstReviewAt": null,
     "landedAt": "2026-11-17T23:27:11Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 0.3047222222222222,
-    "postReviewBusinessHours": null,
-    "reviewRounds": 1
+    "postReviewBusinessHours": null
   },
   {
     "source": "github",
     "id": 83,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-13T18:59:33Z",
     "firstReviewAt": "2026-11-16T16:21:29Z",
     "landedAt": "2026-11-17T20:22:23Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 17.380555555555556,
-    "postReviewBusinessHours": 11.373055555555556,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 11.373055555555556
   },
   {
     "source": "github",
@@ -2822,14 +2738,14 @@
   {
     "source": "github",
     "id": 86,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-18T18:00:25Z",
     "firstReviewAt": null,
     "landedAt": "2026-11-18T18:35:54Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 0.5913888888888889,
-    "postReviewBusinessHours": null,
-    "reviewRounds": 1
+    "postReviewBusinessHours": null
   },
   {
     "source": "phab",
@@ -3182,14 +3098,14 @@
   {
     "source": "github",
     "id": 88,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-25T20:42:18Z",
     "firstReviewAt": null,
     "landedAt": "2026-11-25T22:58:30Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 2.27,
-    "postReviewBusinessHours": null,
-    "reviewRounds": 1
+    "postReviewBusinessHours": null
   },
   {
     "source": "phab",
@@ -3314,14 +3230,14 @@
   {
     "source": "github",
     "id": 87,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-25T19:55:59Z",
     "firstReviewAt": "2026-11-27T16:51:04Z",
     "landedAt": "2026-11-30T23:02:16Z",
+    "reviewRounds": 1,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 27.10472222222222,
-    "postReviewBusinessHours": 14.037777777777778,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 14.037777777777778
   },
   {
     "source": "phab",
@@ -3379,9 +3295,9 @@
     "createdAt": "2026-12-03T16:09:48.000Z",
     "firstReviewAt": "2026-12-03T16:09:57.000Z",
     "landedAt": "2026-12-04T05:42:28.000Z",
-    "reviewRounds": 1,
     "cycleBusinessHours": 6.836666666666667,
-    "postReviewBusinessHours": 6.8341666666666665
+    "postReviewBusinessHours": 6.8341666666666665,
+    "reviewRounds": 1
   },
   {
     "source": "phab",
@@ -3391,9 +3307,9 @@
     "createdAt": "2026-12-03T15:22:06.000Z",
     "firstReviewAt": "2026-12-03T15:25:03.000Z",
     "landedAt": "2026-12-04T05:42:22.000Z",
-    "reviewRounds": 1,
     "cycleBusinessHours": 7.631666666666666,
-    "postReviewBusinessHours": 7.5825
+    "postReviewBusinessHours": 7.5825,
+    "reviewRounds": 1
   },
   {
     "source": "phab",
@@ -3506,14 +3422,14 @@
   {
     "source": "github",
     "id": 89,
-    "repo": "mozilla/hnt-content",
     "author": "mmiermans",
     "createdAt": "2026-11-30T17:55:17Z",
     "firstReviewAt": "2026-12-02T21:48:24Z",
     "landedAt": "2026-12-03T22:33:48Z",
+    "reviewRounds": 2,
+    "repo": "mozilla/hnt-content",
     "cycleBusinessHours": 28.641944444444444,
-    "postReviewBusinessHours": 8.756666666666666,
-    "reviewRounds": 2
+    "postReviewBusinessHours": 8.756666666666666
   },
   {
     "source": "github",
@@ -3799,9 +3715,9 @@
     "createdAt": "2026-12-08T22:25:50.000Z",
     "firstReviewAt": "2026-12-08T23:12:11.000Z",
     "landedAt": "2026-12-09T14:57:08.000Z",
-    "reviewRounds": 1,
     "cycleBusinessHours": 0.9522222222222222,
-    "postReviewBusinessHours": 0.9522222222222222
+    "postReviewBusinessHours": 0.9522222222222222,
+    "reviewRounds": 1
   },
   {
     "source": "phab",
@@ -3811,9 +3727,9 @@
     "createdAt": "2026-12-08T20:22:52.000Z",
     "firstReviewAt": "2026-12-08T20:25:44.000Z",
     "landedAt": "2026-12-09T04:52:57.000Z",
-    "reviewRounds": 1,
     "cycleBusinessHours": 1.618888888888889,
-    "postReviewBusinessHours": 1.5711111111111111
+    "postReviewBusinessHours": 1.5711111111111111,
+    "reviewRounds": 1
   },
   {
     "source": "phab",
@@ -3883,9 +3799,9 @@
     "createdAt": "2026-12-02T20:19:02.000Z",
     "firstReviewAt": "2026-12-02T20:41:59.000Z",
     "landedAt": "2026-12-10T01:05:51.000Z",
-    "reviewRounds": 1,
     "cycleBusinessHours": 42.68277777777778,
-    "postReviewBusinessHours": 42.30027777777777
+    "postReviewBusinessHours": 42.30027777777777,
+    "reviewRounds": 1
   },
   {
     "source": "phab",
@@ -3895,9 +3811,9 @@
     "createdAt": "2026-12-04T20:34:00.000Z",
     "firstReviewAt": "2026-12-07T20:39:38.000Z",
     "landedAt": "2026-12-10T01:05:51.000Z",
-    "reviewRounds": 1,
     "cycleBusinessHours": 26.433333333333334,
-    "postReviewBusinessHours": 18.339444444444446
+    "postReviewBusinessHours": 18.339444444444446,
+    "reviewRounds": 1
   },
   {
     "source": "phab",
@@ -3907,9 +3823,9 @@
     "createdAt": "2026-09-30T19:52:42.000Z",
     "firstReviewAt": "2026-10-01T13:47:22.000Z",
     "landedAt": "2026-12-10T01:05:47.000Z",
-    "reviewRounds": 1,
     "cycleBusinessHours": 402.12166666666667,
-    "postReviewBusinessHours": 400
+    "postReviewBusinessHours": 400,
+    "reviewRounds": 1
   },
   {
     "source": "phab",
@@ -3919,9 +3835,9 @@
     "createdAt": "2026-12-04T20:33:55.000Z",
     "firstReviewAt": "2026-12-07T17:04:59.000Z",
     "landedAt": "2026-12-10T01:05:46.000Z",
-    "reviewRounds": 1,
     "cycleBusinessHours": 26.434722222222224,
-    "postReviewBusinessHours": 21.916944444444443
+    "postReviewBusinessHours": 21.916944444444443,
+    "reviewRounds": 1
   },
   {
     "source": "phab",
@@ -3931,9 +3847,9 @@
     "createdAt": "2026-12-01T20:35:11.000Z",
     "firstReviewAt": "2026-12-01T20:35:25.000Z",
     "landedAt": "2026-12-09T21:03:51.000Z",
-    "reviewRounds": 1,
     "cycleBusinessHours": 48.477777777777774,
-    "postReviewBusinessHours": 48.47388888888889
+    "postReviewBusinessHours": 48.47388888888889,
+    "reviewRounds": 1
   },
   {
     "source": "phab",
@@ -3943,9 +3859,9 @@
     "createdAt": "2026-12-01T20:35:09.000Z",
     "firstReviewAt": "2026-12-01T20:35:19.000Z",
     "landedAt": "2026-12-09T21:03:49.000Z",
-    "reviewRounds": 1,
     "cycleBusinessHours": 48.477777777777774,
-    "postReviewBusinessHours": 48.475
+    "postReviewBusinessHours": 48.475,
+    "reviewRounds": 1
   },
   {
     "source": "phab",
@@ -3955,9 +3871,9 @@
     "createdAt": "2026-12-09T09:52:23.000Z",
     "firstReviewAt": "2026-12-09T09:56:53.000Z",
     "landedAt": "2026-12-09T21:00:39.000Z",
-    "reviewRounds": 1,
     "cycleBusinessHours": 0,
-    "postReviewBusinessHours": 0
+    "postReviewBusinessHours": 0,
+    "reviewRounds": 1
   },
   {
     "source": "phab",
@@ -3967,9 +3883,9 @@
     "createdAt": "2026-12-09T08:25:18.000Z",
     "firstReviewAt": "2026-12-09T08:26:55.000Z",
     "landedAt": "2026-12-09T20:55:24.000Z",
-    "reviewRounds": 1,
     "cycleBusinessHours": 0,
-    "postReviewBusinessHours": 0
+    "postReviewBusinessHours": 0,
+    "reviewRounds": 1
   },
   {
     "source": "phab",
@@ -3979,21 +3895,21 @@
     "createdAt": "2026-12-07T08:19:31.000Z",
     "firstReviewAt": "2026-12-07T08:20:42.000Z",
     "landedAt": "2026-12-09T20:54:27.000Z",
-    "reviewRounds": 2,
     "cycleBusinessHours": 16,
-    "postReviewBusinessHours": 16
+    "postReviewBusinessHours": 16,
+    "reviewRounds": 2
   },
   {
     "source": "github",
     "id": 426,
+    "repo": "Pocket/content-monorepo",
     "author": "mmiermans",
     "createdAt": "2026-12-09T20:04:41Z",
     "firstReviewAt": "2026-12-09T20:42:58Z",
     "landedAt": "2026-12-09T20:59:10Z",
-    "reviewRounds": 1,
-    "repo": "Pocket/content-monorepo",
     "cycleBusinessHours": 0.9080555555555556,
-    "postReviewBusinessHours": 0.26999999999999996
+    "postReviewBusinessHours": 0.26999999999999996,
+    "reviewRounds": 1
   },
   {
     "source": "github",
@@ -4010,62 +3926,266 @@
   {
     "source": "github",
     "id": 1928,
+    "repo": "mozilla-services/merino-py",
     "author": "Herraj",
     "createdAt": "2026-12-10T18:12:50Z",
     "firstReviewAt": "2026-12-10T18:19:03Z",
     "landedAt": "2026-12-10T20:19:46Z",
-    "reviewRounds": 1,
-    "repo": "mozilla-services/merino-py",
     "cycleBusinessHours": 2.1155555555555554,
-    "postReviewBusinessHours": 2.0119444444444445
+    "postReviewBusinessHours": 2.0119444444444445,
+    "reviewRounds": 1
   },
   {
     "source": "github",
     "id": 1923,
+    "repo": "mozilla-services/merino-py",
     "author": "jpetto",
     "createdAt": "2026-12-09T22:11:55Z",
     "firstReviewAt": "2026-12-09T22:19:16Z",
     "landedAt": "2026-12-10T17:49:06Z",
-    "reviewRounds": 1,
-    "repo": "mozilla-services/merino-py",
     "cycleBusinessHours": 3.6197222222222223,
-    "postReviewBusinessHours": 3.497222222222222
+    "postReviewBusinessHours": 3.497222222222222,
+    "reviewRounds": 1
   },
   {
     "source": "github",
     "id": 1926,
+    "repo": "mozilla-services/merino-py",
     "author": "jpetto",
     "createdAt": "2026-12-10T17:08:24Z",
     "firstReviewAt": "2026-12-10T17:20:43Z",
     "landedAt": "2026-12-10T17:26:37Z",
-    "reviewRounds": 1,
-    "repo": "mozilla-services/merino-py",
     "cycleBusinessHours": 0.3036111111111111,
-    "postReviewBusinessHours": 0.09833333333333334
+    "postReviewBusinessHours": 0.09833333333333334,
+    "reviewRounds": 1
   },
   {
     "source": "github",
     "id": 1925,
+    "repo": "mozilla-services/merino-py",
     "author": "Herraj",
     "createdAt": "2026-12-10T00:57:16Z",
     "firstReviewAt": "2026-12-10T02:26:45Z",
     "landedAt": "2026-12-10T16:40:09Z",
-    "reviewRounds": 1,
-    "repo": "mozilla-services/merino-py",
     "cycleBusinessHours": 2.669166666666667,
-    "postReviewBusinessHours": 2.669166666666667
+    "postReviewBusinessHours": 2.669166666666667,
+    "reviewRounds": 1
   },
   {
     "source": "github",
     "id": 1922,
+    "repo": "mozilla-services/merino-py",
     "author": "jpetto",
     "createdAt": "2026-12-09T17:55:51Z",
     "firstReviewAt": "2026-12-09T18:01:44Z",
     "landedAt": "2026-12-09T21:37:04Z",
-    "reviewRounds": 1,
-    "repo": "mozilla-services/merino-py",
     "cycleBusinessHours": 3.6869444444444444,
-    "postReviewBusinessHours": 3.588888888888889
+    "postReviewBusinessHours": 3.588888888888889,
+    "reviewRounds": 1
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-h2iubvjgcsmxydnq7yx7",
+    "revisionId": 351419,
+    "author": "nina-py",
+    "createdAt": "2026-12-10T22:43:06.000Z",
+    "firstReviewAt": "2026-12-10T22:45:11.000Z",
+    "landedAt": "2026-12-11T01:14:37.000Z",
+    "cycleBusinessHours": 2.525277777777778,
+    "postReviewBusinessHours": 2.4905555555555554,
+    "reviewRounds": 1
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-ggzdgjhrvynqx3fwshte",
+    "revisionId": 351421,
+    "author": "nina-py",
+    "createdAt": "2026-12-10T22:59:39.000Z",
+    "firstReviewAt": "2026-12-10T23:00:52.000Z",
+    "landedAt": "2026-12-10T23:12:44.000Z",
+    "cycleBusinessHours": 0.21805555555555556,
+    "postReviewBusinessHours": 0.19777777777777777,
+    "reviewRounds": 1
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-feqxojablkpyzk6szlcc",
+    "revisionId": 351356,
+    "author": "maxx",
+    "createdAt": "2026-12-10T19:53:00.000Z",
+    "firstReviewAt": "2026-12-10T19:53:23.000Z",
+    "landedAt": "2026-12-10T21:55:01.000Z",
+    "cycleBusinessHours": 2.033611111111111,
+    "postReviewBusinessHours": 2.0272222222222225,
+    "reviewRounds": 1
+  },
+  {
+    "source": "github",
+    "id": 1932,
+    "repo": "mozilla-services/merino-py",
+    "author": "jpetto",
+    "createdAt": "2026-12-11T15:33:58Z",
+    "firstReviewAt": "2026-12-11T15:40:29Z",
+    "landedAt": "2026-12-11T16:04:26Z",
+    "cycleBusinessHours": 0.5077777777777778,
+    "postReviewBusinessHours": 0.39916666666666667,
+    "reviewRounds": 1
+  },
+  {
+    "source": "github",
+    "id": 1929,
+    "repo": "mozilla-services/merino-py",
+    "author": "jpetto",
+    "createdAt": "2026-12-10T21:55:51Z",
+    "firstReviewAt": "2026-12-10T22:06:06Z",
+    "landedAt": "2026-12-10T22:25:36Z",
+    "cycleBusinessHours": 0.49583333333333335,
+    "postReviewBusinessHours": 0.325,
+    "reviewRounds": 1
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-vvtisvbr32qmgvlvum2j",
+    "revisionId": 351904,
+    "author": "nina-py",
+    "createdAt": "2026-12-13T03:02:46.000Z",
+    "firstReviewAt": "2026-12-13T03:05:41.000Z",
+    "landedAt": "2026-12-14T02:19:41.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 4.328055555555555,
+    "postReviewBusinessHours": 4.328055555555555
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-gxds6pwbujcra35lspnj",
+    "revisionId": 352006,
+    "author": "nina-py",
+    "createdAt": "2026-12-14T00:05:18.000Z",
+    "firstReviewAt": "2026-12-14T00:08:08.000Z",
+    "landedAt": "2026-12-14T01:25:37.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 1.338611111111111,
+    "postReviewBusinessHours": 1.291388888888889
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-g3nscijkkcocmylxyb45",
+    "revisionId": 351524,
+    "author": "nina-py",
+    "createdAt": "2026-12-11T06:01:21.000Z",
+    "firstReviewAt": "2026-12-11T06:06:52.000Z",
+    "landedAt": "2026-12-13T21:02:45.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 0,
+    "postReviewBusinessHours": 0
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-ya64l7lyrtlqsvpwkubn",
+    "revisionId": 351522,
+    "author": "nina-py",
+    "createdAt": "2026-12-11T06:01:17.000Z",
+    "firstReviewAt": "2026-12-11T07:07:32.000Z",
+    "landedAt": "2026-12-13T21:02:46.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 0,
+    "postReviewBusinessHours": 0
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-gxzwnkprvkqybgjpdevs",
+    "revisionId": 351523,
+    "author": "nina-py",
+    "createdAt": "2026-12-11T06:01:19.000Z",
+    "firstReviewAt": "2026-12-11T06:06:31.000Z",
+    "landedAt": "2026-12-13T21:02:35.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 0,
+    "postReviewBusinessHours": 0
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-4rbm3lz7d7l2uv6whiyx",
+    "revisionId": 351773,
+    "author": "fchasen",
+    "createdAt": "2026-12-11T21:07:06.000Z",
+    "firstReviewAt": "2026-12-11T21:12:55.000Z",
+    "landedAt": "2026-12-13T19:25:36.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 0.8816666666666666,
+    "postReviewBusinessHours": 0.7847222222222222
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-j67ebxik6qicrazrr64m",
+    "revisionId": 351774,
+    "author": "fchasen",
+    "createdAt": "2026-12-11T21:07:08.000Z",
+    "firstReviewAt": "2026-12-11T21:12:09.000Z",
+    "landedAt": "2026-12-13T19:25:36.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 0.8811111111111111,
+    "postReviewBusinessHours": 0.7975
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-7on7lji55osdzxgxg6xh",
+    "revisionId": 351775,
+    "author": "fchasen",
+    "createdAt": "2026-12-11T21:07:11.000Z",
+    "firstReviewAt": "2026-12-11T21:09:02.000Z",
+    "landedAt": "2026-12-13T19:25:34.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 0.8802777777777778,
+    "postReviewBusinessHours": 0.8494444444444444
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-jiv7ia2hrgv2y3dtcnwm",
+    "revisionId": 351772,
+    "author": "fchasen",
+    "createdAt": "2026-12-11T21:07:04.000Z",
+    "firstReviewAt": "2026-12-11T21:08:48.000Z",
+    "landedAt": "2026-12-13T19:25:34.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 0.8822222222222221,
+    "postReviewBusinessHours": 0.8533333333333334
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-c4d7d3sdecritmhmpxni",
+    "revisionId": 351791,
+    "author": "fchasen",
+    "createdAt": "2026-12-11T21:46:58.000Z",
+    "firstReviewAt": "2026-12-11T21:48:18.000Z",
+    "landedAt": "2026-12-13T19:25:34.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 0.21722222222222223,
+    "postReviewBusinessHours": 0.19499999999999998
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-5dsv3lw267yagfbsre4l",
+    "revisionId": 351665,
+    "author": "maxx",
+    "createdAt": "2026-12-11T14:57:55.000Z",
+    "firstReviewAt": "2026-12-11T14:58:11.000Z",
+    "landedAt": "2026-12-11T23:53:50.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 8,
+    "postReviewBusinessHours": 8
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-kjgbgsfh4pkorg7tz2fy",
+    "revisionId": 351457,
+    "author": "fchasen",
+    "createdAt": "2026-12-11T02:38:14.000Z",
+    "firstReviewAt": "2026-12-11T02:40:07.000Z",
+    "landedAt": "2026-12-11T23:08:50.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 8,
+    "postReviewBusinessHours": 8
   },
   {
     "source": "phab",
@@ -4081,98 +4201,14 @@
   },
   {
     "source": "phab",
-    "id": "PHID-DREV-h2iubvjgcsmxydnq7yx7",
-    "revisionId": 351419,
-    "author": "nina-py",
-    "createdAt": "2026-12-10T22:43:06.000Z",
-    "firstReviewAt": "2026-12-10T22:45:11.000Z",
-    "landedAt": "2026-12-11T01:14:37.000Z",
-    "reviewRounds": 1,
-    "cycleBusinessHours": 2.525277777777778,
-    "postReviewBusinessHours": 2.4905555555555554
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-ggzdgjhrvynqx3fwshte",
-    "revisionId": 351421,
-    "author": "nina-py",
-    "createdAt": "2026-12-10T22:59:39.000Z",
-    "firstReviewAt": "2026-12-10T23:00:52.000Z",
-    "landedAt": "2026-12-10T23:12:44.000Z",
-    "reviewRounds": 1,
-    "cycleBusinessHours": 0.21805555555555556,
-    "postReviewBusinessHours": 0.19777777777777777
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-feqxojablkpyzk6szlcc",
-    "revisionId": 351356,
-    "author": "maxx",
-    "createdAt": "2026-12-10T19:53:00.000Z",
-    "firstReviewAt": "2026-12-10T19:53:23.000Z",
-    "landedAt": "2026-12-10T21:55:01.000Z",
-    "reviewRounds": 1,
-    "cycleBusinessHours": 2.033611111111111,
-    "postReviewBusinessHours": 2.0272222222222225
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-ksvmzgv5svvtn3wo23us",
-    "revisionId": 350960,
-    "author": "fchasen",
-    "createdAt": "2026-12-10T02:28:04.000Z",
-    "firstReviewAt": "2026-12-10T09:36:41.000Z",
-    "landedAt": "2026-12-10T20:01:49.000Z",
-    "reviewRounds": 1,
-    "cycleBusinessHours": 6.030277777777778,
-    "postReviewBusinessHours": 6.030277777777778
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-t7picwndzhcnsv6xa6ig",
-    "revisionId": 350881,
-    "author": "fchasen",
-    "createdAt": "2026-12-09T22:17:44.000Z",
-    "firstReviewAt": "2026-12-09T22:19:48.000Z",
-    "landedAt": "2026-12-10T01:36:14.000Z",
-    "reviewRounds": 1,
-    "cycleBusinessHours": 0,
-    "postReviewBusinessHours": 0
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-37awsmxujfwdpzasuysb",
-    "revisionId": 350829,
-    "author": "fchasen",
-    "createdAt": "2026-12-09T21:02:25.000Z",
-    "firstReviewAt": "2026-12-09T21:03:44.000Z",
-    "landedAt": "2026-12-10T01:35:44.000Z",
-    "reviewRounds": 1,
-    "cycleBusinessHours": 0.9597222222222223,
-    "postReviewBusinessHours": 0.9377777777777777
-  },
-  {
-    "source": "github",
-    "id": 1932,
-    "author": "jpetto",
-    "createdAt": "2026-12-11T15:33:58Z",
-    "firstReviewAt": "2026-12-11T15:40:29Z",
-    "landedAt": "2026-12-11T16:04:26Z",
-    "reviewRounds": 1,
-    "repo": "mozilla-services/merino-py",
-    "cycleBusinessHours": 0.5077777777777778,
-    "postReviewBusinessHours": 0.39916666666666667
-  },
-  {
-    "source": "github",
-    "id": 1929,
-    "author": "jpetto",
-    "createdAt": "2026-12-10T21:55:51Z",
-    "firstReviewAt": "2026-12-10T22:06:06Z",
-    "landedAt": "2026-12-10T22:25:36Z",
-    "reviewRounds": 1,
-    "repo": "mozilla-services/merino-py",
-    "cycleBusinessHours": 0.49583333333333335,
-    "postReviewBusinessHours": 0.325
+    "id": "PHID-DREV-okb27p4vo2n6wgcxuldj",
+    "revisionId": 348695,
+    "author": "thecount",
+    "createdAt": "2026-12-03T17:57:16.000Z",
+    "firstReviewAt": "2026-12-03T17:58:31.000Z",
+    "landedAt": "2026-12-11T22:04:16.000Z",
+    "reviewRounds": 3,
+    "cycleBusinessHours": 52.04555555555556,
+    "postReviewBusinessHours": 52.02472222222222
   }
 ]
