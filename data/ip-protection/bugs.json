@@ -136,15 +136,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2066802,
-    "summary": "Expand the ExceptionsManager to handle Inclusions",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-08-26T14:04:15Z",
-    "resolvedAt": "2026-09-15T15:32:46Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066840,
     "summary": "Move Default-Tunnel Mode into ProxyManager",
     "product": "Firefox",
@@ -1123,6 +1114,24 @@
     "component": "IP Protection",
     "filedAt": "2026-12-04T16:05:38Z",
     "resolvedAt": "2026-12-08T18:40:28Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2102315,
+    "summary": "Create dismissible promo in VPN panel for auto-on at startup",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-12-07T14:24:47Z",
+    "resolvedAt": "2026-12-14T21:59:55Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2102321,
+    "summary": "Add Browser rules section to Manage VPN rules subpane",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-12-07T14:35:49Z",
+    "resolvedAt": "2026-12-12T09:19:04Z"
   },
   {
     "source": "bugzilla",
