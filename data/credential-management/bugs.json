@@ -100,33 +100,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2069954,
-    "summary": "Add performance telemetry for login storage operations and initialization",
-    "product": "Toolkit",
-    "component": "Password Manager",
-    "filedAt": "2026-09-07T16:10:32Z",
-    "resolvedAt": "2026-09-16T20:24:46Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2070129,
-    "summary": "Password manager never becomes available when the Rust login store fails to initialize",
-    "product": "Toolkit",
-    "component": "Password Manager",
-    "filedAt": "2026-09-08T10:17:01Z",
-    "resolvedAt": "2026-09-14T16:22:24Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2070466,
-    "summary": "Measure time until the login autocomplete popup is usable",
-    "product": "Toolkit",
-    "component": "Password Manager",
-    "filedAt": "2026-09-09T09:01:54Z",
-    "resolvedAt": "2026-09-15T04:37:23Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2072199,
     "summary": "Hover and focus states of the Close (X) button in the \"Close without saving?\" alert of the Update password card are clipped when sidebar is minimized",
     "product": "Toolkit",
