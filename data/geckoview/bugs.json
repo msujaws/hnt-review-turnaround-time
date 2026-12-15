@@ -334,24 +334,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2057683,
-    "summary": "[2.3] Streamline screenshot tiling",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-07-24T22:30:25Z",
-    "resolvedAt": "2026-09-15T19:46:44Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2057685,
-    "summary": "[2.5] Define GeckoView API endpoint with supporting backend",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-07-24T22:42:07Z",
-    "resolvedAt": "2026-09-15T18:36:04Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2057686,
     "summary": "[2.6] Add AC implementation of the GV API to expose it to Fenix",
     "product": "GeckoView",
@@ -529,15 +511,6 @@
     "component": "PDF Viewer",
     "filedAt": "2026-09-04T19:46:45Z",
     "resolvedAt": "2026-09-17T13:20:22Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2069801,
-    "summary": "Get cursor blink time from ViewConfiguration",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-09-07T07:36:15Z",
-    "resolvedAt": "2026-09-15T15:33:19Z"
   },
   {
     "source": "bugzilla",
@@ -1369,6 +1342,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2100268,
+    "summary": "GeckoWebExecutor requests (android-components favicon loader) send the real Android version in User-Agent, bypassing resistFingerprinting's \"Android 10\" spoof",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-12-02T07:12:46Z",
+    "resolvedAt": "2026-12-15T05:13:53Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2101135,
     "summary": "GeckoInputStream.read() consumes four bytes and returns them as an int instead of returning one byte",
     "product": "GeckoView",
@@ -1414,11 +1396,29 @@
   },
   {
     "source": "bugzilla",
+    "id": 2102524,
+    "summary": "Cancelling a Media3 load doesn't stop a GeckoInputStream read blocked waiting for data",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-12-07T21:06:44Z",
+    "resolvedAt": "2026-12-12T09:19:07Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2103021,
     "summary": "Run Android lint on the GeckoView test runner and messaging examples in CI",
     "product": "GeckoView",
     "component": "General",
     "filedAt": "2026-12-08T21:26:02Z",
     "resolvedAt": "2026-12-09T03:40:57Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2103908,
+    "summary": "Run only geckoview-junit on the GeckoView Lite test platforms",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-12-10T13:43:22Z",
+    "resolvedAt": "2026-12-12T09:19:34Z"
   }
 ]
