@@ -55,6 +55,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2046842,
+    "summary": "[Research Agent][Models] Build runtime for research agent",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-06-11T15:17:03Z",
+    "resolvedAt": "2026-12-12T09:17:47Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2047876,
     "summary": "Perma subprocess.CalledProcessError: Command '['git', 'clone', '-n', 'https://huggingface.co/Mozilla/smart-tab-topic', '/tmp/tmph_40b31n/onnx-models/Mozilla/smart-tab-topic/main']' returned non-zero exit status 128.",
     "product": "Core",
@@ -109,66 +118,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2064098,
-    "summary": "[Models] Implement telemetry for tracking SFF model performance",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-08-17T15:32:58Z",
-    "resolvedAt": "2026-09-15T04:36:06Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2065119,
-    "summary": "Crash in [@ AsyncShutdownTimeout | profile-before-change | MonitorStore: Shutdown]",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-08-20T12:31:41Z",
-    "resolvedAt": "2026-09-14T21:48:23Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066110,
     "summary": "Design Journey object and storage",
     "product": "Core",
     "component": "Machine Learning: General",
     "filedAt": "2026-08-24T13:17:56Z",
     "resolvedAt": "2026-09-21T14:10:39Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066808,
-    "summary": "Permanently disable smart window on ESR153",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-08-26T14:25:57Z",
-    "resolvedAt": "2026-09-12T09:40:56Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066901,
-    "summary": "[Models] Update SFF system prompts with new API contract",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-08-26T19:37:25Z",
-    "resolvedAt": "2026-09-16T19:19:20Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2068252,
-    "summary": "Update search_the_web telemetry for the snippets-based Exa flow",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-09-01T20:23:43Z",
-    "resolvedAt": "2026-09-16T04:15:08Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2069123,
-    "summary": "SFF relevant tab selection isn't strict enough",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-09-03T21:07:33Z",
-    "resolvedAt": "2026-09-16T04:15:16Z"
   },
   {
     "source": "bugzilla",
@@ -739,6 +694,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2093595,
+    "summary": "[Models] Smart Window answers history follow-ups without searching again and misses \"that article I read\" questions",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-16T17:57:27Z",
+    "resolvedAt": "2026-12-10T17:07:31Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2093617,
     "summary": "[Models - Discovery] PDF x SFF approaches",
     "product": "Core",
@@ -811,6 +775,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2095187,
+    "summary": "Add a moz-ai: URL scheme",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-19T17:21:01Z",
+    "resolvedAt": "2026-12-11T21:52:52Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2095693,
     "summary": "[models] remove /answer path from searchTheWeb",
     "product": "Core",
@@ -856,6 +829,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2101092,
+    "summary": "Add follow-ups to Journeys",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-03T15:49:35Z",
+    "resolvedAt": "2026-12-15T05:13:57Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2101105,
     "summary": "Smart Window memories scheduler retries after 2 minutes on engine creation failure",
     "product": "Core",
@@ -865,12 +847,75 @@
   },
   {
     "source": "bugzilla",
+    "id": 2101657,
+    "summary": "Add optional page type instructions to AITab prompt loading",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-04T19:51:40Z",
+    "resolvedAt": "2026-12-10T05:18:57Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2102543,
     "summary": "Allow multiple / in model provider name for OpenAI backend",
     "product": "Core",
     "component": "Machine Learning: General",
     "filedAt": "2026-12-07T21:53:42Z",
     "resolvedAt": "2026-12-09T03:40:31Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2103377,
+    "summary": "Add response models for Smart Window memories initial generation and filtering steps",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-09T15:26:03Z",
+    "resolvedAt": "2026-12-15T05:14:39Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2103519,
+    "summary": "Add length attribute to DigestStore",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-09T20:27:41Z",
+    "resolvedAt": "2026-12-10T05:20:26Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2103533,
+    "summary": "Add date and domain filters to ExaSearchProvider",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-09T20:53:15Z",
+    "resolvedAt": "2026-12-11T04:48:48Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2103550,
+    "summary": "Add Exa search to pull Digest content",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-09T21:30:07Z",
+    "resolvedAt": "2026-12-11T04:48:55Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2104079,
+    "summary": "Change Smart Window Digest ai_tab_slug field from string to array of objects",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-10T18:05:28Z",
+    "resolvedAt": "2026-12-14T22:00:32Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2105404,
+    "summary": "Add enabledAt attribute to Smart Window digest objects",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-14T15:50:37Z",
+    "resolvedAt": "2026-12-15T05:15:55Z"
   },
   {
     "source": "bugzilla",
@@ -1099,51 +1144,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2065012,
-    "summary": "Implement End-to-End Performance Coverage for ML Form Autofill",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-08-20T04:32:48Z",
-    "resolvedAt": "2026-09-15T04:36:18Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2065247,
-    "summary": "Implement End-to-End Performance Coverage for Link Preview",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-08-20T18:37:23Z",
-    "resolvedAt": "2026-09-15T04:36:21Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2065253,
-    "summary": "Implement End-to-End Performance Coverage for Semantic History Search",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-08-20T18:54:13Z",
-    "resolvedAt": "2026-09-15T04:36:24Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2065257,
-    "summary": "Implement End-to-End Performance Coverage for Smart Tab Grouping",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-08-20T19:07:36Z",
-    "resolvedAt": "2026-09-15T04:36:27Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2065260,
-    "summary": "Implement End-to-End Performance Coverage for ML-Backed Firefox Suggest",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-08-20T19:18:07Z",
-    "resolvedAt": "2026-09-15T04:36:30Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2065318,
     "summary": "Add Markers to pageextractor",
     "product": "Core",
@@ -1153,30 +1153,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2065320,
-    "summary": "Enable Youtube support in pageextractor.",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-08-20T22:29:54Z",
-    "resolvedAt": "2026-09-15T15:32:37Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066288,
     "summary": "MLEngine.runWithGenerator: abandoned generator leaves run active and skips engine_run telemetry",
     "product": "Core",
     "component": "Machine Learning: On Device",
     "filedAt": "2026-08-24T23:08:50Z",
     "resolvedAt": "2026-09-25T04:41:39Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2069021,
-    "summary": "Add perftesting utilities to support end-to-end performance testing",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-09-03T15:28:45Z",
-    "resolvedAt": "2026-09-15T04:37:02Z"
   },
   {
     "source": "bugzilla",
@@ -1195,15 +1177,6 @@
     "component": "Machine Learning: On Device",
     "filedAt": "2026-09-08T13:38:41Z",
     "resolvedAt": "2026-09-25T21:52:06Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2071288,
-    "summary": "browser_ml_native.js has intermittent failures on Windows",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-09-11T12:41:31Z",
-    "resolvedAt": "2026-09-12T09:43:09Z"
   },
   {
     "source": "bugzilla",
@@ -1594,6 +1567,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2094454,
+    "summary": "Update ONNX Runtime to v1.32.0",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-11-18T03:29:58Z",
+    "resolvedAt": "2026-12-15T05:13:31Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2095319,
     "summary": "llama.cpp WordPiece tokenizer diverges from transformers.js for Hangul, Indic vowel signs and words over 100 characters",
     "product": "Core",
@@ -1702,6 +1684,24 @@
   },
   {
     "source": "bugzilla",
+    "id": 2103424,
+    "summary": "Release resources when using parakeet a bit better",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-12-09T16:53:32Z",
+    "resolvedAt": "2026-12-10T21:35:42Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2105554,
+    "summary": "Intermittent toolkit/components/pageextractor/tests/browser/browser_page_extractor_markers.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-12-14T20:48:50Z",
+    "resolvedAt": "2026-12-14T21:27:44Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1972935,
     "summary": "include url for page prompts instead of sending page content",
     "product": "Core",
@@ -1717,15 +1717,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2025-07-01T23:38:59Z",
     "resolvedAt": "2026-11-13T21:29:17Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 1981904,
-    "summary": "[GenAI Chat Sidebar] Choose a chatbot combobox and provider's frame content are visually hidden but still focusable and accessible with assistive technology",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2025-08-08T03:04:47Z",
-    "resolvedAt": "2026-09-11T16:27:20Z"
   },
   {
     "source": "bugzilla",
@@ -2089,30 +2080,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2055336,
-    "summary": "[Monitor Agent][FE] Add Monitor cancel view",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-07-15T20:54:23Z",
-    "resolvedAt": "2026-09-15T21:44:50Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2055503,
     "summary": "browser_smartwindow_sidebar.js fails when browser.nova.enabled is true",
     "product": "Core",
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-07-16T14:00:16Z",
     "resolvedAt": "2026-11-07T09:31:55Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2057007,
-    "summary": "[Monitor Agent][FE] When monitor agent fails in a run, there should be some warning sent to the user",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-07-22T20:34:38Z",
-    "resolvedAt": "2026-09-16T04:14:36Z"
   },
   {
     "source": "bugzilla",
@@ -2269,33 +2242,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2060985,
-    "summary": "Smart Window ATG - Clean Up Testing Suite and Fix Window Stall",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-05T20:26:59Z",
-    "resolvedAt": "2026-09-12T09:40:16Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2061043,
-    "summary": "AITab - Add tab menu trigger",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-06T01:02:37Z",
-    "resolvedAt": "2026-09-16T04:14:42Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2061046,
-    "summary": "AITab - Overview / Header Page Component",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-06T01:12:14Z",
-    "resolvedAt": "2026-09-15T04:35:54Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2061051,
     "summary": "AITab - List Component with variants",
     "product": "Core",
@@ -2323,24 +2269,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2062112,
-    "summary": "[Monitor Agent][FE] Create monitor component in tool bar panel",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-10T03:43:41Z",
-    "resolvedAt": "2026-09-15T04:35:59Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2062308,
-    "summary": "Smartbar “Ask” CTA does not workwhen suggestions is closed",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-10T15:36:19Z",
-    "resolvedAt": "2026-09-15T15:32:30Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2062409,
     "summary": "Assistant does not use prior conversation turns when answering",
     "product": "Core",
@@ -2350,39 +2278,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2062498,
-    "summary": "Smart Form Fill: Announce review dialog state changes to screen reader users",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-11T04:05:03Z",
-    "resolvedAt": "2026-09-16T20:23:59Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2062607,
     "summary": "[frontend] Generalize the NL action confirmation card",
     "product": "Core",
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-08-11T13:13:37Z",
     "resolvedAt": "2026-11-25T09:09:50Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2062965,
-    "summary": "The Organize tabs panels sees new Tabs with different conversations started as duplicated tabs",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-12T13:15:57Z",
-    "resolvedAt": "2026-09-11T09:44:13Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2063111,
-    "summary": "Smart Form Fill: align value generation requests and responses with expected format in API contract",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-12T22:30:12Z",
-    "resolvedAt": "2026-09-12T09:40:25Z"
   },
   {
     "source": "bugzilla",
@@ -2404,15 +2305,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2063568,
-    "summary": "The Organize tabs panel will suggest a Tab group with the same name as an already existing Tab group",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-14T11:00:00Z",
-    "resolvedAt": "2026-09-12T09:40:38Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2063755,
     "summary": "Intermittent TV browser/components/aiwindow/ui/test/browser/browser_aiwindow_agent_monitor_chat.js | single tracking bug",
     "product": "Core",
@@ -2422,12 +2314,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2064041,
-    "summary": "The organize tabs panel will not suggest any tab groups after the user restores the Smart window",
+    "id": 2063996,
+    "summary": "The organize tabs panel remains opened when clicking the Toolbar outside of the panel",
     "product": "Core",
     "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-17T12:23:56Z",
-    "resolvedAt": "2026-09-12T09:40:41Z"
+    "filedAt": "2026-08-17T09:07:45Z",
+    "resolvedAt": "2026-12-14T21:58:28Z"
   },
   {
     "source": "bugzilla",
@@ -2437,51 +2329,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-08-17T13:00:22Z",
     "resolvedAt": "2026-10-08T04:23:42Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2064054,
-    "summary": "[Ubuntu] The sub-panel is overlapping the suggested groups",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-17T13:18:01Z",
-    "resolvedAt": "2026-09-11T20:15:46Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2064128,
-    "summary": "Show the Memories Applied button for PUWYLO responses",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-17T16:32:32Z",
-    "resolvedAt": "2026-09-11T04:24:43Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2064527,
-    "summary": "[Monitor Agent][FE] Add error states to monitor create",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-18T20:47:33Z",
-    "resolvedAt": "2026-09-16T04:14:50Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2064643,
-    "summary": "The Text from the Citation chips is misaligned inside the chip",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-19T09:40:03Z",
-    "resolvedAt": "2026-09-15T15:32:33Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2064735,
-    "summary": "PUWYLO confirmation cards become non-functional \"Retry\" prompts after restart",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-19T15:10:23Z",
-    "resolvedAt": "2026-09-11T09:44:21Z"
   },
   {
     "source": "bugzilla",
@@ -2512,66 +2359,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2067076,
-    "summary": "The Jump to Bottom button cannot be clicked and does not have any hover or pressed states",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-27T10:47:41Z",
-    "resolvedAt": "2026-09-11T09:44:40Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2067087,
     "summary": "The Bottom Blur effect from Chat content is missing inside the Smart window",
     "product": "Core",
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-08-27T11:13:06Z",
     "resolvedAt": "2026-10-08T04:23:54Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067140,
-    "summary": "The Classic Sidebar panel does not have the same color as the Toolbar in Smart Window with Nova enabled",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-27T12:58:29Z",
-    "resolvedAt": "2026-09-11T04:25:02Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067211,
-    "summary": "Render Organize Tabs button to the left of (or before) SW switcher by default",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-27T15:51:33Z",
-    "resolvedAt": "2026-09-16T04:14:59Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067228,
-    "summary": "Smart Form Fill: add form fill outcomes telemetry test",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-27T16:32:38Z",
-    "resolvedAt": "2026-09-12T09:40:59Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067865,
-    "summary": "PUWYLO: card component on New Tab",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-31T18:21:28Z",
-    "resolvedAt": "2026-09-16T09:59:00Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067866,
-    "summary": "PUWYLO: New Tab section and layout",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-31T18:21:30Z",
-    "resolvedAt": "2026-09-16T09:59:03Z"
   },
   {
     "source": "bugzilla",
@@ -2638,15 +2431,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2068080,
-    "summary": "Replace the hardcoded 24px border radius in the AI window's site pickers with a token",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-01T12:27:08Z",
-    "resolvedAt": "2026-09-11T20:16:20Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2068173,
     "summary": "Smart Form Fill: apply tigher rules for SFF autocomplete provider",
     "product": "Core",
@@ -2665,15 +2449,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2068258,
-    "summary": "[Monitor Agent][FE] Update panel empty state",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-01T20:35:44Z",
-    "resolvedAt": "2026-09-15T14:01:54Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2068261,
     "summary": "[Monitor Agent] [FE] Open monitor alert URLs into new tab group",
     "product": "Core",
@@ -2689,15 +2464,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-01T21:12:08Z",
     "resolvedAt": "2026-11-26T04:00:09Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2068325,
-    "summary": "Move selection shortcuts panel state off the AI action button",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-02T02:30:44Z",
-    "resolvedAt": "2026-09-12T09:41:09Z"
   },
   {
     "source": "bugzilla",
@@ -2734,15 +2500,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-03T14:23:08Z",
     "resolvedAt": "2026-11-19T21:26:10Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2069071,
-    "summary": "Smart Form Fill: Update the ESC handling for autocomplete row item",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-03T17:31:29Z",
-    "resolvedAt": "2026-09-15T09:19:41Z"
   },
   {
     "source": "bugzilla",
@@ -2944,57 +2701,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2070263,
-    "summary": "Smart Form Fill: update controller to use autofill store as well",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-08T16:16:43Z",
-    "resolvedAt": "2026-09-12T09:41:29Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2070266,
-    "summary": "Smart Form Fill: update threshold of model generated values to \"medium\"",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-08T16:27:06Z",
-    "resolvedAt": "2026-09-15T04:37:17Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2070268,
-    "summary": "Smart Form Fill: update page extraction calls to remove boilerplate",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-08T16:29:20Z",
-    "resolvedAt": "2026-09-12T09:41:33Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2070425,
     "summary": "Almost perma browser/components/aiwindow/ui/test/browser/browser_smartwindow_manage_tabs_tool.js | single tracking bug",
     "product": "Core",
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-09T05:43:57Z",
     "resolvedAt": "2026-09-23T04:33:18Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2070652,
-    "summary": "Record Glean events for the Smart Window Firefox Accounts sign-in flow",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-09T18:24:47Z",
-    "resolvedAt": "2026-09-11T09:45:38Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2070671,
-    "summary": "Smart Form Fill: Clear \"preview fill\" from autocomplete when SFF is enabled",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-09T19:23:57Z",
-    "resolvedAt": "2026-09-16T20:24:49Z"
   },
   {
     "source": "bugzilla",
@@ -3034,15 +2746,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2071073,
-    "summary": "Smart Window pref-state metrics only report on the first metrics ping of each session",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-10T19:44:26Z",
-    "resolvedAt": "2026-09-11T16:29:05Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2071362,
     "summary": "High frequency MOZ_CRASH(OOM) [@ NS_ABORT_OOM] | browser/components/aiwindow/ui/test/browser/browser_smartwindow_uitool_telemetry.js (finished)",
     "product": "Core",
@@ -3070,21 +2773,21 @@
   },
   {
     "source": "bugzilla",
+    "id": 2071434,
+    "summary": "SFF has some weird contrast issues",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-09-11T18:22:30Z",
+    "resolvedAt": "2026-12-11T04:47:23Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2071488,
     "summary": "AITab [FE] - tool call response must call sanitizeUntrustedContent on response data",
     "product": "Core",
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-11T21:13:29Z",
     "resolvedAt": "2026-10-13T02:11:20Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2071514,
-    "summary": "Intermittent Assertion failure: !trusted || !IsPointerEventMessage(e->mEvent->mMessage) (Please use PointerEvent constructor!), at checkouts\\gecko\\dom\\events\\MouseEvent.cpp:X",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-11T23:57:37Z",
-    "resolvedAt": "2026-09-12T04:07:31Z"
   },
   {
     "source": "bugzilla",
@@ -3160,15 +2863,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2072428,
-    "summary": "Dropdowns shouldn't be filled for Smart Form Fill",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-15T22:10:57Z",
-    "resolvedAt": "2026-09-16T09:59:38Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2072495,
     "summary": "Intermittent TV browser/components/aiwindow/ui/test/browser/browser_smartwindow_resume_card.js | single tracking bug",
     "product": "Core",
@@ -3205,15 +2899,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2072675,
-    "summary": "Smart Form Fill for a user with a relevant tab but no saved autofill never fills",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-16T15:30:46Z",
-    "resolvedAt": "2026-09-16T20:05:44Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2072692,
     "summary": "[Monitor Agent] [FE] Notificaiton when error happens",
     "product": "Core",
@@ -3247,6 +2932,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-17T02:13:30Z",
     "resolvedAt": "2026-11-04T09:46:23Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2072809,
+    "summary": "AITab [FE] - page generation failed when triggered via Tab/TabGroup/selectedTabs",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-09-17T02:17:47Z",
+    "resolvedAt": "2026-12-11T04:47:26Z"
   },
   {
     "source": "bugzilla",
@@ -3364,6 +3058,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-21T15:20:10Z",
     "resolvedAt": "2026-10-15T04:40:23Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2074170,
+    "summary": "Add Autofill Address Row for SFF",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-09-21T16:12:51Z",
+    "resolvedAt": "2026-12-12T09:18:06Z"
   },
   {
     "source": "bugzilla",
@@ -4465,6 +4168,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2087568,
+    "summary": "[Research Agent][FE] Add /research to the Smart Window command palette, behind a research pref",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-10-30T16:42:30Z",
+    "resolvedAt": "2026-12-10T05:18:06Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2087578,
     "summary": "[Monitor+Research Agent][FE] Update Tasks page colors to the new design",
     "product": "Core",
@@ -4534,6 +4246,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-11-02T22:07:56Z",
     "resolvedAt": "2026-11-17T04:16:19Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2088277,
+    "summary": "Have AITab tool call retry once in case of schema validation failures",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-02T22:10:30Z",
+    "resolvedAt": "2026-12-15T05:13:25Z"
   },
   {
     "source": "bugzilla",
@@ -4672,12 +4393,30 @@
   },
   {
     "source": "bugzilla",
+    "id": 2089832,
+    "summary": "[French + Monitor Agent][FE] Monitor schedules ignore the French 24-hour clock and Monday-first week",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-05T23:03:15Z",
+    "resolvedAt": "2026-12-12T09:18:21Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2089835,
     "summary": "[French + Monitor Agent][FE] Use complete Fluent messages for the schedule in the chat task confirmation",
     "product": "Core",
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-11-05T23:03:48Z",
     "resolvedAt": "2026-11-25T21:13:14Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2089836,
+    "summary": "[French + Monitor Agent][FE] Review Monitor Fluent strings and move them to the shipping aiWindow.ftl",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-05T23:03:58Z",
+    "resolvedAt": "2026-12-11T04:47:50Z"
   },
   {
     "source": "bugzilla",
@@ -4870,6 +4609,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2092347,
+    "summary": "Create digest right click context menu",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-12T23:30:20Z",
+    "resolvedAt": "2026-12-12T09:18:23Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2092366,
     "summary": "Update the UITour API to pass the acquisition entry point when launching Smart Window",
     "product": "Core",
@@ -4894,6 +4642,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-11-13T15:43:14Z",
     "resolvedAt": "2026-11-21T09:47:25Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2092650,
+    "summary": "record smart actions toolbar searches with their own search access point",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-13T18:05:28Z",
+    "resolvedAt": "2026-12-15T05:13:28Z"
   },
   {
     "source": "bugzilla",
@@ -5131,6 +4888,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2099436,
+    "summary": "Remove the nova pref from all Smart Window associated CSS and JS",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-30T21:42:40Z",
+    "resolvedAt": "2026-12-10T21:35:08Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2099522,
     "summary": "take Smart Window test prompt fixture versions from FEATURE_MAJOR_VERSIONS, split AITab.sys.mjs, share storage from models/",
     "product": "Core",
@@ -5176,6 +4942,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2100691,
+    "summary": "AITab [FE] - incorrect margins on blocks at smaller breakpoints",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-02T21:20:25Z",
+    "resolvedAt": "2026-12-10T05:18:38Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2100896,
     "summary": "make Smartbar test submits pick chat, move feature test helpers into mochia subdirectories for aiwindow AGENTS.md and TESTING.md",
     "product": "Core",
@@ -5203,6 +4978,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2101196,
+    "summary": "Smart Window thinking animation does not respect reduced motion",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-03T19:31:51Z",
+    "resolvedAt": "2026-12-12T09:18:49Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2101548,
     "summary": "AITab [FE] - RankedTable spacing is odd when we have multiple images",
     "product": "Core",
@@ -5218,6 +5002,42 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-12-06T00:57:07Z",
     "resolvedAt": "2026-12-09T08:53:28Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2103607,
+    "summary": "Require a click to open the AI action submenu when Highlight to Search is enabled",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-09T23:21:58Z",
+    "resolvedAt": "2026-12-15T05:14:41Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2104519,
+    "summary": "Reorder the Highlight to Search actions to Copy, Search, AI, then the three-dot menu",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-11T16:31:37Z",
+    "resolvedAt": "2026-12-12T09:20:04Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2104523,
+    "summary": "[French + Monitor]]FE] Create a Mozilla account Fluent term",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-11T16:34:46Z",
+    "resolvedAt": "2026-12-13T21:57:55Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2104620,
+    "summary": "Smart Page lint issue in release 162, failing with \"lazy.A2UI is not a constructor\"",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-11T20:10:17Z",
+    "resolvedAt": "2026-12-11T20:47:06Z"
   },
   {
     "source": "bugzilla",
@@ -5245,15 +5065,6 @@
     "component": "Machine Learning: Models",
     "filedAt": "2026-09-04T16:54:06Z",
     "resolvedAt": "2026-09-30T21:48:52Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2070621,
-    "summary": "AITab Hydrate favicons in returned data",
-    "product": "Core",
-    "component": "Machine Learning: Models",
-    "filedAt": "2026-09-09T16:55:28Z",
-    "resolvedAt": "2026-09-12T09:41:48Z"
   },
   {
     "source": "bugzilla",
@@ -5389,5 +5200,14 @@
     "component": "Machine Learning: Models",
     "filedAt": "2026-11-30T21:18:26Z",
     "resolvedAt": "2026-12-09T03:39:27Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2104649,
+    "summary": "unpin chat titles model the chat ran on instead of qwen38-flash-next",
+    "product": "Core",
+    "component": "Machine Learning: Models",
+    "filedAt": "2026-12-11T21:07:35Z",
+    "resolvedAt": "2026-12-14T22:00:50Z"
   }
 ]
