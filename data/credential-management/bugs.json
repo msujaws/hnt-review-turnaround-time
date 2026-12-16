@@ -244,6 +244,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2088323,
+    "summary": "Intermittent toolkit/components/passwordmgr/test/browser/browser_glean_pwmgr_form_autofill_result.js | single tracking bug",
+    "product": "Toolkit",
+    "component": "Password Manager",
+    "filedAt": "2026-11-03T03:56:15Z",
+    "resolvedAt": "2026-12-15T18:56:42Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2088399,
     "summary": "[Telemetry records] For passwords, close_reason: \"dismissed\" is recorded instead of the expected \"typed_through\" when typing in the Username/Email field",
     "product": "Toolkit",
@@ -367,5 +376,14 @@
     "component": "Password Manager",
     "filedAt": "2026-12-03T15:41:06Z",
     "resolvedAt": "2026-12-09T16:36:30Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2105289,
+    "summary": "Intermittent aboutlogins tests assert before the added login is listed (`browser_removeAllDialog.js`, `browser_createLogin.js`)",
+    "product": "Toolkit",
+    "component": "Password Manager",
+    "filedAt": "2026-12-14T10:48:23Z",
+    "resolvedAt": "2026-12-15T18:57:47Z"
   }
 ]
