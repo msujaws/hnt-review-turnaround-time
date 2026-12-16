@@ -1,12 +1,30 @@
 [
   {
     "source": "bugzilla",
+    "id": 1557657,
+    "summary": "Update doorhanger accesskeys are really annoying",
+    "product": "Toolkit",
+    "component": "Application Update",
+    "filedAt": "2019-06-07T09:14:48Z",
+    "resolvedAt": "2026-12-16T04:30:29Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1741675,
     "summary": "Examine shutdown hangs caused by the updater (both background task and browser parent)",
     "product": "Toolkit",
     "component": "Application Update",
     "filedAt": "2021-11-17T16:37:53Z",
     "resolvedAt": "2026-09-23T16:00:23Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1984715,
+    "summary": "Update History dialog in about:support doesn't open links until it is closed",
+    "product": "Toolkit",
+    "component": "Application Update",
+    "filedAt": "2025-08-22T18:09:50Z",
+    "resolvedAt": "2026-12-15T21:13:18Z"
   },
   {
     "source": "bugzilla",
