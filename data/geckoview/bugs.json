@@ -415,15 +415,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2064934,
-    "summary": "Saving a PDF from the menu on a content (local) PDF fails",
-    "product": "GeckoView",
-    "component": "PDF Viewer",
-    "filedAt": "2026-08-19T22:14:35Z",
-    "resolvedAt": "2026-09-17T13:19:28Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2065579,
     "summary": "Allow a GeckoSession to be opened in an existing browsing context group and content process",
     "product": "GeckoView",
@@ -505,15 +496,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2069504,
-    "summary": "[Telemetry] Add telemetry if signature succeedes or fails to add",
-    "product": "GeckoView",
-    "component": "PDF Viewer",
-    "filedAt": "2026-09-04T19:46:45Z",
-    "resolvedAt": "2026-09-17T13:20:22Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2070190,
     "summary": "[UI] Wait State - Prevent multiple add a signature requests on the Fenix side",
     "product": "GeckoView",
@@ -529,15 +511,6 @@
     "component": "General",
     "filedAt": "2026-09-11T09:41:27Z",
     "resolvedAt": "2026-09-24T16:48:41Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2071386,
-    "summary": "[UI] Disable autocorrect / helper  on text entry for signature",
-    "product": "GeckoView",
-    "component": "PDF Viewer",
-    "filedAt": "2026-09-11T16:24:54Z",
-    "resolvedAt": "2026-09-17T20:39:44Z"
   },
   {
     "source": "bugzilla",
@@ -565,15 +538,6 @@
     "component": "PDF Viewer",
     "filedAt": "2026-09-14T17:33:53Z",
     "resolvedAt": "2026-11-23T13:21:07Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2072582,
-    "summary": "pressKey in TextInputDelegateTest should wait for Editable changes",
-    "product": "GeckoView",
-    "component": "IME",
-    "filedAt": "2026-09-16T11:15:51Z",
-    "resolvedAt": "2026-09-17T13:22:30Z"
   },
   {
     "source": "bugzilla",
