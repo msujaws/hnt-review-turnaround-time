@@ -991,15 +991,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2067756,
-    "summary": "Remove version 155 train-hop host gate for the New Tab theme picker",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-31T13:59:26Z",
-    "resolvedAt": "2026-09-17T13:19:59Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2067846,
     "summary": "Support Multiple Custom Wallpapers: Retire World Cup wallpapers",
     "product": "Firefox",
@@ -1267,15 +1258,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-15T18:43:11Z",
     "resolvedAt": "2026-09-23T04:33:56Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2072362,
-    "summary": "Remove additional unnecessary metrics now that we're using MARS for sponsored topsites",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-15T18:44:46Z",
-    "resolvedAt": "2026-09-17T13:21:47Z"
   },
   {
     "source": "bugzilla",
@@ -3592,6 +3574,24 @@
   },
   {
     "source": "bugzilla",
+    "id": 2101629,
+    "summary": "Remove classic New Tab layout code from the stories container",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-04T18:49:42Z",
+    "resolvedAt": "2026-12-16T04:32:22Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2101632,
+    "summary": "Remove classic New Tab layout code from the Customize panel and wallpapers",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-04T18:52:59Z",
+    "resolvedAt": "2026-12-16T04:32:26Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2101635,
     "summary": "Remove classic New Tab layout code from search and logo",
     "product": "Firefox",
@@ -3634,6 +3634,24 @@
     "component": "New Tab Page",
     "filedAt": "2026-12-08T20:13:45Z",
     "resolvedAt": "2026-12-09T19:20:00Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2102977,
+    "summary": "Remove prefix: from the console.createInstance calls in New Tab now that Firefox 162 is on Release",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-08T20:13:54Z",
+    "resolvedAt": "2026-12-16T04:33:00Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2102978,
+    "summary": "Always set the user agent on the New Tab ads-client builder now that Firefox 162 is on Release",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-08T20:14:05Z",
+    "resolvedAt": "2026-12-16T04:33:03Z"
   },
   {
     "source": "bugzilla",
@@ -3688,5 +3706,14 @@
     "component": "New Tab Page",
     "filedAt": "2026-12-11T05:43:16Z",
     "resolvedAt": "2026-12-15T05:14:57Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2104646,
+    "summary": "Prepare backward-compat for breaking change to MozAdsReportReason",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-11T21:02:01Z",
+    "resolvedAt": "2026-12-16T04:34:07Z"
   }
 ]

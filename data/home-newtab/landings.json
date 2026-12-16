@@ -1,42 +1,6 @@
 [
   {
     "source": "phab",
-    "id": "PHID-DREV-mybn5hwkj62vs5dfzdzm",
-    "revisionId": 326734,
-    "author": "ini",
-    "createdAt": "2026-09-16T20:10:49.000Z",
-    "firstReviewAt": "2026-09-16T20:11:03.000Z",
-    "landedAt": "2026-09-18T03:17:26.000Z",
-    "cycleBusinessHours": 8.819722222222222,
-    "postReviewBusinessHours": 8.815833333333334,
-    "reviewRounds": 1
-  },
-  {
-    "source": "github",
-    "id": 1786,
-    "repo": "mozilla-services/merino-py",
-    "author": "mmiermans",
-    "createdAt": "2026-09-16T22:14:43Z",
-    "firstReviewAt": "2026-09-16T23:52:56Z",
-    "landedAt": "2026-09-17T16:50:29Z",
-    "cycleBusinessHours": 2.596111111111111,
-    "postReviewBusinessHours": 0.9591666666666666,
-    "reviewRounds": 1
-  },
-  {
-    "source": "github",
-    "id": 1788,
-    "repo": "mozilla-services/merino-py",
-    "author": "Herraj",
-    "createdAt": "2026-09-17T14:56:47Z",
-    "firstReviewAt": "2026-09-17T15:47:51Z",
-    "landedAt": "2026-09-17T16:23:01Z",
-    "cycleBusinessHours": 1.4372222222222222,
-    "postReviewBusinessHours": 0.586111111111111,
-    "reviewRounds": 2
-  },
-  {
-    "source": "phab",
     "id": "PHID-DREV-y5r3ylp4llgx6mip62du",
     "revisionId": 327249,
     "author": "reemhamz",
@@ -3955,9 +3919,9 @@
     "createdAt": "2026-12-10T19:53:00.000Z",
     "firstReviewAt": "2026-12-10T19:53:23.000Z",
     "landedAt": "2026-12-10T21:55:01.000Z",
+    "reviewRounds": 1,
     "cycleBusinessHours": 2.033611111111111,
-    "postReviewBusinessHours": 2.0272222222222225,
-    "reviewRounds": 1
+    "postReviewBusinessHours": 2.0272222222222225
   },
   {
     "source": "github",
@@ -4138,6 +4102,18 @@
     "reviewRounds": 1,
     "cycleBusinessHours": 37.13638888888889,
     "postReviewBusinessHours": 37.13638888888889
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-hn7ijx75wx2sxsfujgbj",
+    "revisionId": 352374,
+    "author": "Dre",
+    "createdAt": "2026-12-14T19:38:24.000Z",
+    "firstReviewAt": "2026-12-14T19:40:23.000Z",
+    "landedAt": "2026-12-16T02:14:08.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 13.360000000000001,
+    "postReviewBusinessHours": 13.326944444444445
   },
   {
     "source": "phab",
