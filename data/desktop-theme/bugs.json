@@ -82,15 +82,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2071752,
-    "summary": "\"List all tabs\" button look the same as the minimize button next to it on the default KDE theme (Plasma Breeze)",
-    "product": "Firefox",
-    "component": "Theme",
-    "filedAt": "2026-09-14T07:12:29Z",
-    "resolvedAt": "2026-09-17T20:39:52Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2072596,
     "summary": "[Nova] No discernable hover state for tabstrip buttons in Nova themes",
     "product": "Firefox",
@@ -271,6 +262,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2097809,
+    "summary": "Check in CI that browser UI text and icon colors stay readable against their backgrounds",
+    "product": "Firefox",
+    "component": "Theme",
+    "filedAt": "2026-11-25T18:33:26Z",
+    "resolvedAt": "2026-12-16T17:22:25Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2098028,
     "summary": "Document why to avoid :has() in the CSS guidelines and the performance best practices",
     "product": "Firefox",
@@ -289,11 +289,47 @@
   },
   {
     "source": "bugzilla",
+    "id": 2102499,
+    "summary": "Hovered reload button shows the wrong outline color in high contrast mode when reload is disabled",
+    "product": "Firefox",
+    "component": "Theme",
+    "filedAt": "2026-12-07T20:09:22Z",
+    "resolvedAt": "2026-12-16T04:32:39Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2102500,
     "summary": "Paint the app menu zoom buttons' circle as a background color",
     "product": "Firefox",
     "component": "Theme",
     "filedAt": "2026-12-07T20:09:43Z",
     "resolvedAt": "2026-12-08T16:05:00Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2102501,
+    "summary": "Address bar text, focus ring and result URLs use the wrong high contrast colors for the field background",
+    "product": "Firefox",
+    "component": "Theme",
+    "filedAt": "2026-12-07T20:10:02Z",
+    "resolvedAt": "2026-12-16T04:32:43Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2102857,
+    "summary": "Focused address bar paints the field text color on the window background color under prefers-contrast",
+    "product": "Firefox",
+    "component": "Theme",
+    "filedAt": "2026-12-08T15:56:38Z",
+    "resolvedAt": "2026-12-16T04:32:53Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2104278,
+    "summary": "Directory listing pages are unstyled because dirListing.css is prevented from loading",
+    "product": "Firefox",
+    "component": "Theme",
+    "filedAt": "2026-12-11T02:56:10Z",
+    "resolvedAt": "2026-12-16T04:33:24Z"
   }
 ]
