@@ -64,6 +64,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 1909532,
+    "summary": "New-tab weather widget briefly shows up with wrong location & text formatting after a shift+reload, which causes layout shift",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2024-07-23T19:30:39Z",
+    "resolvedAt": "2026-12-15T22:13:56Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1922401,
     "summary": "[HCM] New Tab: Settings button lacks focus indication and has improper styling on High Contrast themes",
     "product": "Firefox",
@@ -169,15 +178,6 @@
     "component": "New Tab Page",
     "filedAt": "2025-10-31T22:16:27Z",
     "resolvedAt": "2026-11-11T09:13:10Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2002685,
-    "summary": "Firefox new-tab news-story-tiles from CBC are shown with the wrong favicon in the tile",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2025-11-27T02:27:33Z",
-    "resolvedAt": "2026-09-16T22:59:54Z"
   },
   {
     "source": "bugzilla",
@@ -358,6 +358,33 @@
     "component": "New Tab Page",
     "filedAt": "2026-04-14T10:12:41Z",
     "resolvedAt": "2026-09-21T20:12:54Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2033586,
+    "summary": "New-tab tile \"Dismiss\" option is off the bottom of the scrollport, even for the very first new-tab tile (on Surface Pro 7), with Nova design which has stories lower down on the new-tab page",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-04-20T20:06:47Z",
+    "resolvedAt": "2026-12-15T21:52:05Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2034695,
+    "summary": "With Nova redesign, new-tab's \"customize sidebar\" sliders are barely visible and look like they're fully-disabled (i.e. not clickable) when they're in the \"off\" position (in dark mode)",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-04-24T04:07:15Z",
+    "resolvedAt": "2026-12-15T21:44:53Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2035135,
+    "summary": "Can't change weather widget size after using the \"Use current location\" option",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-04-27T09:31:01Z",
+    "resolvedAt": "2026-12-15T21:37:05Z"
   },
   {
     "source": "bugzilla",
@@ -1063,15 +1090,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2070102,
-    "summary": "Newtab wallpapers aren't keyboard navigation-friendly with MacOS Voiceover",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-08T08:09:12Z",
-    "resolvedAt": "2026-09-16T04:15:27Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2070270,
     "summary": "Standardize search UI across Weather, Stocks and Clocks widgets",
     "product": "Firefox",
@@ -1189,15 +1207,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2071481,
-    "summary": "Enable the typescript linter for newtab/common",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-11T20:50:26Z",
-    "resolvedAt": "2026-09-16T04:15:36Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2071583,
     "summary": "Search bar briefly appears unstyled on about:newtab",
     "product": "Firefox",
@@ -1234,15 +1243,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2072031,
-    "summary": "Pass blocked ads to MARS when called via MAC",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-14T21:40:31Z",
-    "resolvedAt": "2026-09-16T04:15:44Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2072037,
     "summary": "Sort sponsored tiles in TopSitesFeed when MAC is enabled",
     "product": "Firefox",
@@ -1258,15 +1258,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-15T01:32:50Z",
     "resolvedAt": "2026-09-22T04:39:07Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2072308,
-    "summary": "Newtab move grouped pin to beta",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-15T16:10:20Z",
-    "resolvedAt": "2026-09-16T04:16:02Z"
   },
   {
     "source": "bugzilla",
@@ -3601,6 +3592,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2101635,
+    "summary": "Remove classic New Tab layout code from search and logo",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-04T18:53:43Z",
+    "resolvedAt": "2026-12-15T10:37:29Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2101637,
     "summary": "Remove classic New Tab layout code from weather",
     "product": "Firefox",
@@ -3670,5 +3670,23 @@
     "component": "New Tab Page",
     "filedAt": "2026-12-09T20:51:45Z",
     "resolvedAt": "2026-12-11T04:48:45Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2104311,
+    "summary": "Move `LocationSearch` into the Weather widget folder",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-11T05:43:11Z",
+    "resolvedAt": "2026-12-15T05:14:54Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2104312,
+    "summary": "Remove the leftover classic weather prefs from New Tab",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-11T05:43:16Z",
+    "resolvedAt": "2026-12-15T05:14:57Z"
   }
 ]
