@@ -91,6 +91,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 1956608,
+    "summary": "[HCM] New Tab page controls are missing borders, button system color pairs for default and hover states",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-03-26T18:19:46Z",
+    "resolvedAt": "2026-12-16T21:53:29Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1958336,
     "summary": "Intermittent browser/extensions/newtab/test/browser/browser_newtab_towindow.js | single tracking bug",
     "product": "Firefox",
@@ -106,6 +115,15 @@
     "component": "New Tab Page",
     "filedAt": "2025-04-13T23:04:14Z",
     "resolvedAt": "2026-09-21T20:04:10Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1964424,
+    "summary": "Detailed weather widget overlaps search box and shortcut tiles on new tab page",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-05-05T14:48:54Z",
+    "resolvedAt": "2026-12-16T22:40:12Z"
   },
   {
     "source": "bugzilla",
@@ -160,6 +178,15 @@
     "component": "New Tab Page",
     "filedAt": "2025-09-09T11:41:08Z",
     "resolvedAt": "2026-12-02T19:14:31Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1996914,
+    "summary": "New Tab Page's \"block-topic\" popup can't be used with the keyboard (Enter/Esc don't target it, and Tab doesn't shift between its buttons)",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-10-28T17:22:06Z",
+    "resolvedAt": "2026-12-16T23:01:42Z"
   },
   {
     "source": "bugzilla",
@@ -505,6 +532,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2053707,
+    "summary": "meteo widget moving down shortcuts",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-07-09T09:14:05Z",
+    "resolvedAt": "2026-12-17T04:03:17Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2054203,
     "summary": "Add regression test coverage for Picture of the Day parent-process wallpaper theme detection",
     "product": "Firefox",
@@ -709,15 +745,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-08-05T22:30:50Z",
     "resolvedAt": "2026-09-21T20:13:32Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2061155,
-    "summary": "Last item in customization panel (\"Recommended stories\") is faded despite being fully scrolled to bottom",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-06T10:54:35Z",
-    "resolvedAt": "2026-09-18T16:40:20Z"
   },
   {
     "source": "bugzilla",
@@ -1195,15 +1222,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-11T20:24:39Z",
     "resolvedAt": "2026-11-10T21:59:32Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2071583,
-    "summary": "Search bar briefly appears unstyled on about:newtab",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-12T13:24:19Z",
-    "resolvedAt": "2026-09-18T22:04:39Z"
   },
   {
     "source": "bugzilla",
@@ -3688,6 +3706,15 @@
     "component": "New Tab Page",
     "filedAt": "2026-12-09T20:51:45Z",
     "resolvedAt": "2026-12-11T04:48:45Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2104034,
+    "summary": "Newtab shortcut cannot be dismissed when it doesn't exactly match a similar search shortcut",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-10T16:19:03Z",
+    "resolvedAt": "2026-12-16T21:50:25Z"
   },
   {
     "source": "bugzilla",

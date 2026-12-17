@@ -24,26 +24,6 @@
     "id": "PHID-DREV-vav24rrinctwjgokfich",
     "revisionId": 327450,
     "author": "Dre",
-    "reviewer": "maxx",
-    "requestedAt": "2026-09-18T18:30:49.000Z",
-    "firstActionAt": "2026-09-20T20:07:29.000Z",
-    "tatBusinessHours": 3.486388888888889
-  },
-  {
-    "source": "github",
-    "id": 56,
-    "author": "mmiermans",
-    "reviewer": "Herraj",
-    "requestedAt": "2026-09-18T14:00:17Z",
-    "firstActionAt": "2026-09-18T17:49:14Z",
-    "repo": "mozilla/hnt-content",
-    "tatBusinessHours": 3.815833333333333
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-vav24rrinctwjgokfich",
-    "revisionId": 327450,
-    "author": "Dre",
     "reviewer": "reemhamz",
     "requestedAt": "2026-09-20T20:07:29.000Z",
     "firstActionAt": "2026-09-22T01:19:50.000Z",
@@ -91,26 +71,6 @@
   },
   {
     "source": "phab",
-    "id": "PHID-DREV-rfyf6e24stp4upn672ol",
-    "revisionId": 327240,
-    "author": "reemhamz",
-    "reviewer": "maxx",
-    "requestedAt": "2026-09-18T05:28:18.000Z",
-    "firstActionAt": "2026-09-22T20:54:29.000Z",
-    "tatBusinessHours": 22.908055555555556
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-q5bftvwajwt6vkewyt3u",
-    "revisionId": 327243,
-    "author": "reemhamz",
-    "reviewer": "maxx",
-    "requestedAt": "2026-09-18T06:07:20.000Z",
-    "firstActionAt": "2026-09-22T20:55:25.000Z",
-    "tatBusinessHours": 22.92361111111111
-  },
-  {
-    "source": "phab",
     "id": "PHID-DREV-5lvicdrrl2m2slnw4y6o",
     "revisionId": 328046,
     "author": "reemhamz",
@@ -118,16 +78,6 @@
     "requestedAt": "2026-09-22T03:32:03.000Z",
     "firstActionAt": "2026-09-22T21:00:31.000Z",
     "tatBusinessHours": 7.008611111111111
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-dn6bzytb3nbo5ahc2fek",
-    "revisionId": 327245,
-    "author": "reemhamz",
-    "reviewer": "maxx",
-    "requestedAt": "2026-09-18T06:30:55.000Z",
-    "firstActionAt": "2026-09-22T20:56:42.000Z",
-    "tatBusinessHours": 22.945
   },
   {
     "source": "phab",
@@ -4641,6 +4591,26 @@
   },
   {
     "source": "phab",
+    "id": "PHID-DREV-apbdzloy76ko5wjockps",
+    "revisionId": 350856,
+    "author": "thecount",
+    "reviewer": "ini",
+    "requestedAt": "2026-12-09T22:07:04.000Z",
+    "firstActionAt": "2026-12-16T18:37:55.000Z",
+    "tatBusinessHours": 36.63194444444444
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-o3p6kida6u7pzekto3bn",
+    "revisionId": 351257,
+    "author": "thecount",
+    "reviewer": "ini",
+    "requestedAt": "2026-12-10T16:35:25.000Z",
+    "firstActionAt": "2026-12-16T17:28:19.000Z",
+    "tatBusinessHours": 32.88166666666667
+  },
+  {
+    "source": "phab",
     "id": "PHID-DREV-xirgpgvy4asc6m4e6tpo",
     "revisionId": 352035,
     "author": "nina-py",
@@ -4670,53 +4640,23 @@
     "tatBusinessHours": 37.13305555555556
   },
   {
-    "source": "phab",
-    "id": "PHID-DREV-vvtisvbr32qmgvlvum2j",
-    "revisionId": 351904,
-    "author": "nina-py",
-    "reviewer": "fchasen",
-    "requestedAt": "2026-12-13T03:02:46.000Z",
-    "firstActionAt": "2026-12-14T02:12:54.000Z",
-    "tatBusinessHours": 0
+    "source": "github",
+    "id": 92,
+    "author": "jpetto",
+    "reviewer": "Herraj",
+    "requestedAt": "2026-12-16T19:00:37Z",
+    "firstActionAt": "2026-12-16T19:01:22Z",
+    "repo": "mozilla/hnt-content",
+    "tatBusinessHours": 0.0125
   },
   {
-    "source": "phab",
-    "id": "PHID-DREV-gxds6pwbujcra35lspnj",
-    "revisionId": 352006,
-    "author": "nina-py",
-    "reviewer": "fchasen",
-    "requestedAt": "2026-12-14T00:05:18.000Z",
-    "firstActionAt": "2026-12-14T01:19:38.000Z",
-    "tatBusinessHours": 0
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-g3nscijkkcocmylxyb45",
-    "revisionId": 351524,
-    "author": "nina-py",
-    "reviewer": "fchasen",
-    "requestedAt": "2026-12-11T06:01:21.000Z",
-    "firstActionAt": "2026-12-11T23:41:21.000Z",
-    "tatBusinessHours": 8
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-ya64l7lyrtlqsvpwkubn",
-    "revisionId": 351522,
-    "author": "nina-py",
-    "reviewer": "fchasen",
-    "requestedAt": "2026-12-11T06:01:17.000Z",
-    "firstActionAt": "2026-12-11T23:34:27.000Z",
-    "tatBusinessHours": 8
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-gxzwnkprvkqybgjpdevs",
-    "revisionId": 351523,
-    "author": "nina-py",
-    "reviewer": "fchasen",
-    "requestedAt": "2026-12-11T06:01:19.000Z",
-    "firstActionAt": "2026-12-11T23:35:04.000Z",
-    "tatBusinessHours": 8
+    "source": "github",
+    "id": 1945,
+    "author": "jpetto",
+    "reviewer": "Herraj",
+    "requestedAt": "2026-12-16T17:39:28Z",
+    "firstActionAt": "2026-12-16T18:06:21Z",
+    "repo": "mozilla-services/merino-py",
+    "tatBusinessHours": 0.44805555555555554
   }
 ]
