@@ -28,6 +28,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2037979,
+    "summary": "MozillaMaintenance accepts whichInvocation=first, causing LocalSystem updater log/status writes under attacker-controlled patchDirPath",
+    "product": "Toolkit",
+    "component": "Application Update",
+    "filedAt": "2026-05-07T18:01:51Z",
+    "resolvedAt": "2026-09-19T09:23:59Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2039475,
     "summary": "FF won't run for regular user on MacOS 26.5",
     "product": "Toolkit",
@@ -70,6 +79,15 @@
     "component": "Application Update",
     "filedAt": "2026-08-17T15:59:08Z",
     "resolvedAt": "2026-10-27T21:32:10Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2068198,
+    "summary": "update.status_error_code_* cannot distinguish updater status codes at or above 100",
+    "product": "Toolkit",
+    "component": "Application Update",
+    "filedAt": "2026-09-01T18:07:47Z",
+    "resolvedAt": "2026-12-16T21:49:01Z"
   },
   {
     "source": "bugzilla",
