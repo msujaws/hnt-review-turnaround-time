@@ -25618,5 +25618,215 @@
         "pctUnderSLA": 28.000000000000004
       }
     }
+  },
+  {
+    "date": "2026-12-17",
+    "phab": {
+      "window7d": {
+        "n": 8,
+        "median": 0.8169444444444445,
+        "mean": 1.8487847222222222,
+        "p90": 4.5120555555555555,
+        "pctUnderSLA": 75
+      },
+      "window14d": {
+        "n": 26,
+        "median": 4.842499999999999,
+        "mean": 7.819252136752136,
+        "p90": 18.137083333333337,
+        "pctUnderSLA": 46.15384615384615
+      },
+      "window30d": {
+        "n": 90,
+        "median": 11.099166666666665,
+        "mean": 21.231932098765437,
+        "p90": 64.06741666666667,
+        "pctUnderSLA": 34.44444444444444
+      }
+    },
+    "github": {
+      "window7d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      },
+      "window14d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      },
+      "window30d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      }
+    },
+    "phabCycle": {
+      "window7d": {
+        "n": 4,
+        "median": 20.446388888888887,
+        "mean": 136.22319444444443,
+        "p90": 357.0678333333334,
+        "pctUnderSLA": 50
+      },
+      "window14d": {
+        "n": 10,
+        "median": 172,
+        "mean": 175.97369444444445,
+        "p90": 394.95349999999996,
+        "pctUnderSLA": 30
+      },
+      "window30d": {
+        "n": 20,
+        "median": 80,
+        "mean": 137.5975,
+        "p90": 392.5535000000001,
+        "pctUnderSLA": 35
+      }
+    },
+    "githubCycle": {
+      "window7d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      },
+      "window14d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      },
+      "window30d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      }
+    },
+    "phabPostReview": {
+      "window7d": {
+        "n": 4,
+        "median": 20.43763888888889,
+        "mean": 106.89902777777779,
+        "p90": 274.96716666666674,
+        "pctUnderSLA": 50
+      },
+      "window14d": {
+        "n": 10,
+        "median": 28.43763888888889,
+        "mean": 102.72774999999999,
+        "p90": 379.19144444444447,
+        "pctUnderSLA": 30
+      },
+      "window30d": {
+        "n": 20,
+        "median": 28.43763888888889,
+        "mean": 97.57447222222223,
+        "p90": 379.19144444444447,
+        "pctUnderSLA": 40
+      }
+    },
+    "githubPostReview": {
+      "window7d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      },
+      "window14d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      },
+      "window30d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      }
+    },
+    "phabRounds": {
+      "window7d": {
+        "n": 4,
+        "median": 1,
+        "mean": 1.25,
+        "p90": 1.7000000000000002,
+        "pctUnderSLA": 75
+      },
+      "window14d": {
+        "n": 10,
+        "median": 1,
+        "mean": 1.2,
+        "p90": 2,
+        "pctUnderSLA": 80
+      },
+      "window30d": {
+        "n": 20,
+        "median": 1,
+        "mean": 1.2,
+        "p90": 2,
+        "pctUnderSLA": 85
+      }
+    },
+    "githubRounds": {
+      "window7d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      },
+      "window14d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      },
+      "window30d": {
+        "n": 0,
+        "median": 0,
+        "mean": 0,
+        "p90": 0,
+        "pctUnderSLA": 0
+      }
+    },
+    "bugFix": {
+      "window7d": {
+        "n": 5,
+        "median": 12.91744212962963,
+        "mean": 25.877601851851853,
+        "p90": 59.65971990740741,
+        "pctUnderSLA": 40
+      },
+      "window14d": {
+        "n": 20,
+        "median": 11.27646412037037,
+        "mean": 29.01677314814815,
+        "p90": 69.76008796296297,
+        "pctUnderSLA": 45
+      },
+      "window30d": {
+        "n": 47,
+        "median": 26.14439814814815,
+        "mean": 340.4706863179669,
+        "p90": 2028.742474537037,
+        "pctUnderSLA": 29.78723404255319
+      }
+    }
   }
 ]
