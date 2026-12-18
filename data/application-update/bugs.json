@@ -28,15 +28,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2037979,
-    "summary": "MozillaMaintenance accepts whichInvocation=first, causing LocalSystem updater log/status writes under attacker-controlled patchDirPath",
-    "product": "Toolkit",
-    "component": "Application Update",
-    "filedAt": "2026-05-07T18:01:51Z",
-    "resolvedAt": "2026-09-19T09:23:59Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2039475,
     "summary": "FF won't run for regular user on MacOS 26.5",
     "product": "Toolkit",
