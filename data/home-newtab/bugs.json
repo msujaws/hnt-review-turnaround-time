@@ -82,6 +82,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 1951134,
+    "summary": "Firefox logo uses White on Yellow when some themes are installed",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-02-28T16:45:31Z",
+    "resolvedAt": "2026-12-17T23:38:39Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1951701,
     "summary": "Change default # of lines for Shortcuts descriptions",
     "product": "Firefox",
@@ -100,12 +109,30 @@
   },
   {
     "source": "bugzilla",
+    "id": 1958244,
+    "summary": "The second row of the Sponsored label from the Sponsored cards is cut off",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-04-03T11:39:49Z",
+    "resolvedAt": "2026-12-17T23:26:08Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1958336,
     "summary": "Intermittent browser/extensions/newtab/test/browser/browser_newtab_towindow.js | single tracking bug",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2025-04-03T16:31:44Z",
     "resolvedAt": "2026-09-21T20:04:06Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1959390,
+    "summary": "Custom wallpaper flashes when closing tab",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-04-09T11:54:28Z",
+    "resolvedAt": "2026-12-17T23:28:25Z"
   },
   {
     "source": "bugzilla",
@@ -142,6 +169,51 @@
     "component": "New Tab Page",
     "filedAt": "2025-06-07T11:18:07Z",
     "resolvedAt": "2026-09-21T20:04:14Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1972655,
+    "summary": "[Sections Personalization] Blocked sections are not retained on restart in the startup cache",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-06-17T18:50:55Z",
+    "resolvedAt": "2026-12-17T23:22:29Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1972660,
+    "summary": "The animation to open and close the New Tab's \"Customize\" button is janky and not smooth.",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-06-17T19:02:34Z",
+    "resolvedAt": "2026-12-17T23:20:12Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1973846,
+    "summary": "Text becomes unreadable with dark Firefox theme and custom light wallpaper",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-06-24T22:13:21Z",
+    "resolvedAt": "2026-12-17T23:19:54Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1973901,
+    "summary": "The add shortcut disappears from the list when the last unpinned shortcut is pinned by drag and drop",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-06-25T08:45:47Z",
+    "resolvedAt": "2026-12-17T23:16:18Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1984202,
+    "summary": "Weather widget clips weather settings menu during mousedown when dismissing menu",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2025-08-20T22:11:55Z",
+    "resolvedAt": "2026-12-17T23:08:20Z"
   },
   {
     "source": "bugzilla",
@@ -349,6 +421,33 @@
     "component": "New Tab Page",
     "filedAt": "2026-03-17T22:38:14Z",
     "resolvedAt": "2026-10-07T05:06:43Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2024753,
+    "summary": "Remove React 16 addEventListener workarounds for moz-select and moz-reorderable-list in Lists widget",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-03-19T19:36:55Z",
+    "resolvedAt": "2026-12-18T10:01:49Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2024754,
+    "summary": "Remove React 16 addEventListener/setAttribute workarounds for moz-radio-group and moz-button in ReportContent",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-03-19T19:42:22Z",
+    "resolvedAt": "2026-12-18T10:01:53Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2024756,
+    "summary": "Remove React 16 addEventListener workaround for moz-message-bar dismiss event in toast components",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-03-19T19:43:53Z",
+    "resolvedAt": "2026-12-18T10:01:56Z"
   },
   {
     "source": "bugzilla",
@@ -1045,15 +1144,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2068165,
-    "summary": "Newtab stories can come back on if were previously turned off",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-01T16:43:38Z",
-    "resolvedAt": "2026-09-19T09:09:35Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2068272,
     "summary": "Load saved wallpapers straight from the library folder and drop the applied copy",
     "product": "Firefox",
@@ -1078,15 +1168,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-03T17:44:57Z",
     "resolvedAt": "2026-09-22T04:37:40Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2069430,
-    "summary": "Newtab layouts with different number of rows/cards per col breakpoints",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-04T16:34:04Z",
-    "resolvedAt": "2026-09-19T09:09:48Z"
   },
   {
     "source": "bugzilla",
@@ -1198,24 +1279,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2071407,
-    "summary": "Widgets 4x4 ad: Add the widgets-ad-large New Tab layout",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-11T17:07:14Z",
-    "resolvedAt": "2026-09-19T09:10:05Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2071410,
-    "summary": "Widgets 4x4 ad: Show a 4x4 sponsored card in the Widgets row",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-11T17:07:24Z",
-    "resolvedAt": "2026-09-19T09:10:09Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2071474,
     "summary": "[meta] Firefox 156 train-hop metabug",
     "product": "Firefox",
@@ -1231,15 +1294,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-14T17:59:03Z",
     "resolvedAt": "2026-10-28T09:50:59Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2071982,
-    "summary": "Newtab thematic spaces experiment",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-14T18:26:34Z",
-    "resolvedAt": "2026-09-19T09:10:33Z"
   },
   {
     "source": "bugzilla",
@@ -1276,15 +1330,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-15T18:43:11Z",
     "resolvedAt": "2026-09-23T04:33:56Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2072394,
-    "summary": "Keep New Tab hidden story cards out of roving tabindex for keyboard navigation",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-15T20:28:40Z",
-    "resolvedAt": "2026-09-19T09:10:45Z"
   },
   {
     "source": "bugzilla",
@@ -2557,6 +2602,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2086106,
+    "summary": "Fix the remaining type checking errors in newtab/lib",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-10-27T14:07:21Z",
+    "resolvedAt": "2026-12-18T04:16:19Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2086163,
     "summary": "Intermittent \"waiting for vsync to be disabled\" in newtab browser tests: dead about:newtab windows pile up in the privileged about: process",
     "product": "Firefox",
@@ -3340,6 +3394,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2097351,
+    "summary": "Update the version of sass and jest used by newtab",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-11-24T19:10:06Z",
+    "resolvedAt": "2026-12-17T12:44:38Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2097412,
     "summary": "Implement Editors' Pick tile",
     "product": "Firefox",
@@ -3742,5 +3805,14 @@
     "component": "New Tab Page",
     "filedAt": "2026-12-11T21:02:01Z",
     "resolvedAt": "2026-12-16T04:34:07Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2106065,
+    "summary": "Update docs that still mention New Tab's generated Nova tokens file",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-15T19:13:38Z",
+    "resolvedAt": "2026-12-18T04:18:29Z"
   }
 ]
