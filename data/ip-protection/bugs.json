@@ -1150,5 +1150,32 @@
     "component": "IP Protection",
     "filedAt": "2026-12-14T21:34:29Z",
     "resolvedAt": "2026-12-16T04:37:18Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2105857,
+    "summary": "\"Manage VPN rules\" option from main panel has style issues",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-12-15T13:03:50Z",
+    "resolvedAt": "2026-12-18T04:18:13Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2105867,
+    "summary": "Disabling VPN Browser Rules in about:preferences does not dismiss the auto-start success message",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-12-15T13:33:09Z",
+    "resolvedAt": "2026-12-18T04:18:17Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2105945,
+    "summary": "Move the autostart promo above the bandwidth",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-12-15T16:15:12Z",
+    "resolvedAt": "2026-12-17T21:56:40Z"
   }
 ]
