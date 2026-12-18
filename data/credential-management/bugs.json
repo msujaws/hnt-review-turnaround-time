@@ -379,6 +379,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2103198,
+    "summary": "Migrate passwordmgr.properties to Fluent",
+    "product": "Toolkit",
+    "component": "Password Manager",
+    "filedAt": "2026-12-09T07:12:35Z",
+    "resolvedAt": "2026-12-17T16:26:58Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2105289,
     "summary": "Intermittent aboutlogins tests assert before the added login is listed (`browser_removeAllDialog.js`, `browser_createLogin.js`)",
     "product": "Toolkit",
