@@ -217,6 +217,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 1989887,
+    "summary": "Isolated process cannot start crash handler service before libxul is loaded",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2025-09-22T07:52:35Z",
+    "resolvedAt": "2026-12-17T16:26:35Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1998594,
     "summary": "about:processes doesn't show android:isolatedProcess content processes",
     "product": "GeckoView",
@@ -322,15 +331,6 @@
     "component": "General",
     "filedAt": "2026-07-15T23:48:48Z",
     "resolvedAt": "2026-09-21T20:13:25Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2057686,
-    "summary": "[2.6] Add AC implementation of the GV API to expose it to Fenix",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-07-24T22:45:08Z",
-    "resolvedAt": "2026-09-19T09:09:08Z"
   },
   {
     "source": "bugzilla",
@@ -460,15 +460,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2068644,
-    "summary": "The composables `SignatureDialogContent` and `PdfToolsContent` are intertwined",
-    "product": "GeckoView",
-    "component": "PDF Viewer",
-    "filedAt": "2026-09-02T15:40:12Z",
-    "resolvedAt": "2026-09-19T09:09:39Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2068989,
     "summary": "[PDF.js] Begin Packaging Annotation Editor CSS and Add new CSS",
     "product": "GeckoView",
@@ -511,15 +502,6 @@
     "component": "PDF Viewer",
     "filedAt": "2026-09-11T16:26:32Z",
     "resolvedAt": "2026-10-28T04:13:05Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2071616,
-    "summary": "Update to Android NDK r30",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-09-12T17:33:34Z",
-    "resolvedAt": "2026-09-19T09:10:27Z"
   },
   {
     "source": "bugzilla",
@@ -1366,5 +1348,14 @@
     "component": "General",
     "filedAt": "2026-12-10T13:43:22Z",
     "resolvedAt": "2026-12-12T09:19:34Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2106603,
+    "summary": "GeckoView Autofill pan/zoom timeout causes an unhandled promise rejection",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-12-16T21:09:28Z",
+    "resolvedAt": "2026-12-17T21:57:14Z"
   }
 ]
