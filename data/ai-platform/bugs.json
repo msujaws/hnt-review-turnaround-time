@@ -91,21 +91,21 @@
   },
   {
     "source": "bugzilla",
+    "id": 2062298,
+    "summary": "NL add memory tool to support memory summary edits and deletion",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-08-10T15:31:05Z",
+    "resolvedAt": "2026-12-17T21:54:36Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2063636,
     "summary": "Create curated memories generation dataset",
     "product": "Core",
     "component": "Machine Learning: General",
     "filedAt": "2026-08-14T15:51:13Z",
     "resolvedAt": "2026-09-24T16:44:26Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2063638,
-    "summary": "Review and revamp the synthetic memories generation eval dataset",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-08-14T15:52:48Z",
-    "resolvedAt": "2026-09-17T19:31:26Z"
   },
   {
     "source": "bugzilla",
@@ -127,15 +127,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2069246,
-    "summary": "2.12% JS (Linux) regression on Thu August 20 2026",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-09-04T07:47:26Z",
-    "resolvedAt": "2026-09-19T09:09:42Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2070352,
     "summary": "Browsing history get and add state methods to ml_driver",
     "product": "Core",
@@ -151,15 +142,6 @@
     "component": "Machine Learning: General",
     "filedAt": "2026-09-08T21:08:13Z",
     "resolvedAt": "2026-09-21T13:18:51Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2071435,
-    "summary": "[Monitor Agent][Models] Raise the maximum number of monitors from 5 to 15",
-    "product": "Core",
-    "component": "Machine Learning: General",
-    "filedAt": "2026-09-11T18:24:18Z",
-    "resolvedAt": "2026-09-18T09:38:46Z"
   },
   {
     "source": "bugzilla",
@@ -568,6 +550,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2088083,
+    "summary": "Sessionization perf measures prior to algo changes",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-02T15:00:19Z",
+    "resolvedAt": "2026-12-17T04:03:34Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2088093,
     "summary": "Experiment Plan for alternative sessionization method",
     "product": "Core",
@@ -739,6 +730,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2094101,
+    "summary": "Smart Window conversation starters keep requesting MLPA after a 429 out-of-budget response",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-17T13:11:43Z",
+    "resolvedAt": "2026-12-16T21:49:19Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2094207,
     "summary": "[Monitor Agent][Models] Suggest creating a monitor as a follow-up chip in chat",
     "product": "Core",
@@ -847,6 +847,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2101562,
+    "summary": "Implement a ToolBroker for SmartWindow",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-04T15:47:29Z",
+    "resolvedAt": "2026-12-16T21:49:56Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2101657,
     "summary": "Add optional page type instructions to AITab prompt loading",
     "product": "Core",
@@ -862,6 +871,15 @@
     "component": "Machine Learning: General",
     "filedAt": "2026-12-07T21:53:42Z",
     "resolvedAt": "2026-12-09T03:40:31Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2103002,
+    "summary": "[ACT] Retry logic when page extractor times out for monitor",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-08T20:58:44Z",
+    "resolvedAt": "2026-12-16T04:33:06Z"
   },
   {
     "source": "bugzilla",
@@ -910,12 +928,57 @@
   },
   {
     "source": "bugzilla",
+    "id": 2104471,
+    "summary": "Allow Smart Pages to reserve and return slugs before page generation finishes",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-11T14:30:56Z",
+    "resolvedAt": "2026-12-17T21:56:22Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2105254,
+    "summary": "[Models] Add LLMaJ Util for Handling non-chat Events",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-14T09:35:45Z",
+    "resolvedAt": "2026-12-17T09:47:22Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2105282,
+    "summary": "Centralize the cleanup of AITask data",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-14T10:33:37Z",
+    "resolvedAt": "2026-12-17T12:44:55Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2105404,
     "summary": "Add enabledAt attribute to Smart Window digest objects",
     "product": "Core",
     "component": "Machine Learning: General",
     "filedAt": "2026-12-14T15:50:37Z",
     "resolvedAt": "2026-12-15T05:15:55Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2105571,
+    "summary": "[Monitor Agent][Models] Monitors that watch several pages fail with \"request too large\" since Firefox 161",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-14T21:43:05Z",
+    "resolvedAt": "2026-12-16T04:37:22Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2106243,
+    "summary": "High frequency browser/components/aiwindow/models/tests/browser/browser_conversation_stream.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-16T07:13:11Z",
+    "resolvedAt": "2026-12-17T04:05:10Z"
   },
   {
     "source": "bugzilla",
@@ -1000,15 +1063,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2039862,
-    "summary": "Update ONNX Runtime to v1.30.0",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-05-15T12:50:54Z",
-    "resolvedAt": "2026-09-18T04:24:41Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2046850,
     "summary": "[meta] On-device memories milestone 1 - Tighten up baseline implementation",
     "product": "Core",
@@ -1090,15 +1144,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2058247,
-    "summary": "Add telemetry for PageExtractor",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-07-27T18:12:22Z",
-    "resolvedAt": "2026-09-17T09:54:28Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2058478,
     "summary": "Device discovery and placement API for the llama.cpp engine",
     "product": "Core",
@@ -1144,15 +1189,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2065318,
-    "summary": "Add Markers to pageextractor",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-08-20T22:27:30Z",
-    "resolvedAt": "2026-09-17T13:19:33Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066288,
     "summary": "MLEngine.runWithGenerator: abandoned generator leaves run active and skips engine_run telemetry",
     "product": "Core",
@@ -1189,33 +1225,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2072381,
-    "summary": "Refactor MLPerfTestUtils to use the init pattern",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-09-15T19:44:28Z",
-    "resolvedAt": "2026-09-17T13:21:51Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2072818,
-    "summary": "Remove or update metrics expiring at the end of Firefox 159 (2026-10-08): firefox.ai.runtime.onnx_native_availability",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-09-17T02:18:50Z",
-    "resolvedAt": "2026-09-18T16:42:15Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2073175,
-    "summary": "Native ONNX Availability Test Fails After ML Engine Interceptor Test",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-09-17T16:27:00Z",
-    "resolvedAt": "2026-09-18T16:42:35Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2073242,
     "summary": "Add Telemetry to Measure Time To First Character in SmartWindow",
     "product": "Core",
@@ -1249,6 +1258,24 @@
     "component": "Machine Learning: On Device",
     "filedAt": "2026-09-17T20:40:03Z",
     "resolvedAt": "2026-11-07T16:35:07Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2073262,
+    "summary": "Add Telemetry to Measure Largest Chunk Stall per User-Visible Text Generation Request in SmartWindow",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-09-17T20:41:32Z",
+    "resolvedAt": "2026-12-15T21:13:31Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2073265,
+    "summary": "Add Telemetry to Measure Accumulated Time to First Token per SmartWindow Turn",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-09-17T20:42:52Z",
+    "resolvedAt": "2026-12-15T21:13:34Z"
   },
   {
     "source": "bugzilla",
@@ -1693,12 +1720,30 @@
   },
   {
     "source": "bugzilla",
+    "id": 2105060,
+    "summary": "Move the token callback instead of copying it in `LlamaBackend::Generate`",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-12-13T18:34:29Z",
+    "resolvedAt": "2026-12-16T12:56:58Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2105554,
     "summary": "Intermittent toolkit/components/pageextractor/tests/browser/browser_page_extractor_markers.js | single tracking bug",
     "product": "Core",
     "component": "Machine Learning: On Device",
     "filedAt": "2026-12-14T20:48:50Z",
     "resolvedAt": "2026-12-14T21:27:44Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2106438,
+    "summary": "[meta] TEST - to be deleted",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-12-16T14:34:36Z",
+    "resolvedAt": "2026-12-16T20:56:13Z"
   },
   {
     "source": "bugzilla",
@@ -2026,15 +2071,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2050421,
-    "summary": "[Nova] Summarize button in the Chatbot sidebar panel does not match the Nova Figma design",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-06-25T12:53:09Z",
-    "resolvedAt": "2026-09-17T09:54:10Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2051332,
     "summary": "Intermittent Windows Standalone browser/components/aiwindow/ui/test/browser/browser_smartwindow_run_search.js | single tracking bug",
     "product": "Core",
@@ -2113,15 +2149,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-07-24T13:55:31Z",
     "resolvedAt": "2026-12-09T09:21:57Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2057573,
-    "summary": "[Monitor Agent][FE] Add Monitor Feature callout",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-07-24T14:32:12Z",
-    "resolvedAt": "2026-09-18T04:24:53Z"
   },
   {
     "source": "bugzilla",
@@ -2260,15 +2287,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2061862,
-    "summary": "[Monitor Agent][FE] Adding more testing around region gating for slash command",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-07T20:55:01Z",
-    "resolvedAt": "2026-09-17T09:54:41Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2062409,
     "summary": "Assistant does not use prior conversation turns when answering",
     "product": "Core",
@@ -2284,15 +2302,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-08-11T13:13:37Z",
     "resolvedAt": "2026-11-25T09:09:50Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2063154,
-    "summary": "Remove redundant engine construction from #buildPlainResumeConversation",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-13T03:09:02Z",
-    "resolvedAt": "2026-09-17T09:54:44Z"
   },
   {
     "source": "bugzilla",
@@ -2431,30 +2440,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2068173,
-    "summary": "Smart Form Fill: apply tigher rules for SFF autocomplete provider",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-01T16:54:58Z",
-    "resolvedAt": "2026-09-17T13:20:06Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2068246,
     "summary": "Turn off PUWYLO suggestions remotely",
     "product": "Core",
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-01T20:17:51Z",
     "resolvedAt": "2026-09-25T21:51:57Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2068261,
-    "summary": "[Monitor Agent] [FE] Open monitor alert URLs into new tab group",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-01T20:42:15Z",
-    "resolvedAt": "2026-09-18T16:40:52Z"
   },
   {
     "source": "bugzilla",
@@ -2482,15 +2473,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-02T18:03:42Z",
     "resolvedAt": "2026-09-23T04:33:01Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2068782,
-    "summary": "AITab - Implement style guide",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-02T22:12:06Z",
-    "resolvedAt": "2026-09-18T04:25:27Z"
   },
   {
     "source": "bugzilla",
@@ -2572,15 +2554,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-03T21:52:21Z",
     "resolvedAt": "2026-10-07T09:56:44Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2069149,
-    "summary": "Build out the selection menu panel to hold multiple actions",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-03T22:00:06Z",
-    "resolvedAt": "2026-09-18T04:34:13Z"
   },
   {
     "source": "bugzilla",
@@ -2746,6 +2719,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2071152,
+    "summary": "Smart Form Fill: tabbing through SFF row triggers SFF action on some forms",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-09-11T02:28:04Z",
+    "resolvedAt": "2026-12-17T04:03:27Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2071362,
     "summary": "High frequency MOZ_CRASH(OOM) [@ NS_ABORT_OOM] | browser/components/aiwindow/ui/test/browser/browser_smartwindow_uitool_telemetry.js (finished)",
     "product": "Core",
@@ -2854,15 +2836,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2072378,
-    "summary": "[Monitor Agent][FE] support adding URL without http://",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-15T19:37:44Z",
-    "resolvedAt": "2026-09-18T16:41:40Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2072495,
     "summary": "Intermittent TV browser/components/aiwindow/ui/test/browser/browser_smartwindow_resume_card.js | single tracking bug",
     "product": "Core",
@@ -2905,15 +2878,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-16T16:02:16Z",
     "resolvedAt": "2026-09-22T04:39:29Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2072791,
-    "summary": "AITab [FE] - Update about:aitab URL to about:smartpage",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-17T00:36:22Z",
-    "resolvedAt": "2026-09-19T09:10:57Z"
   },
   {
     "source": "bugzilla",
@@ -2962,15 +2926,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2073203,
-    "summary": "Smart Form Fill row not showing up for a greenhouse url",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-17T17:22:12Z",
-    "resolvedAt": "2026-09-19T09:11:10Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2073300,
     "summary": "point aitab generation tool to the about: instead of requiring viewer base",
     "product": "Core",
@@ -3004,6 +2959,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-18T12:14:17Z",
     "resolvedAt": "2026-09-22T04:39:57Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2073498,
+    "summary": "NL action confirmation card impression telemetry bug",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-09-18T13:56:44Z",
+    "resolvedAt": "2026-12-16T21:49:04Z"
   },
   {
     "source": "bugzilla",
@@ -4213,6 +4177,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2088193,
+    "summary": "Add the \"Create a digest\" pill and curated topic dropdown to the Smart Window full-page starter row",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-02T17:59:23Z",
+    "resolvedAt": "2026-12-17T21:54:39Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2088206,
     "summary": "AITab [FE] - UX QA styling issues",
     "product": "Core",
@@ -4402,6 +4375,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2089834,
+    "summary": "[French + Monitor Agent][FE] Localize the fallback name shown for untitled tasks",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-05T23:03:29Z",
+    "resolvedAt": "2026-12-16T04:31:19Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2089835,
     "summary": "[French + Monitor Agent][FE] Use complete Fluent messages for the schedule in the chat task confirmation",
     "product": "Core",
@@ -4417,6 +4399,24 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-11-05T23:03:58Z",
     "resolvedAt": "2026-12-11T04:47:50Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2089837,
+    "summary": "[French + Monitor Agent][FE] Make Monitor available in France",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-05T23:04:09Z",
+    "resolvedAt": "2026-12-16T04:31:21Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2089838,
+    "summary": "[French + Monitor Agent][FE] Add French shopping sites to the Monitor feature callout page targeting",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-05T23:05:01Z",
+    "resolvedAt": "2026-12-16T21:49:15Z"
   },
   {
     "source": "bugzilla",
@@ -4564,12 +4564,39 @@
   },
   {
     "source": "bugzilla",
+    "id": 2091730,
+    "summary": "Saving the Monitor Task inside the Chat sidebar will still show the Edit mode after the first Save",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-11T13:18:27Z",
+    "resolvedAt": "2026-12-16T04:31:30Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2091938,
     "summary": "Setting the link preview AI control to blocked does not prevent it from running",
     "product": "Core",
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-11-12T05:26:33Z",
     "resolvedAt": "2026-11-17T22:48:17Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2092109,
+    "summary": "cache smart actions toolbar suggestions when returning to a page instead of requesting new ones",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-12T14:27:03Z",
+    "resolvedAt": "2026-12-16T09:54:12Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2092110,
+    "summary": "Register the Action Strip as toolbar",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-12T14:27:08Z",
+    "resolvedAt": "2026-12-17T09:46:53Z"
   },
   {
     "source": "bugzilla",
@@ -4996,6 +5023,24 @@
   },
   {
     "source": "bugzilla",
+    "id": 2101757,
+    "summary": "offer smart window features that fit the page in the smart actions toolbar",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-05T00:15:46Z",
+    "resolvedAt": "2026-12-16T21:49:59Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2101936,
+    "summary": "add a context menu to the smart actions toolbar for trying suggestion settings and sharing what the model answered",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-05T22:38:25Z",
+    "resolvedAt": "2026-12-18T10:02:29Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2101961,
     "summary": "move the root Smart Window browser tests into Mochia subdirectories with shared setup helpers",
     "product": "Core",
@@ -5011,6 +5056,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-12-09T23:21:58Z",
     "resolvedAt": "2026-12-15T05:14:41Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2103968,
+    "summary": "Generate Action Strip suggestions without page content",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-10T15:15:23Z",
+    "resolvedAt": "2026-12-17T09:47:12Z"
   },
   {
     "source": "bugzilla",
@@ -5032,12 +5086,93 @@
   },
   {
     "source": "bugzilla",
+    "id": 2104547,
+    "summary": "[Research][FE] Start a research report from the /research command with recent tabs and show a research card in chat",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-11T17:15:09Z",
+    "resolvedAt": "2026-12-16T21:50:33Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2104551,
+    "summary": "[Research][FE} Let the Smart Window Tasks page list research reports and open a finished report",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-11T17:21:59Z",
+    "resolvedAt": "2026-12-18T04:17:23Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2104620,
     "summary": "Smart Page lint issue in release 162, failing with \"lazy.A2UI is not a constructor\"",
     "product": "Core",
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-12-11T20:10:17Z",
     "resolvedAt": "2026-12-11T20:47:06Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2104625,
+    "summary": "AITab Header and Spacing updates",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-11T20:18:52Z",
+    "resolvedAt": "2026-12-17T04:04:34Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2104666,
+    "summary": "fix intermittent failures in the Smart Window resume card, watch task and form review tests",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-11T21:55:14Z",
+    "resolvedAt": "2026-12-17T04:04:37Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2105246,
+    "summary": "Show the smart page favicon on ai: pages.",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-14T08:57:42Z",
+    "resolvedAt": "2026-12-15T12:39:26Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2105584,
+    "summary": "AIWindowTabStatesManager never removes its context chips listener from the window",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-14T22:23:33Z",
+    "resolvedAt": "2026-12-17T12:45:00Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2105588,
+    "summary": "Firefox View chats list does not show Smart Window chats saved while it is open",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-14T22:23:46Z",
+    "resolvedAt": "2026-12-17T12:45:03Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2106138,
+    "summary": "GenAI sidebar auto-submit progress listener is only weakly held and can be collected before the page loads",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-15T22:27:46Z",
+    "resolvedAt": "2026-12-17T04:05:08Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2106530,
+    "summary": "Uncaught rejection when closing tab while Smart Form Fill review loads",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-16T17:36:11Z",
+    "resolvedAt": "2026-12-17T09:47:49Z"
   },
   {
     "source": "bugzilla",
@@ -5068,39 +5203,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2071438,
-    "summary": "[Monitor Agent][Models] Show a desktop notification when a monitor is created",
-    "product": "Core",
-    "component": "Machine Learning: Models",
-    "filedAt": "2026-09-11T18:28:26Z",
-    "resolvedAt": "2026-09-18T04:35:07Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2071441,
-    "summary": "[Monitor Agent][Models] Auto-expire long-running monitors",
-    "product": "Core",
-    "component": "Machine Learning: Models",
-    "filedAt": "2026-09-11T18:37:27Z",
-    "resolvedAt": "2026-09-19T09:10:13Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2072399,
     "summary": "[Monitor Agent] [MOD] Update Telemetry per DS spec",
     "product": "Core",
     "component": "Machine Learning: Models",
     "filedAt": "2026-09-15T20:56:40Z",
     "resolvedAt": "2026-09-24T04:57:02Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2072622,
-    "summary": "URL tokens aren't being parsed in smart form fill",
-    "product": "Core",
-    "component": "Machine Learning: Models",
-    "filedAt": "2026-09-16T13:26:20Z",
-    "resolvedAt": "2026-09-18T22:04:55Z"
   },
   {
     "source": "bugzilla",
@@ -5203,11 +5311,29 @@
   },
   {
     "source": "bugzilla",
+    "id": 2104021,
+    "summary": "[models] Display search query in action log",
+    "product": "Core",
+    "component": "Machine Learning: Models",
+    "filedAt": "2026-12-10T15:58:33Z",
+    "resolvedAt": "2026-12-18T04:17:18Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2104649,
     "summary": "unpin chat titles model the chat ran on instead of qwen38-flash-next",
     "product": "Core",
     "component": "Machine Learning: Models",
     "filedAt": "2026-12-11T21:07:35Z",
     "resolvedAt": "2026-12-14T22:00:50Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2105583,
+    "summary": "Port the Smart Window add_memory tool tests from xpcshell to browser tests",
+    "product": "Core",
+    "component": "Machine Learning: Models",
+    "filedAt": "2026-12-14T22:22:38Z",
+    "resolvedAt": "2026-12-17T21:56:30Z"
   }
 ]
