@@ -127,15 +127,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 1902103,
-    "summary": "Intermittent org.mozilla.geckoview.test.GeolocationTest#jsContentRequestForLocation | single tracking bug",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2024-06-12T18:52:15Z",
-    "resolvedAt": "2026-09-21T20:03:59Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 1906135,
     "summary": "Intermittent org.mozilla.geckoview.test.AutocompleteTest#loginSelectModifyAccept | single tracking bug",
     "product": "GeckoView",
@@ -145,21 +136,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 1921935,
-    "summary": "Intermittent org.mozilla.geckoview.test.DynamicToolbarTest#hitTestOnPositionSticky | single tracking bug",
+    "id": 1921161,
+    "summary": "Add intercept keyboard event API for keyboard shortcut in browser (was Do not capture keyevent if webpage does not handle it)",
     "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2024-10-01T07:15:15Z",
-    "resolvedAt": "2026-09-22T09:54:40Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 1958025,
-    "summary": "Intermittent org.mozilla.geckoview.test.WebExecutorOhttpTest#testOhttp | single tracking bug",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2025-04-02T17:01:53Z",
-    "resolvedAt": "2026-09-21T20:04:02Z"
+    "component": "IME",
+    "filedAt": "2024-09-26T06:05:21Z",
+    "resolvedAt": "2026-12-21T12:52:00Z"
   },
   {
     "source": "bugzilla",
@@ -271,24 +253,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2029263,
-    "summary": "Intermittent org.mozilla.geckoview.test.PanZoomControllerTest#touchEventWithXOrigin | single tracking bug",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-04-04T00:00:50Z",
-    "resolvedAt": "2026-09-22T09:54:47Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2033703,
-    "summary": "Intermittent org.mozilla.geckoview.test.DynamicToolbarTest#showDynamicToolbarOnFrameReconstruction | single tracking bug",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-04-21T08:12:41Z",
-    "resolvedAt": "2026-09-22T09:54:50Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2037881,
     "summary": "[meta][WPT] Remove `-nofis` variant for WPT tests",
     "product": "GeckoView",
@@ -325,30 +289,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2055366,
-    "summary": "Intermittent org.mozilla.geckoview.test.NavigationDelegateTest#locationReplaceOnUserGesture | single tracking bug",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-07-15T23:48:48Z",
-    "resolvedAt": "2026-09-21T20:13:25Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2057687,
     "summary": "[2.7] Add telemetry",
     "product": "GeckoView",
     "component": "General",
     "filedAt": "2026-07-24T22:48:42Z",
     "resolvedAt": "2026-09-24T08:56:38Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2058553,
-    "summary": "Intermittent org.mozilla.geckoview.test.AutocompleteTest#addressSelectCoalescesAcrossSameTypeFields | single tracking bug",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-07-28T15:48:12Z",
-    "resolvedAt": "2026-09-21T20:13:28Z"
   },
   {
     "source": "bugzilla",
@@ -511,33 +457,6 @@
     "component": "PDF Viewer",
     "filedAt": "2026-09-14T17:33:53Z",
     "resolvedAt": "2026-11-23T13:21:07Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2073663,
-    "summary": "Open the pickers in PromptDelegateTest with the user gesture and showPicker() in one content turn",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-09-18T20:01:13Z",
-    "resolvedAt": "2026-09-21T20:27:51Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2073669,
-    "summary": "Intermittent org.mozilla.geckoview.test.GeolocationTest#startGeolocationOnBackground | org.mozilla.geckoview.test.util.UiThreadUtils$TimeoutException: Timed out after 6000ms",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-09-18T20:03:12Z",
-    "resolvedAt": "2026-09-21T20:27:56Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2073789,
-    "summary": "ContentCrashTest kills the test process with a NullPointerException in TestCrashHandler.Client when the test is skipped by an assumption",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-09-19T14:35:48Z",
-    "resolvedAt": "2026-09-22T21:18:13Z"
   },
   {
     "source": "bugzilla",
@@ -1357,5 +1276,14 @@
     "component": "General",
     "filedAt": "2026-12-16T21:09:28Z",
     "resolvedAt": "2026-12-17T21:57:14Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2108130,
+    "summary": "clients.openWindow() sometimes never settles and leaves an empty about:blank tab",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-12-20T16:55:11Z",
+    "resolvedAt": "2026-12-21T16:20:40Z"
   }
 ]

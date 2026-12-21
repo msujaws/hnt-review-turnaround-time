@@ -1,90 +1,6 @@
 [
   {
     "source": "phab",
-    "id": "PHID-DREV-a6cvhusjwrywolzkby3b",
-    "revisionId": 324184,
-    "author": "kaya",
-    "createdAt": "2026-09-08T03:53:41.000Z",
-    "firstReviewAt": "2026-09-10T10:55:02.000Z",
-    "landedAt": "2026-09-21T18:13:36.000Z",
-    "cycleBusinessHours": 77.22666666666667,
-    "postReviewBusinessHours": 61.22666666666667,
-    "reviewRounds": 1
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-4vjig2fdmcamx7gyyvsw",
-    "revisionId": 324183,
-    "author": "kaya",
-    "createdAt": "2026-09-08T03:53:38.000Z",
-    "firstReviewAt": "2026-09-10T10:55:00.000Z",
-    "landedAt": "2026-09-21T18:13:36.000Z",
-    "cycleBusinessHours": 77.22666666666667,
-    "postReviewBusinessHours": 61.22666666666667,
-    "reviewRounds": 1
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-2htkz5t7atxdbns4jdq7",
-    "revisionId": 324182,
-    "author": "kaya",
-    "createdAt": "2026-09-08T03:53:35.000Z",
-    "firstReviewAt": "2026-09-18T15:09:00.000Z",
-    "landedAt": "2026-09-21T18:13:27.000Z",
-    "cycleBusinessHours": 77.22416666666666,
-    "postReviewBusinessHours": 11.074166666666667,
-    "reviewRounds": 1
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-awdjij2uzxk4zsxnwa7b",
-    "revisionId": 324181,
-    "author": "kaya",
-    "createdAt": "2026-09-08T03:53:32.000Z",
-    "firstReviewAt": "2026-09-10T10:54:58.000Z",
-    "landedAt": "2026-09-21T18:13:39.000Z",
-    "cycleBusinessHours": 77.22749999999999,
-    "postReviewBusinessHours": 61.2275,
-    "reviewRounds": 1
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-d6zikuafyvivixh7rwvl",
-    "revisionId": 324180,
-    "author": "kaya",
-    "createdAt": "2026-09-08T03:53:29.000Z",
-    "firstReviewAt": "2026-09-08T05:12:28.000Z",
-    "landedAt": "2026-09-21T18:13:18.000Z",
-    "cycleBusinessHours": 77.22166666666666,
-    "postReviewBusinessHours": 77.22166666666666,
-    "reviewRounds": 2
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-w7z3he5egtceif5xeo7w",
-    "revisionId": 324179,
-    "author": "kaya",
-    "createdAt": "2026-09-08T03:53:26.000Z",
-    "firstReviewAt": "2026-09-08T05:39:15.000Z",
-    "landedAt": "2026-09-21T18:13:19.000Z",
-    "cycleBusinessHours": 77.22194444444445,
-    "postReviewBusinessHours": 77.22194444444445,
-    "reviewRounds": 2
-  },
-  {
-    "source": "phab",
-    "id": "PHID-DREV-gpflh7uyni5pp7pjrrgj",
-    "revisionId": 327014,
-    "author": "ohall",
-    "createdAt": "2026-09-17T16:39:11.000Z",
-    "firstReviewAt": "2026-09-21T17:02:10.000Z",
-    "landedAt": "2026-09-22T21:47:12.000Z",
-    "cycleBusinessHours": 28.346944444444443,
-    "postReviewBusinessHours": 11.96388888888889,
-    "reviewRounds": 1
-  },
-  {
-    "source": "phab",
     "id": "PHID-DREV-4jf635oiwisu7faiqwzs",
     "revisionId": 328724,
     "author": "m_kato",
@@ -979,9 +895,9 @@
     "createdAt": "2026-12-15T06:41:30.000Z",
     "firstReviewAt": "2026-12-15T06:42:45.000Z",
     "landedAt": "2026-12-15T23:31:04.000Z",
-    "reviewRounds": 1,
     "cycleBusinessHours": 8,
-    "postReviewBusinessHours": 8
+    "postReviewBusinessHours": 8,
+    "reviewRounds": 1
   },
   {
     "source": "phab",
@@ -991,8 +907,44 @@
     "createdAt": "2026-12-10T15:41:03.000Z",
     "firstReviewAt": "2026-12-10T15:42:06.000Z",
     "landedAt": "2026-12-16T16:34:37.000Z",
-    "reviewRounds": 1,
     "cycleBusinessHours": 32.89277777777777,
-    "postReviewBusinessHours": 32.87527777777778
+    "postReviewBusinessHours": 32.87527777777778,
+    "reviewRounds": 1
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-sffcsb72wf5nb4b6uoq6",
+    "revisionId": 300500,
+    "author": "m_kato",
+    "createdAt": "2026-05-14T03:03:32.000Z",
+    "firstReviewAt": "2026-05-22T17:52:42.000Z",
+    "landedAt": "2026-12-21T04:15:34.000Z",
+    "reviewRounds": 2,
+    "cycleBusinessHours": 1256,
+    "postReviewBusinessHours": 1203.1216666666667
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-bzdxm323bcnrsg4x3xzz",
+    "revisionId": 296292,
+    "author": "m_kato",
+    "createdAt": "2026-04-24T07:34:23.000Z",
+    "firstReviewAt": "2026-04-29T16:53:00.000Z",
+    "landedAt": "2026-12-21T04:15:33.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 1368,
+    "postReviewBusinessHours": 1340.1166666666666
+  },
+  {
+    "source": "phab",
+    "id": "PHID-DREV-axcok2vquuoces3gmadf",
+    "revisionId": 347593,
+    "author": "hiro",
+    "createdAt": "2026-11-30T22:13:17.000Z",
+    "firstReviewAt": "2026-11-30T22:18:15.000Z",
+    "landedAt": "2026-12-21T04:01:53.000Z",
+    "reviewRounds": 1,
+    "cycleBusinessHours": 112,
+    "postReviewBusinessHours": 112
   }
 ]
