@@ -46,15 +46,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2054352,
-    "summary": "Firefox VPN location not working properly on Firefox Nightly",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-07-12T11:03:14Z",
-    "resolvedAt": "2026-09-22T12:23:28Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2055094,
     "summary": "vpn integration should not create/destroy very short lived fxa access tokens.",
     "product": "Firefox",
@@ -70,15 +61,6 @@
     "component": "IP Protection",
     "filedAt": "2026-07-22T12:37:33Z",
     "resolvedAt": "2026-10-21T06:48:28Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2057148,
-    "summary": "VPN connects to US node, despite, what country is selected",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-07-23T06:29:25Z",
-    "resolvedAt": "2026-09-22T14:02:56Z"
   },
   {
     "source": "bugzilla",
@@ -196,15 +178,6 @@
     "component": "IP Protection",
     "filedAt": "2026-09-03T22:11:50Z",
     "resolvedAt": "2026-10-15T09:47:27Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2069911,
-    "summary": "[IPProtection] Selecting United States routes traffic through Austria on Linux",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-09-07T12:51:14Z",
-    "resolvedAt": "2026-09-22T13:57:10Z"
   },
   {
     "source": "bugzilla",
@@ -946,6 +919,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2091827,
+    "summary": "Investigate reports of the icon disappearing from the toolbar, or never appearing in the toolbar at all.",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-11-11T19:37:01Z",
+    "resolvedAt": "2026-12-18T14:05:36Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2092059,
     "summary": "Recover when a successful IP Protection enrollment doesn't leave the service ready",
     "product": "Firefox",
@@ -1141,6 +1123,15 @@
     "component": "IP Protection",
     "filedAt": "2026-12-07T14:57:01Z",
     "resolvedAt": "2026-12-09T03:40:13Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2102332,
+    "summary": "Update auto-on copy to final version",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-12-07T14:59:10Z",
+    "resolvedAt": "2026-12-18T21:44:55Z"
   },
   {
     "source": "bugzilla",
