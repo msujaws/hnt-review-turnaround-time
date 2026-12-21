@@ -10,12 +10,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2043461,
-    "summary": "Update Nova icons for bookmark-12, pin-12",
+    "id": 2050511,
+    "summary": "[Nova] The border radius of the main webpage content block is 4px instead of 8px on Windows 11",
     "product": "Firefox",
     "component": "Theme",
-    "filedAt": "2026-05-29T00:48:42Z",
-    "resolvedAt": "2026-09-21T20:13:08Z"
+    "filedAt": "2026-06-25T14:32:37Z",
+    "resolvedAt": "2026-12-18T21:43:54Z"
   },
   {
     "source": "bugzilla",
@@ -331,5 +331,14 @@
     "component": "Theme",
     "filedAt": "2026-12-11T02:56:10Z",
     "resolvedAt": "2026-12-16T04:33:24Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2106934,
+    "summary": "Derive the address bar buttons' active background from the text color, like their default and hover backgrounds",
+    "product": "Firefox",
+    "component": "Theme",
+    "filedAt": "2026-12-17T15:26:05Z",
+    "resolvedAt": "2026-12-18T16:14:57Z"
   }
 ]
