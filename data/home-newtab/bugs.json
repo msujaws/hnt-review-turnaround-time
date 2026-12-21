@@ -19,12 +19,21 @@
   },
   {
     "source": "bugzilla",
-    "id": 1781344,
-    "summary": "Intermittent browser/components/newtab/test/browser/browser_getScreenshots.js | single tracking bug",
+    "id": 1773963,
+    "summary": "in-tree Facebook favicon and image are old",
     "product": "Firefox",
     "component": "New Tab Page",
-    "filedAt": "2022-07-26T16:51:16Z",
-    "resolvedAt": "2026-09-21T20:03:48Z"
+    "filedAt": "2022-06-13T09:48:17Z",
+    "resolvedAt": "2026-12-20T00:46:46Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 1803412,
+    "summary": "Pocket newtab topsite drag n drop can cause replaced topsites to appear and disappear.",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2022-11-30T18:40:38Z",
+    "resolvedAt": "2026-12-18T17:46:14Z"
   },
   {
     "source": "bugzilla",
@@ -118,30 +127,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 1958336,
-    "summary": "Intermittent browser/extensions/newtab/test/browser/browser_newtab_towindow.js | single tracking bug",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2025-04-03T16:31:44Z",
-    "resolvedAt": "2026-09-21T20:04:06Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 1959390,
     "summary": "Custom wallpaper flashes when closing tab",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2025-04-09T11:54:28Z",
     "resolvedAt": "2026-12-17T23:28:25Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 1960245,
-    "summary": "Intermittent browser/extensions/newtab/test/browser/browser_discovery_card.js | single tracking bug",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2025-04-13T23:04:14Z",
-    "resolvedAt": "2026-09-21T20:04:10Z"
   },
   {
     "source": "bugzilla",
@@ -160,15 +151,6 @@
     "component": "New Tab Page",
     "filedAt": "2025-05-14T06:35:31Z",
     "resolvedAt": "2026-11-17T09:41:57Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 1970996,
-    "summary": "Intermittent browser/extensions/newtab/test/browser/browser_highlights_section.js | single tracking bug",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2025-06-07T11:18:07Z",
-    "resolvedAt": "2026-09-21T20:04:14Z"
   },
   {
     "source": "bugzilla",
@@ -325,39 +307,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2011958,
-    "summary": "Intermittent browser/extensions/newtab/test/browser/browser_topsites_sponsored.js | single tracking bug",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-01-22T19:50:53Z",
-    "resolvedAt": "2026-09-21T20:04:27Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2016854,
-    "summary": "In new-tab medium & large tiles, the publisher name is shortened with ellipsis",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-02-13T22:46:04Z",
-    "resolvedAt": "2026-09-22T19:24:41Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2018718,
     "summary": "Remove previous unit tests once fully migrated to Jest/RTL",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-02-23T18:34:18Z",
     "resolvedAt": "2026-10-30T04:31:29Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2018754,
-    "summary": "Update Content Feed Cards and SPOCs UI to Nova",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-02-23T19:53:40Z",
-    "resolvedAt": "2026-09-22T19:16:39Z"
   },
   {
     "source": "bugzilla",
@@ -379,39 +334,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2022285,
-    "summary": "Intermittent TV browser/extensions/newtab/test/browser/browser_activation_window.js | waiting for vsync to be disabled - timed out after 50 tries. - false == true",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-03-10T17:08:19Z",
-    "resolvedAt": "2026-09-21T20:04:34Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2022942,
     "summary": "New Tab stories' three dot button menu is cut off by the bottom of the window",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-03-12T18:20:38Z",
     "resolvedAt": "2026-10-20T21:32:51Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2023930,
-    "summary": "Intermittent browser/extensions/newtab/test/browser/browser_as_render.js | single tracking bug",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-03-17T15:24:08Z",
-    "resolvedAt": "2026-09-21T20:04:38Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2024048,
-    "summary": "DiscoveryStreamAdmin should use pref values, not pref key strings",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-03-17T20:27:35Z",
-    "resolvedAt": "2026-09-22T19:16:18Z"
   },
   {
     "source": "bugzilla",
@@ -451,39 +379,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2025752,
-    "summary": "Intermittent browser/extensions/newtab/test/browser/browser_topsites_section.js | single tracking bug",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-03-24T12:29:55Z",
-    "resolvedAt": "2026-09-21T20:04:43Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2028152,
     "summary": "Remove deprecated batch() usage from react-redux in New Tab",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-03-31T14:04:35Z",
     "resolvedAt": "2026-10-26T21:07:22Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2031557,
-    "summary": "Perma [tier2] browser/extensions/newtab/test/browser/browser_topsites_contextMenu_options.js | single tracking bug",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-04-14T02:00:57Z",
-    "resolvedAt": "2026-09-21T20:12:49Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2031620,
-    "summary": "Intermittent browser/extensions/newtab/test/browser/browser_open_tab_focus.js | single tracking bug",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-04-14T10:12:41Z",
-    "resolvedAt": "2026-09-21T20:12:54Z"
   },
   {
     "source": "bugzilla",
@@ -586,15 +487,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2046503,
-    "summary": "Widgets listed in about:preferences should be dynamically rendered from WidgetsRegistry.mjs",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-06-10T16:26:06Z",
-    "resolvedAt": "2026-09-22T04:36:21Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2046943,
     "summary": "newtab older topic blocks cannot be unblocked",
     "product": "Firefox",
@@ -610,15 +502,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-06-22T01:02:45Z",
     "resolvedAt": "2026-11-20T03:49:24Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2049768,
-    "summary": "Document useWidgetTelemetry hook in widgets-scaffold skill",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-06-23T16:40:12Z",
-    "resolvedAt": "2026-09-22T19:19:12Z"
   },
   {
     "source": "bugzilla",
@@ -838,15 +721,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2061014,
-    "summary": "Intermittent TV browser/extensions/newtab/test/browser/browser_newtab_last_LinkMenu.js | test_newtab_last_LinkMenu - Test timed out",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-05T22:30:50Z",
-    "resolvedAt": "2026-09-21T20:13:32Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2061234,
     "summary": "\"Show more widgets\" button has no padding from bottom of new tab page",
     "product": "Firefox",
@@ -955,24 +829,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2064559,
-    "summary": "Intermittent browser/extensions/newtab/test/browser/browser_newtab_side_by_side_layout.js | single tracking bug",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-18T22:45:28Z",
-    "resolvedAt": "2026-09-21T20:13:54Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2064769,
-    "summary": "POTD: Address alignment of Picture of the day in widget",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-19T15:53:54Z",
-    "resolvedAt": "2026-09-22T19:20:41Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2065871,
     "summary": "POTD: improve handling when the picture is set as the wallpaper",
     "product": "Firefox",
@@ -1063,15 +919,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2066334,
-    "summary": "Sort newtab widget lists alphabetically",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-25T03:02:27Z",
-    "resolvedAt": "2026-09-22T04:37:11Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066556,
     "summary": "Update API contract to return previous day's POTD",
     "product": "Firefox",
@@ -1096,24 +943,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-08-27T15:29:45Z",
     "resolvedAt": "2026-09-24T08:57:02Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067467,
-    "summary": "Privacy widget [a11y] Context menu button lacks accessible name",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-28T22:21:45Z",
-    "resolvedAt": "2026-09-21T09:19:38Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067468,
-    "summary": "Crossword widget [a11y] Context menu button lacks accessible name",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-28T22:22:30Z",
-    "resolvedAt": "2026-09-22T20:09:17Z"
   },
   {
     "source": "bugzilla",
@@ -1159,24 +988,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-02T18:43:39Z",
     "resolvedAt": "2026-10-13T04:18:03Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2069075,
-    "summary": "Stocks: switch Merino calls to the new API",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-03T17:44:57Z",
-    "resolvedAt": "2026-09-22T04:37:40Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2069512,
-    "summary": "Stocks widget: add an in-widget search entry point",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-04T19:53:45Z",
-    "resolvedAt": "2026-09-22T04:37:59Z"
   },
   {
     "source": "bugzilla",
@@ -1243,15 +1054,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2070359,
-    "summary": "Stocks widget: show multiple matches for a ticker search instead of a single result",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-08T21:21:31Z",
-    "resolvedAt": "2026-09-21T09:31:20Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2070368,
     "summary": "Update WallpaperFeatureHighlight to allow for alternate strings to be injected",
     "product": "Firefox",
@@ -1267,15 +1069,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-10T21:49:33Z",
     "resolvedAt": "2026-10-22T08:47:43Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2071371,
-    "summary": "Daily Crossword widget is enabled for non-en-US locale",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-11T15:49:03Z",
-    "resolvedAt": "2026-10-27T22:40:05Z"
   },
   {
     "source": "bugzilla",
@@ -1306,57 +1099,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2072037,
-    "summary": "Sort sponsored tiles in TopSitesFeed when MAC is enabled",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-14T22:00:32Z",
-    "resolvedAt": "2026-09-22T04:39:03Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2072062,
-    "summary": "Enable the wallpaper library in all channels",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-15T01:32:50Z",
-    "resolvedAt": "2026-09-22T04:39:07Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2072361,
     "summary": "Newtab score-based selection new JS Module",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-09-15T18:43:11Z",
     "resolvedAt": "2026-09-23T04:33:56Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2072905,
-    "summary": "Newtab browser tests throw \"AboutNewTab.activityStream is null\" during setup",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-17T07:30:13Z",
-    "resolvedAt": "2026-09-21T20:26:56Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2072913,
-    "summary": "Repair the newtab browser-chrome assertions that cannot fail",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-17T07:40:47Z",
-    "resolvedAt": "2026-09-21T20:27:01Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2072915,
-    "summary": "Clear the pinned top sites preferences between newtab browser tests",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-17T07:43:06Z",
-    "resolvedAt": "2026-09-22T04:39:42Z"
   },
   {
     "source": "bugzilla",
@@ -1375,42 +1123,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-17T09:07:34Z",
     "resolvedAt": "2026-09-25T10:00:36Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2072951,
-    "summary": "Browsing through \"Your Images\" section will result in a flicker when selecting images",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-17T09:32:34Z",
-    "resolvedAt": "2026-09-22T09:55:08Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2073001,
-    "summary": "browser_context_menu_item.js checks a search shortcut's context menu rather than a top site's",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-17T12:51:30Z",
-    "resolvedAt": "2026-09-21T20:27:06Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2073002,
-    "summary": "Isolate each newtab feed's onAction so one feed's error cannot withhold an action from the others",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-17T12:52:23Z",
-    "resolvedAt": "2026-09-21T20:27:11Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2073009,
-    "summary": "browser_attribution_actor.js opens eight tabs it does not need",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-17T12:57:20Z",
-    "resolvedAt": "2026-09-21T20:27:16Z"
   },
   {
     "source": "bugzilla",
@@ -1465,15 +1177,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-18T09:32:19Z",
     "resolvedAt": "2026-09-23T09:18:02Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2073436,
-    "summary": "Firefox logo and wordmark overlap the search bar in HNT Search Logos Experiment Variant B",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-18T10:54:50Z",
-    "resolvedAt": "2026-09-21T20:27:40Z"
   },
   {
     "source": "bugzilla",
@@ -3664,6 +3367,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2101631,
+    "summary": "Remove classic New Tab layout code from top sites",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-04T18:52:33Z",
+    "resolvedAt": "2026-12-19T08:56:38Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2101632,
     "summary": "Remove classic New Tab layout code from the Customize panel and wallpapers",
     "product": "Firefox",
@@ -3808,11 +3520,47 @@
   },
   {
     "source": "bugzilla",
+    "id": 2105126,
+    "summary": "Allow per-target scoring strategies for sponsored top site scores",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-13T23:32:56Z",
+    "resolvedAt": "2026-12-18T21:45:27Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2106065,
     "summary": "Update docs that still mention New Tab's generated Nova tokens file",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-12-15T19:13:38Z",
     "resolvedAt": "2026-12-18T04:18:29Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2106188,
+    "summary": "Remove unused classic context menu components and unused CSS from New Tab",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-16T02:30:38Z",
+    "resolvedAt": "2026-12-21T09:52:23Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2106531,
+    "summary": "Remove the classic wallpaper category layout from New Tab",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-16T17:39:14Z",
+    "resolvedAt": "2026-12-18T21:45:55Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2108069,
+    "summary": "New tab weather widget doesn't fetch data in Firefox Nightly",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-20T10:59:30Z",
+    "resolvedAt": "2026-12-21T05:36:48Z"
   }
 ]
