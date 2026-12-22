@@ -64,24 +64,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2057242,
-    "summary": "Improve the Logging/Debugging situation for Users & QA",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-07-23T14:38:24Z",
-    "resolvedAt": "2026-09-23T21:41:16Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2057313,
-    "summary": "Remove notification dot on VPN toolbar icon",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-07-23T18:47:05Z",
-    "resolvedAt": "2026-09-23T04:31:55Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2062343,
     "summary": "Update Remote Settings to handle end of summer promo server availability changes",
     "product": "Firefox",
@@ -205,15 +187,6 @@
     "component": "IP Protection",
     "filedAt": "2026-09-21T06:21:34Z",
     "resolvedAt": "2026-10-21T06:49:31Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2074264,
-    "summary": "[Android] Enable VPN by default (via Nimbus YAML) and add the following locations list.",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-09-21T19:28:40Z",
-    "resolvedAt": "2026-09-23T04:35:14Z"
   },
   {
     "source": "bugzilla",
@@ -817,6 +790,15 @@
     "component": "IP Protection",
     "filedAt": "2026-11-03T15:03:40Z",
     "resolvedAt": "2026-11-05T05:11:31Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2088783,
+    "summary": "[a11y] Orca does not announce validation errors when submitting the \"Set rule\" / \"Edit rule\" modal via the Enter key in the input field",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-11-04T08:36:58Z",
+    "resolvedAt": "2026-12-22T10:03:22Z"
   },
   {
     "source": "bugzilla",
