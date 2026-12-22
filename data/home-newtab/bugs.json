@@ -721,15 +721,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2061234,
-    "summary": "\"Show more widgets\" button has no padding from bottom of new tab page",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-06T13:57:08Z",
-    "resolvedAt": "2026-09-23T21:41:25Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2061408,
     "summary": "Ensure newtab card placeholder animation doesn't run until document is visible",
     "product": "Firefox",
@@ -973,15 +964,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2068272,
-    "summary": "Load saved wallpapers straight from the library folder and drop the applied copy",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-01T21:18:24Z",
-    "resolvedAt": "2026-09-23T04:32:50Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2068721,
     "summary": "Re-order newtab settings in about:preferences",
     "product": "Firefox",
@@ -1099,24 +1081,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2072361,
-    "summary": "Newtab score-based selection new JS Module",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-15T18:43:11Z",
-    "resolvedAt": "2026-09-23T04:33:56Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2072918,
-    "summary": "browser_customize_menu_content.js waits for a CSS transition to end rather than for the customize panel to open",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-17T07:48:07Z",
-    "resolvedAt": "2026-09-23T09:17:48Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2072941,
     "summary": "Previously uploaded wallpaper flashes for a second before the new image is set as wallpaper",
     "product": "Firefox",
@@ -1153,33 +1117,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2073418,
-    "summary": "Intermittent browser/extensions/newtab/test/browser/browser_newtab_ping.js | test_newtab_dwell_time_in_ping - dwell_time is in the newtab ping - null == true",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-18T09:31:28Z",
-    "resolvedAt": "2026-09-23T09:17:53Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2073419,
-    "summary": "The newtab customize panel can open without moving focus to its close button",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-18T09:32:00Z",
-    "resolvedAt": "2026-09-23T09:17:58Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2073421,
-    "summary": "TopSitesFeed keeps broadcasting a top sites row after uninit(), so toggling feeds.system.topsites can leave every about:newtab showing the old row",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-18T09:32:19Z",
-    "resolvedAt": "2026-09-23T09:18:02Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2073802,
     "summary": "Remove vestigial sendAttributionRequest properties from newtab and topsites code",
     "product": "Firefox",
@@ -1195,15 +1132,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-21T18:52:22Z",
     "resolvedAt": "2026-10-01T21:42:53Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2074268,
-    "summary": "The widgets listed in DevTools should mirror the same sorting as the Customize panel",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-21T19:41:49Z",
-    "resolvedAt": "2026-09-23T04:35:19Z"
   },
   {
     "source": "bugzilla",
@@ -3562,5 +3490,23 @@
     "component": "New Tab Page",
     "filedAt": "2026-12-20T10:59:30Z",
     "resolvedAt": "2026-12-21T05:36:48Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2108263,
+    "summary": "New Tab Weather widget \"Change location\" search dropdown no longer returns suggestions after Bug 2096754",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-21T10:28:28Z",
+    "resolvedAt": "2026-12-22T05:11:17Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2108504,
+    "summary": "Check the requests the New Tab weather widget sends to Merino in tests",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-21T23:15:11Z",
+    "resolvedAt": "2026-12-22T10:16:29Z"
   }
 ]
