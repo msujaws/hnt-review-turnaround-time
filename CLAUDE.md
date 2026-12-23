@@ -183,6 +183,13 @@ bugbug-side failure auto-falls-through. Requires `zstd` on `PATH`.
     until you `rm -rf coverage`. Coverage thresholds are also **already below their
     configured 90/85 gate on `main`** (~84% lines) and are run by neither `verify`
     nor CI.
+13. **Phabricator can fault on one specific revision.** `transaction.search` then
+    returns HTTP 200 with a PHP error in `error_info` (`Undefined array key ""`), and
+    keeps doing so on every run. `fetchPhabSamples` catches only `ConduitApiError`,
+    logs `skipping D<id>`, and leaves that PHID out of `revisionPhidsSeen` so its
+    stale cache entry is pruned and the next run retries. More than
+    `MAX_SKIPPED_REVISIONS` in one run still aborts. Don't widen the catch to HTTP
+    errors: an outage would then publish a near-empty snapshot as if it were real.
 
 ## When you're asked to collect locally
 
