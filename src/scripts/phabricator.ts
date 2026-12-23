@@ -107,6 +107,13 @@ export interface ConduitClient {
   call: (method: string, params: Record<string, unknown>) => Promise<unknown>;
 }
 
+// Conduit answered HTTP 200 but reported a failure in error_info. Distinct from
+// HTTP-level failures (rate limits, outages) so fetchPhabSamples can skip the one
+// revision Phabricator cannot render without also swallowing an outage.
+export class ConduitApiError extends Error {
+  override readonly name = 'ConduitApiError';
+}
+
 const REVIEWER_ACTION_TYPES = new Set(['accept', 'request-changes', 'reject', 'comment', 'inline']);
 const REVIEWER_ADD_OPS = new Set(['add', 'request']);
 
@@ -502,6 +509,9 @@ const OPEN_REVISION_STATUSES: ReadonlySet<string> = new Set([
 // author acts.
 const PENDING_BLOCKING_STATUSES: ReadonlySet<string> = new Set(['needs-review']);
 const OPEN_REVISION_LOOKBACK_DAYS = 90;
+// Past this many faulting revisions in one run the problem is Phabricator, not a
+// bad revision, and failing beats publishing a snapshot with most of it missing.
+const MAX_SKIPPED_REVISIONS = 5;
 
 const fetchRevisions = async (
   client: ConduitClient,
@@ -737,6 +747,7 @@ export const fetchPhabSamples = async (params: {
   for (const phid of memberPhids) userPhids.add(phid);
   const revisionsTotal = revisions.length;
   let freshFetchCount = 0;
+  const skippedPhids = new Set<string>();
   for (const [revisionIndex, rev] of revisions.entries()) {
     userPhids.add(rev.authorPhid);
     const cached = resumeCache?.transactionsByRevisionPhid.get(rev.phid);
@@ -748,11 +759,23 @@ export const fetchPhabSamples = async (params: {
       transactions = cached;
       servedFromCache = true;
     } else if (freshFetchCount < maxFreshTransactionFetches) {
-      transactions = await fetchTransactions(client, rev.phid);
       freshFetchCount += 1;
-      servedFromCache = false;
-      if (onRevisionTransactions !== undefined) {
-        await onRevisionTransactions(rev.phid, transactions);
+      let fetched: readonly PhabTransaction[] | undefined;
+      try {
+        fetched = await fetchTransactions(client, rev.phid);
+      } catch (error: unknown) {
+        if (!(error instanceof ConduitApiError) || skippedPhids.size >= MAX_SKIPPED_REVISIONS) {
+          throw error;
+        }
+        skippedPhids.add(rev.phid);
+        process.stderr.write(
+          `skipping D${rev.id.toString()} (${rev.phid}) this run: ${error.message}\n`,
+        );
+      }
+      transactions = fetched ?? cached ?? [];
+      servedFromCache = fetched === undefined;
+      if (fetched !== undefined && onRevisionTransactions !== undefined) {
+        await onRevisionTransactions(rev.phid, fetched);
       }
     } else {
       // Fresh-fetch budget exhausted: carry forward the (possibly stale) cache
@@ -826,7 +849,9 @@ export const fetchPhabSamples = async (params: {
     samples,
     pending,
     landings,
-    revisionPhidsSeen: revisions.map((r) => r.phid),
+    // Skipped revisions are left out so the caller prunes their cache entry.
+    // Keeping it would let the next run's newer createdAt pass it off as current.
+    revisionPhidsSeen: revisions.map((r) => r.phid).filter((phid) => !skippedPhids.has(phid)),
     teamLogins,
   };
 };
@@ -944,7 +969,7 @@ export const createConduitClient = (options: {
         }
         const json = (await response.json()) as { result?: unknown; error_info?: string | null };
         if (json.error_info !== undefined && json.error_info !== null) {
-          throw new Error(`Conduit ${method} error: ${json.error_info}`);
+          throw new ConduitApiError(`Conduit ${method} error: ${json.error_info}`);
         }
         callCountByMethod.set(method, priorCount + 1);
         return json.result;
