@@ -298,15 +298,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2011433,
-    "summary": "Focus can visibly be on New Tab search box AND secondary search bar at the same time",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-01-20T14:55:10Z",
-    "resolvedAt": "2026-09-24T18:49:40Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2018718,
     "summary": "Remove previous unit tests once fully migrated to Jest/RTL",
     "product": "Firefox",
@@ -775,15 +766,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2063550,
-    "summary": "[Windows] Trackers # is not announced on mouseover in the Privacy Widget",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-14T10:02:00Z",
-    "resolvedAt": "2026-09-24T08:56:50Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2063617,
     "summary": "Widgets context menu selection/hover highlight overflows menu bounds",
     "product": "Firefox",
@@ -925,15 +907,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-08-26T15:56:01Z",
     "resolvedAt": "2026-11-12T09:54:26Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067207,
-    "summary": "Perma [tier2] browser/extensions/newtab/test/browser/browser_newtab_ping.js | single tracking bug",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-27T15:29:45Z",
-    "resolvedAt": "2026-09-24T08:57:02Z"
   },
   {
     "source": "bugzilla",
@@ -3481,6 +3454,24 @@
     "component": "New Tab Page",
     "filedAt": "2026-12-16T17:39:14Z",
     "resolvedAt": "2026-12-18T21:45:55Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2107514,
+    "summary": "Enable type checking for newtab/content-src with exception for failing files",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-18T16:10:28Z",
+    "resolvedAt": "2026-12-23T04:34:11Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2107543,
+    "summary": "Remove the classic widgets row and sidebar layout from New Tab",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-18T17:06:08Z",
+    "resolvedAt": "2026-12-23T09:37:45Z"
   },
   {
     "source": "bugzilla",
