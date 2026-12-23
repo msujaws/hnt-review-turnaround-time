@@ -118,15 +118,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 1906135,
-    "summary": "Intermittent org.mozilla.geckoview.test.AutocompleteTest#loginSelectModifyAccept | single tracking bug",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2024-07-03T16:05:31Z",
-    "resolvedAt": "2026-09-24T04:55:49Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 1921161,
     "summary": "Add intercept keyboard event API for keyboard shortcut in browser (was Do not capture keyevent if webpage does not handle it)",
     "product": "GeckoView",
@@ -253,15 +244,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2053907,
-    "summary": "[2] Add a new GeckoView API endpoint for full page screenshots",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-07-09T19:53:46Z",
-    "resolvedAt": "2026-09-24T20:30:31Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2053909,
     "summary": "[3] Use GV API for full screenshots to implement Android ScrollCaptureCallback API",
     "product": "GeckoView",
@@ -277,15 +259,6 @@
     "component": "PDF Viewer",
     "filedAt": "2026-07-14T13:20:20Z",
     "resolvedAt": "2026-10-28T09:50:47Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2057687,
-    "summary": "[2.7] Add telemetry",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-07-24T22:48:42Z",
-    "resolvedAt": "2026-09-24T08:56:38Z"
   },
   {
     "source": "bugzilla",
@@ -406,15 +379,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2071217,
-    "summary": "Intermittent org.mozilla.geckoview.test.InteractiveWidgetTest#scrollIntoViewToPositionFixed | single tracking bug",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-09-11T09:41:27Z",
-    "resolvedAt": "2026-09-24T16:48:41Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2071388,
     "summary": "Turn on PDF Signatures for Nightly",
     "product": "GeckoView",
@@ -439,15 +403,6 @@
     "component": "General",
     "filedAt": "2026-09-20T11:35:44Z",
     "resolvedAt": "2026-10-13T09:40:52Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2075075,
-    "summary": "Restruct GeckoClipboardContentProvider setting",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2026-09-24T03:26:05Z",
-    "resolvedAt": "2026-09-24T16:49:39Z"
   },
   {
     "source": "bugzilla",
