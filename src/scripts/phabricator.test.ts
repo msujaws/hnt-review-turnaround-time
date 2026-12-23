@@ -3076,6 +3076,28 @@ describe('createConduitClient', () => {
     expect(sleeps).toEqual([1000, 1000]);
   });
 
+  it('backs off exponentially on HTTP 503 even when Retry-After is 0', async () => {
+    const sleeps: number[] = [];
+    let attempt = 0;
+    const fetchFn = vi.fn(async () => {
+      attempt += 1;
+      return attempt < 3
+        ? new Response('backend read error', { status: 503, headers: { 'Retry-After': '0' } })
+        : jsonResponse({ result: { data: [] } });
+    });
+    const client = createConduitClient({
+      endpoint: 'https://phab.example/api',
+      apiToken: 'cli-abc123',
+      fetchFn: fetchFn as unknown as typeof fetch,
+      sleepFn: async (ms: number) => {
+        sleeps.push(ms);
+      },
+    });
+
+    await expect(client.call('transaction.search', {})).resolves.toEqual({ data: [] });
+    expect(sleeps).toEqual([2000, 4000]);
+  });
+
   it('throttles successive calls to stay under the min interval', async () => {
     const sleeps: number[] = [];
     const sleepFn = vi.fn(async (ms: number) => {
