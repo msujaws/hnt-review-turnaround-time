@@ -100,15 +100,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2072199,
-    "summary": "Hover and focus states of the Close (X) button in the \"Close without saving?\" alert of the Update password card are clipped when sidebar is minimized",
-    "product": "Toolkit",
-    "component": "Password Manager",
-    "filedAt": "2026-09-15T11:05:54Z",
-    "resolvedAt": "2026-09-24T04:56:56Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2072545,
     "summary": "[contextual-password-manager] Website address is cleared when entered manually without a protocol",
     "product": "Toolkit",
@@ -358,6 +349,15 @@
     "component": "Password Manager",
     "filedAt": "2026-12-09T07:12:35Z",
     "resolvedAt": "2026-12-17T16:26:58Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2103971,
+    "summary": "Replace `@type {object}` with a specific type for `_rsClient` in `LoginRecipes`",
+    "product": "Toolkit",
+    "component": "Password Manager",
+    "filedAt": "2026-12-10T15:15:28Z",
+    "resolvedAt": "2026-12-23T16:20:03Z"
   },
   {
     "source": "bugzilla",
