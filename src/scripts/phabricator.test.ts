@@ -2002,6 +2002,9 @@ describe('fetchPhabSamples', () => {
       id: number;
       dateModified: number;
       wireTransactions?: unknown[];
+      // Response the real Conduit client receives for this revision's
+      // transaction.search, so failures carry the client's own error type.
+      wireFailure?: () => Response;
     }[],
   ): { client: ConduitClient; transactionSearchCalls: string[] } => {
     const transactionSearchCalls: string[] = [];
@@ -2023,6 +2026,14 @@ describe('fetchPhabSamples', () => {
         const objectIdentifier = (p as { objectIdentifier: string }).objectIdentifier;
         transactionSearchCalls.push(objectIdentifier);
         const rev = revisions.find((r) => r.phid === objectIdentifier);
+        const wireFailure = rev?.wireFailure;
+        if (wireFailure !== undefined) {
+          return createConduitClient({
+            endpoint: 'https://phab.example/api',
+            apiToken: 'cli-abc123',
+            fetchFn: (() => Promise.resolve(wireFailure())) as unknown as typeof fetch,
+          }).call(method, { objectIdentifier });
+        }
         return { data: rev?.wireTransactions ?? [], cursor: { after: null } };
       }
       if (method === 'user.search') {
@@ -2163,6 +2174,152 @@ describe('fetchPhabSamples', () => {
     });
 
     expect(transactionSearchCalls).toHaveLength(3);
+  });
+
+  it('skips a revision whose transaction.search faults and still collects the others', async () => {
+    const stderr = vi.spyOn(process.stderr, 'write').mockReturnValue(true);
+    const { client, transactionSearchCalls } = buildCapClient([
+      {
+        phid: 'PHID-DREV-fault0aaaaaaaaaaaaaa',
+        id: 777,
+        dateModified: 1_761_000_300,
+        wireFailure: phpFault,
+      },
+      {
+        phid: 'PHID-DREV-good00aaaaaaaaaaaaaa',
+        id: 2,
+        dateModified: 1_761_000_200,
+        wireTransactions: [
+          {
+            id: 1,
+            phid: 'PHID-XACT-addaaaaaaaaaaaaaaaa',
+            type: 'reviewers',
+            authorPHID: 'PHID-USER-authoraaaaaaaaaaaaaa',
+            dateCreated: 1_760_000_000,
+            fields: { operations: [{ operation: 'add', phid: 'PHID-USER-revieweraaaaaaaaaaaaa' }] },
+          },
+          {
+            id: 2,
+            phid: 'PHID-XACT-accaaaaaaaaaaaaaaaa',
+            type: 'accept',
+            authorPHID: 'PHID-USER-revieweraaaaaaaaaaaaa',
+            dateCreated: 1_760_007_200,
+            fields: {},
+          },
+        ],
+      },
+    ]);
+
+    try {
+      const { samples, revisionPhidsSeen } = await fetchPhabSamples({
+        client,
+        projectSlugs: ['home-newtab-reviewers'],
+        lookbackDays: 3,
+        now: new Date('2026-04-20T12:00:00Z'),
+      });
+
+      expect(transactionSearchCalls).toHaveLength(2);
+      expect(samples.map((sample) => sample.id)).toEqual(['PHID-DREV-good00aaaaaaaaaaaaaa']);
+      // Not "seen", so the caller prunes its cache entry and the next run retries.
+      expect(revisionPhidsSeen).toEqual(['PHID-DREV-good00aaaaaaaaaaaaaa']);
+      expect(stderr).toHaveBeenCalledWith(expect.stringContaining('D777'));
+    } finally {
+      stderr.mockRestore();
+    }
+  });
+
+  it('extracts a faulting revision from its stale cache entry when one exists', async () => {
+    const stderr = vi.spyOn(process.stderr, 'write').mockReturnValue(true);
+    const { client } = buildCapClient([
+      {
+        phid: 'PHID-DREV-fault0aaaaaaaaaaaaaa',
+        id: 777,
+        dateModified: 1_762_000_300,
+        wireFailure: phpFault,
+      },
+    ]);
+    const cached: PhabTransaction[] = [
+      {
+        id: 1,
+        phid: 'PHID-XACT-addaaaaaaaaaaaaaaaa',
+        type: 'reviewers',
+        authorPhid: 'PHID-USER-authoraaaaaaaaaaaaaa',
+        dateCreated: 1_760_000_000,
+        fields: { operations: [{ operation: 'add', phid: 'PHID-USER-revieweraaaaaaaaaaaaa' }] },
+      },
+      {
+        id: 2,
+        phid: 'PHID-XACT-accaaaaaaaaaaaaaaaa',
+        type: 'accept',
+        authorPhid: 'PHID-USER-revieweraaaaaaaaaaaaa',
+        dateCreated: 1_760_007_200,
+        fields: {},
+      },
+    ];
+
+    try {
+      const { samples, revisionPhidsSeen } = await fetchPhabSamples({
+        client,
+        projectSlugs: ['home-newtab-reviewers'],
+        lookbackDays: 3,
+        now: new Date('2026-04-20T12:00:00Z'),
+        resumeCache: {
+          createdAt: 1_761_000_000,
+          transactionsByRevisionPhid: new Map([['PHID-DREV-fault0aaaaaaaaaaaaaa', cached]]),
+        },
+      });
+
+      expect(samples).toHaveLength(1);
+      expect(revisionPhidsSeen).toEqual([]);
+    } finally {
+      stderr.mockRestore();
+    }
+  });
+
+  it('aborts when more than five revisions fault, since that is not one bad revision', async () => {
+    const stderr = vi.spyOn(process.stderr, 'write').mockReturnValue(true);
+    const { client, transactionSearchCalls } = buildCapClient(
+      Array.from({ length: 8 }, (_, index) => ({
+        phid: `PHID-DREV-fault${index.toString()}aaaaaaaaaaaaaa`,
+        id: index + 1,
+        dateModified: 1_761_000_300 - index,
+        wireFailure: phpFault,
+      })),
+    );
+
+    try {
+      await expect(
+        fetchPhabSamples({
+          client,
+          projectSlugs: ['home-newtab-reviewers'],
+          lookbackDays: 3,
+          now: new Date('2026-04-20T12:00:00Z'),
+        }),
+      ).rejects.toThrow(/Undefined array key/);
+      expect(transactionSearchCalls).toHaveLength(6);
+    } finally {
+      stderr.mockRestore();
+    }
+  });
+
+  it('still aborts when transaction.search fails at the HTTP level', async () => {
+    const { client } = buildCapClient([
+      {
+        phid: 'PHID-DREV-http00aaaaaaaaaaaaaa',
+        id: 1,
+        dateModified: 1_761_000_300,
+        wireFailure: () => new Response('nope', { status: 406 }),
+      },
+    ]);
+
+    await expect(
+      fetchPhabSamples({
+        client,
+        projectSlugs: ['home-newtab-reviewers'],
+        lookbackDays: 3,
+        now: new Date('2026-04-20T12:00:00Z'),
+      }),
+    ).rejects.toThrow(/status 406/);
   });
 
   it('invokes onRevisionTransactions after each revision fetched from the wire', async () => {
@@ -2828,6 +2985,11 @@ const jsonResponse = (body: unknown): Response =>
     status: 200,
     headers: { 'Content-Type': 'application/json' },
   });
+
+// Phabricator answers HTTP 200 with a PHP fault in error_info when it cannot
+// render one specific revision's transactions.
+const phpFault = (): Response =>
+  jsonResponse({ result: null, error_info: 'Undefined array key ""' });
 
 describe('createConduitClient', () => {
   it('serializes nested params in PHP-bracket form alongside api.token', async () => {
