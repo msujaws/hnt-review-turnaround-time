@@ -946,8 +946,10 @@ export const createConduitClient = (options: {
           headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
           body,
         });
-        if (response.status === 429 && attempt < maxRetries) {
-          const retryAfter = parseRetryAfter(response.headers.get('Retry-After'));
+        if ((response.status === 429 || response.status === 503) && attempt < maxRetries) {
+          // Phab's 503s send Retry-After: 0, which would spend every retry at once.
+          const retryAfter =
+            response.status === 503 ? null : parseRetryAfter(response.headers.get('Retry-After'));
           const fallback = Math.min(DEFAULT_BACKOFF_MS * 2 ** attempt, MAX_BACKOFF_MS);
           await sleepFn(retryAfter ?? fallback);
           continue;
