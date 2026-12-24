@@ -316,15 +316,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2019720,
-    "summary": "Update placement logic for spocs",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-02-26T18:24:51Z",
-    "resolvedAt": "2026-09-25T15:05:15Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2022942,
     "summary": "New Tab stories' three dot button menu is cut off by the bottom of the window",
     "product": "Firefox",
@@ -493,15 +484,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-06-22T01:02:45Z",
     "resolvedAt": "2026-11-20T03:49:24Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2053151,
-    "summary": "Clocks Widget: \"Edit Clocks\" UI doesn't match intended desigsn",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-07-07T15:41:02Z",
-    "resolvedAt": "2026-09-25T04:41:04Z"
   },
   {
     "source": "bugzilla",
@@ -811,84 +793,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2066236,
-    "summary": "Add region/locales to dynamically control widget system pref",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-24T21:11:07Z",
-    "resolvedAt": "2026-09-25T09:59:16Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066240,
-    "summary": "Add region/locales dynamic control for Lists widget",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-24T21:14:05Z",
-    "resolvedAt": "2026-09-25T09:59:21Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066242,
-    "summary": "Add region/locales dynamic control for Timer widget",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-24T21:16:53Z",
-    "resolvedAt": "2026-09-25T09:59:24Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2066243,
     "summary": "Add region/locales dynamic control for Weather widget",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-08-24T21:18:40Z",
     "resolvedAt": "2026-10-12T21:54:24Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066244,
-    "summary": "Add region/locales dynamic control for Clock widget",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-24T21:19:28Z",
-    "resolvedAt": "2026-09-25T09:59:28Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066245,
-    "summary": "Add region/locales dynamic control for Crossword widget",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-24T21:20:10Z",
-    "resolvedAt": "2026-09-25T09:59:33Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066246,
-    "summary": "Add region/locales dynamic control for Picture of the day widget",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-24T21:20:24Z",
-    "resolvedAt": "2026-09-25T09:59:37Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066247,
-    "summary": "Add region/locales dynamic control for Stocks widget",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-24T21:20:48Z",
-    "resolvedAt": "2026-09-25T09:59:40Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2066248,
-    "summary": "Add region/locales dynamic control for Privacy widget",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-24T21:20:52Z",
-    "resolvedAt": "2026-09-25T09:59:44Z"
   },
   {
     "source": "bugzilla",
@@ -916,15 +826,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-08-31T17:12:23Z",
     "resolvedAt": "2026-10-28T09:50:50Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067860,
-    "summary": "Picture-of-the-day \"set wallpaper\" button causes new-tab to briefly display unrelated/old wallpaper image (if you have ever tried wallpaper before) while the picture-of-the-day is being prepared",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-31T17:58:58Z",
-    "resolvedAt": "2026-09-25T09:59:59Z"
   },
   {
     "source": "bugzilla",
@@ -1000,15 +901,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2070336,
-    "summary": "Remove non-co-enrolling newtabTrainhopAddon Nimbus deployment mechanism",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-08T19:34:50Z",
-    "resolvedAt": "2026-09-25T09:01:43Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2070368,
     "summary": "Update WallpaperFeatureHighlight to allow for alternate strings to be injected",
     "product": "Firefox",
@@ -1054,15 +946,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2072941,
-    "summary": "Previously uploaded wallpaper flashes for a second before the new image is set as wallpaper",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-17T09:07:34Z",
-    "resolvedAt": "2026-09-25T10:00:36Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2073040,
     "summary": "Edit a user-added shortcut URL creates a new shortcut instead of editing",
     "product": "Firefox",
@@ -1087,15 +970,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-17T17:14:00Z",
     "resolvedAt": "2026-10-06T19:53:07Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2073802,
-    "summary": "Remove vestigial sendAttributionRequest properties from newtab and topsites code",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-19T16:42:27Z",
-    "resolvedAt": "2026-09-25T09:02:25Z"
   },
   {
     "source": "bugzilla",
@@ -1144,24 +1018,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2074696,
-    "summary": "Remove stale dependencies from newtab and lint against the correct React version",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-23T00:06:17Z",
-    "resolvedAt": "2026-09-25T21:55:08Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2074804,
-    "summary": "Let the Nova New Tab search bar grow with the page width rather than in fixed steps",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-23T11:23:07Z",
-    "resolvedAt": "2026-09-25T09:03:16Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2074923,
     "summary": "Tell users about the 11 character limit on Clocks widget nicknames",
     "product": "Firefox",
@@ -1177,33 +1033,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-23T16:49:43Z",
     "resolvedAt": "2026-10-06T09:10:30Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2074974,
-    "summary": "Add region/locales dynamic control for Recent Searches widget",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-23T19:25:43Z",
-    "resolvedAt": "2026-09-25T10:00:58Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2075001,
-    "summary": "Add debug pref/setting to override Nightly enabled-by-default widgets setting",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-23T21:17:30Z",
-    "resolvedAt": "2026-09-25T10:01:06Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2075271,
-    "summary": "Stub widget geo/locale control prefs in /ActivityStream.sys.mjs to preserve train-hopping parity",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-24T14:04:41Z",
-    "resolvedAt": "2026-09-25T10:01:13Z"
   },
   {
     "source": "bugzilla",
@@ -3490,6 +3319,24 @@
     "component": "New Tab Page",
     "filedAt": "2026-12-21T10:28:28Z",
     "resolvedAt": "2026-12-22T05:11:17Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2108481,
+    "summary": "Remove classic New Tab layout code from Highlights (recent activity) + interest picker",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-21T22:17:42Z",
+    "resolvedAt": "2026-12-24T09:39:14Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2108482,
+    "summary": "Remove classic New Tab layout code from Ad Banner components",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-21T22:17:45Z",
+    "resolvedAt": "2026-12-24T09:39:19Z"
   },
   {
     "source": "bugzilla",
