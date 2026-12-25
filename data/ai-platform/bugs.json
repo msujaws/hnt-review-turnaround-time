@@ -1063,15 +1063,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2027882,
-    "summary": "`onnxruntime-aarch64-linux-android` dependency hash seems to depend on too much",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-03-30T19:50:54Z",
-    "resolvedAt": "2026-09-26T04:28:35Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2046850,
     "summary": "[meta] On-device memories milestone 1 - Tighten up baseline implementation",
     "product": "Core",
@@ -2080,15 +2071,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2058135,
-    "summary": "The Chat History / More and Memories buttons from the Smart Window home page are not visible with High contrast enabled when pressed",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-07-27T13:05:47Z",
-    "resolvedAt": "2026-09-26T04:28:38Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2058303,
     "summary": "Assistant response concludes / cuts off early",
     "product": "Core",
@@ -2167,15 +2149,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-07-31T15:38:18Z",
     "resolvedAt": "2026-10-01T04:19:42Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2060584,
-    "summary": "[Monitor Agent][FE] Add Telemetry for /command after V0",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-04T15:39:50Z",
-    "resolvedAt": "2026-09-26T04:28:48Z"
   },
   {
     "source": "bugzilla",
@@ -2338,15 +2311,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-03T14:23:08Z",
     "resolvedAt": "2026-11-19T21:26:10Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2069109,
-    "summary": "AITab [FE] - Text Blocks Component",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-03T20:19:55Z",
-    "resolvedAt": "2026-09-26T04:28:56Z"
   },
   {
     "source": "bugzilla",
@@ -4849,6 +4813,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-12-10T15:31:50Z",
     "resolvedAt": "2026-12-19T08:57:00Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2104010,
+    "summary": "Enable the Action Strip for V1",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-10T15:44:49Z",
+    "resolvedAt": "2026-12-25T04:07:41Z"
   },
   {
     "source": "bugzilla",
