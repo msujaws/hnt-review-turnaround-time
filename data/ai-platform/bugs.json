@@ -991,6 +991,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2110172,
+    "summary": "share the smart window test helpers for slow disks with the models tests",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-12-25T15:54:08Z",
+    "resolvedAt": "2026-12-29T17:13:41Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1973906,
     "summary": "Ensure every backend reports a token count",
     "product": "Core",
@@ -1204,15 +1213,6 @@
     "component": "Machine Learning: On Device",
     "filedAt": "2026-09-21T12:05:05Z",
     "resolvedAt": "2026-11-14T08:51:44Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2075781,
-    "summary": "Perma gtest Linux tsan TextGenerationTest.ProcessDeathDuringGenerateRejects | Value of: next.mGenerator",
-    "product": "Core",
-    "component": "Machine Learning: On Device",
-    "filedAt": "2026-09-26T02:50:39Z",
-    "resolvedAt": "2026-09-30T04:49:49Z"
   },
   {
     "source": "bugzilla",
@@ -1609,6 +1609,15 @@
     "component": "Machine Learning: On Device",
     "filedAt": "2026-12-03T18:27:02Z",
     "resolvedAt": "2026-12-23T04:33:57Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2102877,
+    "summary": "Add conversation and turn support to AIDriver",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-12-08T16:32:59Z",
+    "resolvedAt": "2026-12-29T09:46:22Z"
   },
   {
     "source": "bugzilla",
@@ -2206,12 +2215,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2065560,
-    "summary": "AITab - Integrate tool calls into the db",
+    "id": 2065726,
+    "summary": "Intermittent TV TEST-UNEXPECTED-TIMEOUT | browser/components/aiwindow/ui/test/browser/browser_smartwindow_smartformfill_metadata_lifecycle.js | Test timed out",
     "product": "Core",
     "component": "Machine Learning: Frontend",
-    "filedAt": "2026-08-21T15:37:10Z",
-    "resolvedAt": "2026-09-30T04:48:30Z"
+    "filedAt": "2026-08-22T08:59:09Z",
+    "resolvedAt": "2026-12-29T09:46:13Z"
   },
   {
     "source": "bugzilla",
@@ -2293,6 +2302,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-03T14:23:08Z",
     "resolvedAt": "2026-11-19T21:26:10Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2069122,
+    "summary": "Smart Form Fill: Some of the field names returned from the LLM are not in plain text during review step",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-09-03T21:07:30Z",
+    "resolvedAt": "2026-12-29T05:03:26Z"
   },
   {
     "source": "bugzilla",
@@ -2680,15 +2698,6 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-09-22T21:57:23Z",
     "resolvedAt": "2026-10-07T05:07:40Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2075335,
-    "summary": "Selection shortcuts popup opens in the wrong place when the Firefox UI is right-to-left",
-    "product": "Core",
-    "component": "Machine Learning: Frontend",
-    "filedAt": "2026-09-24T16:36:14Z",
-    "resolvedAt": "2026-09-30T21:49:50Z"
   },
   {
     "source": "bugzilla",
@@ -3670,6 +3679,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-10-28T10:14:27Z",
     "resolvedAt": "2026-11-05T16:36:30Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2086663,
+    "summary": "Revisit our approach to suppressing our selection menu when sites have their own selection menu",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-10-28T16:29:25Z",
+    "resolvedAt": "2026-12-29T05:03:29Z"
   },
   {
     "source": "bugzilla",
@@ -4753,6 +4771,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2103963,
+    "summary": "Improve keyboard and screen reader support in the Action Strip",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-10T15:08:38Z",
+    "resolvedAt": "2026-12-29T05:03:40Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2103965,
     "summary": "Offer Pick up where you left off in the Action Strip",
     "product": "Core",
@@ -4915,6 +4942,24 @@
   },
   {
     "source": "bugzilla",
+    "id": 2105589,
+    "summary": "Focus the Smart Window sidebar Smartbar after the slide animation ends",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-14T22:23:49Z",
+    "resolvedAt": "2026-12-29T17:13:21Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2105590,
+    "summary": "Record AI Tab card state changes in telemetry",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-14T22:23:51Z",
+    "resolvedAt": "2026-12-29T17:13:25Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2106138,
     "summary": "GenAI sidebar auto-submit progress listener is only weakly held and can be collected before the page loads",
     "product": "Core",
@@ -4978,6 +5023,42 @@
   },
   {
     "source": "bugzilla",
+    "id": 2108398,
+    "summary": "Highlight to Search menu groups have no accessible name",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-21T18:14:54Z",
+    "resolvedAt": "2026-12-28T21:58:46Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2108437,
+    "summary": "record more about Smart Window models, watches and Smart Pages, and fix which pages and tabs suggestions are for",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-21T20:02:08Z",
+    "resolvedAt": "2026-12-29T09:46:25Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2110168,
+    "summary": "smart window browser tests fail intermittently on slow disks and when a menu or the Smartbar loses focus",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-25T15:33:23Z",
+    "resolvedAt": "2026-12-29T17:13:38Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2111175,
+    "summary": "name the component that failed in smart window client_error events",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-27T23:00:51Z",
+    "resolvedAt": "2026-12-29T05:04:12Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2062747,
     "summary": "Open tab count is wrong and excludes other Firefox windows",
     "product": "Core",
@@ -4993,15 +5074,6 @@
     "component": "Machine Learning: Models",
     "filedAt": "2026-08-18T18:46:46Z",
     "resolvedAt": "2026-11-03T04:13:47Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2069436,
-    "summary": "[models] add use /answers endpoint for search_the_web",
-    "product": "Core",
-    "component": "Machine Learning: Models",
-    "filedAt": "2026-09-04T16:54:06Z",
-    "resolvedAt": "2026-09-30T21:48:52Z"
   },
   {
     "source": "bugzilla",
