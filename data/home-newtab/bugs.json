@@ -730,15 +730,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2063320,
-    "summary": "Per-widget Jest fixtures for Stocks, Privacy and Picture of the Day omit widgets.enabled",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-13T14:34:33Z",
-    "resolvedAt": "2026-09-30T04:48:25Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2063361,
     "summary": "HNT widgets are available on default profile by using VPN set to US",
     "product": "Firefox",
@@ -754,15 +745,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-08-14T14:57:11Z",
     "resolvedAt": "2026-10-29T03:42:45Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2063656,
-    "summary": "Remove the sports widget",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-08-14T16:18:05Z",
-    "resolvedAt": "2026-09-30T16:03:59Z"
   },
   {
     "source": "bugzilla",
@@ -3067,6 +3049,15 @@
     "component": "New Tab Page",
     "filedAt": "2026-12-04T18:38:08Z",
     "resolvedAt": "2026-12-10T05:18:53Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2101627,
+    "summary": "Remove classic New Tab layout code from story card components",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-04T18:49:07Z",
+    "resolvedAt": "2026-12-29T09:46:18Z"
   },
   {
     "source": "bugzilla",
