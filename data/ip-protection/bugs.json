@@ -253,15 +253,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2076213,
-    "summary": "[IP Protection] Routing loop on Fastly Masque relay (23.235.42.0/24) via Telstra transit in South Korea (KT)",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-09-28T17:00:47Z",
-    "resolvedAt": "2026-10-01T19:38:48Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2077163,
     "summary": "Turn IP protection location on by default",
     "product": "Firefox",
@@ -1099,6 +1090,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2102335,
+    "summary": "Flip autostart feature pref to true",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-12-07T15:00:17Z",
+    "resolvedAt": "2026-12-30T04:22:56Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2105570,
     "summary": "Update image on vpnFailure network error page",
     "product": "Firefox",
@@ -1144,11 +1144,29 @@
   },
   {
     "source": "bugzilla",
+    "id": 2106965,
+    "summary": "Replace in-panel bandwidth warnings with illustration next to bandwidth usage details",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-12-17T16:29:10Z",
+    "resolvedAt": "2026-12-30T04:23:08Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2107034,
     "summary": "Update autostart promo success message to use a message bar component",
     "product": "Firefox",
     "component": "IP Protection",
     "filedAt": "2026-12-17T18:52:15Z",
     "resolvedAt": "2026-12-28T21:53:11Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2111854,
+    "summary": "Create a new pref and Nimbus variable to gate promotion",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-12-29T19:14:01Z",
+    "resolvedAt": "2026-12-30T02:43:25Z"
   }
 ]
