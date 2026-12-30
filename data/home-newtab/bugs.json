@@ -847,15 +847,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2070272,
-    "summary": "Standardize context menu button UI across all widgets",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-08T16:39:25Z",
-    "resolvedAt": "2026-10-01T04:19:51Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2070276,
     "summary": "Standardize header typography across all widgets",
     "product": "Firefox",
@@ -955,39 +946,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2074257,
-    "summary": "Stocks widget: rename the user-facing name to Finance",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-21T18:52:22Z",
-    "resolvedAt": "2026-10-01T21:42:53Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2074594,
     "summary": "Give all widgets a dedicated trainhop configuration namespace",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-09-22T18:50:13Z",
     "resolvedAt": "2026-10-13T21:15:51Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2074605,
-    "summary": "Develop floating edge arrow buttons for New Tab Spaces",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-22T19:24:23Z",
-    "resolvedAt": "2026-10-01T21:43:00Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2074692,
-    "summary": "Fix JSDoc comment-only errors in newtab/lib",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-22T23:29:02Z",
-    "resolvedAt": "2026-10-01T21:43:09Z"
   },
   {
     "source": "bugzilla",
@@ -1006,15 +970,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-09-23T16:49:43Z",
     "resolvedAt": "2026-10-06T09:10:30Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2075383,
-    "summary": "Add section_position telemetry for newtab_content impression and click events",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-24T20:01:56Z",
-    "resolvedAt": "2026-10-01T04:20:30Z"
   },
   {
     "source": "bugzilla",
@@ -1144,66 +1099,12 @@
   },
   {
     "source": "bugzilla",
-    "id": 2076846,
-    "summary": "Remove newtab activityStream pref for hideTopSitesTitle",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-30T18:09:40Z",
-    "resolvedAt": "2026-10-01T21:46:33Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2076853,
     "summary": "Can we remove the newtab pref for discoverystream.rec.impressions",
     "product": "Firefox",
     "component": "New Tab Page",
     "filedAt": "2026-09-30T18:36:48Z",
     "resolvedAt": "2026-10-07T05:07:55Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2076867,
-    "summary": "Can we delete tjhe pref for discoverystream.optIn-region-weather-config",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-30T19:18:13Z",
-    "resolvedAt": "2026-10-01T04:21:17Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2076873,
-    "summary": "Normalize layout_name in New Tab DSCard impression telemetry",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-30T19:31:41Z",
-    "resolvedAt": "2026-10-01T21:46:37Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2076877,
-    "summary": "Remove telemetry.structuredIngestion.endpoint pref from activityStream",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-30T19:50:13Z",
-    "resolvedAt": "2026-10-01T04:21:24Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2076883,
-    "summary": "Remove unused ImpressionStats dispatches from New Tab DSCard clicks",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-30T20:10:44Z",
-    "resolvedAt": "2026-10-01T21:46:44Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2076893,
-    "summary": "Normalize Top Sites telemetry keys to their Glean extra names",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-09-30T20:30:59Z",
-    "resolvedAt": "2026-10-01T21:46:48Z"
   },
   {
     "source": "bugzilla",
@@ -1231,15 +1132,6 @@
     "component": "New Tab Page",
     "filedAt": "2026-10-01T17:13:43Z",
     "resolvedAt": "2026-10-07T05:07:58Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2077234,
-    "summary": "Add debug pref/setting to revert region controls for users",
-    "product": "Firefox",
-    "component": "New Tab Page",
-    "filedAt": "2026-10-01T17:38:59Z",
-    "resolvedAt": "2026-10-01T21:47:20Z"
   },
   {
     "source": "bugzilla",
@@ -3229,6 +3121,15 @@
     "component": "New Tab Page",
     "filedAt": "2026-12-13T23:32:56Z",
     "resolvedAt": "2026-12-18T21:45:27Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2105565,
+    "summary": "new tab dropdown panels should inherit drop-down panel animations from the toolbar",
+    "product": "Firefox",
+    "component": "New Tab Page",
+    "filedAt": "2026-12-14T21:23:51Z",
+    "resolvedAt": "2026-12-29T22:02:20Z"
   },
   {
     "source": "bugzilla",
