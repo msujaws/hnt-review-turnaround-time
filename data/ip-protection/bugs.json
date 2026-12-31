@@ -253,15 +253,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 2077163,
-    "summary": "Turn IP protection location on by default",
-    "product": "Firefox",
-    "component": "IP Protection",
-    "filedAt": "2026-10-01T14:40:41Z",
-    "resolvedAt": "2026-10-02T09:44:42Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 2078098,
     "summary": "[META] [QA] [QA-5808] QA request for Free VPN integration (Fx 159)",
     "product": "Firefox",
@@ -1149,7 +1140,7 @@
     "product": "Firefox",
     "component": "IP Protection",
     "filedAt": "2026-12-17T16:29:10Z",
-    "resolvedAt": "2026-12-30T04:23:08Z"
+    "resolvedAt": "2026-12-31T08:35:18Z"
   },
   {
     "source": "bugzilla",
@@ -1162,11 +1153,29 @@
   },
   {
     "source": "bugzilla",
+    "id": 2111780,
+    "summary": "Add a dot at the end of the auto-start success message",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-12-29T15:49:49Z",
+    "resolvedAt": "2026-12-31T09:47:36Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2111854,
     "summary": "Create a new pref and Nimbus variable to gate promotion",
     "product": "Firefox",
     "component": "IP Protection",
     "filedAt": "2026-12-29T19:14:01Z",
     "resolvedAt": "2026-12-30T02:43:25Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2111943,
+    "summary": "Add holiday promo ending strings to Firefox",
+    "product": "Firefox",
+    "component": "IP Protection",
+    "filedAt": "2026-12-29T23:12:04Z",
+    "resolvedAt": "2026-12-31T09:47:47Z"
   }
 ]
