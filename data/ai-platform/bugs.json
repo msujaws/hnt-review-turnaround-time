@@ -19,6 +19,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2008083,
+    "summary": "Intermittent TV browser/components/aiwindow/models/tests/browser/browser_getCurrentTabMetadata.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2025-12-31T07:59:15Z",
+    "resolvedAt": "2026-12-31T14:23:53Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2028611,
     "summary": "[Models] Evaluate exa.ai",
     "product": "Core",
@@ -91,12 +100,30 @@
   },
   {
     "source": "bugzilla",
+    "id": 2057240,
+    "summary": "Perma TV browser/components/aiwindow/models/tests/browser/browser_search_the_web.js  - single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-07-23T14:35:56Z",
+    "resolvedAt": "2026-12-31T14:22:06Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2062298,
     "summary": "NL add memory tool to support memory summary edits and deletion",
     "product": "Core",
     "component": "Machine Learning: General",
     "filedAt": "2026-08-10T15:31:05Z",
     "resolvedAt": "2026-12-17T21:54:36Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2065324,
+    "summary": "Intermittent TV browser/components/aiwindow/models/tests/browser/browser_conversation_starters.js | bound setupSemanticUrlResolutionTests - Uncaught exception in setup - Error: The object has been already finalized.",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-08-20T23:08:32Z",
+    "resolvedAt": "2026-12-31T14:24:37Z"
   },
   {
     "source": "bugzilla",
@@ -556,6 +583,15 @@
     "component": "Machine Learning: General",
     "filedAt": "2026-11-09T22:17:30Z",
     "resolvedAt": "2026-11-17T04:16:38Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2091160,
+    "summary": "SmartWindow onboarding: Use the ToU spotlight widget when the user is already authenticated",
+    "product": "Core",
+    "component": "Machine Learning: General",
+    "filedAt": "2026-11-09T23:21:43Z",
+    "resolvedAt": "2026-12-31T09:46:12Z"
   },
   {
     "source": "bugzilla",
@@ -1684,6 +1720,24 @@
   },
   {
     "source": "bugzilla",
+    "id": 2108439,
+    "summary": "Chat says care instructions are not on the page though a care section exists; returns generic instructions",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-12-21T20:02:13Z",
+    "resolvedAt": "2026-12-31T09:47:00Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2112362,
+    "summary": "maxRetries stomps on other engines invalidating requests",
+    "product": "Core",
+    "component": "Machine Learning: On Device",
+    "filedAt": "2026-12-30T15:57:03Z",
+    "resolvedAt": "2026-12-31T09:48:31Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 1972935,
     "summary": "include url for page prompts instead of sending page content",
     "product": "Core",
@@ -1798,6 +1852,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-03-13T04:14:57Z",
     "resolvedAt": "2026-12-09T09:31:08Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2023347,
+    "summary": "Intermittent TV browser/components/aiwindow/ui/test/browser/browser_aiwindow_smartbar_mentions.js | This test exceeded the timeout threshold. It should be rewritten or split up. If that's not possible, use requestLongerTimeout(N) - single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-03-14T12:07:24Z",
+    "resolvedAt": "2026-12-31T14:20:44Z"
   },
   {
     "source": "bugzilla",
@@ -4258,6 +4321,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2092649,
+    "summary": "Move the Action Strip prompt to Remote Settings",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-13T18:04:59Z",
+    "resolvedAt": "2026-12-31T09:46:14Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2092650,
     "summary": "record smart actions toolbar searches with their own search access point",
     "product": "Core",
@@ -4717,6 +4789,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2102099,
+    "summary": "send Smart Window lifecycle events that tests and features can wait for instead of polling",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-07T02:02:56Z",
+    "resolvedAt": "2026-12-30T20:44:18Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2103226,
     "summary": "Two similar images appear when creating a page with two text blocks and images",
     "product": "Core",
@@ -4816,6 +4897,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2104260,
+    "summary": "Allow checking off checklist items in Smart Page lists",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-11T01:43:58Z",
+    "resolvedAt": "2026-12-30T20:44:33Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2104519,
     "summary": "Reorder the Highlight to Search actions to Copy, Search, AI, then the three-dot menu",
     "product": "Core",
@@ -4903,6 +4993,15 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-12-14T08:57:42Z",
     "resolvedAt": "2026-12-15T12:39:26Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2105482,
+    "summary": "[Research][FE] Picking /research from the Smart Window command palette submits it without a topic",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-14T18:12:23Z",
+    "resolvedAt": "2026-12-31T09:46:41Z"
   },
   {
     "source": "bugzilla",
@@ -5005,6 +5104,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2107719,
+    "summary": "SFF: enable in classic experiment",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-18T23:28:00Z",
+    "resolvedAt": "2026-12-31T09:46:50Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2108372,
     "summary": "clicking actions on the Smart Window suggestions toolbar does nothing on Windows",
     "product": "Core",
@@ -5041,12 +5149,30 @@
   },
   {
     "source": "bugzilla",
+    "id": 2111134,
+    "summary": "Update the Smart Window Terms of Use modal to the final design and copy",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-27T20:38:05Z",
+    "resolvedAt": "2026-12-31T09:47:11Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2111175,
     "summary": "name the component that failed in smart window client_error events",
     "product": "Core",
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-12-27T23:00:51Z",
     "resolvedAt": "2026-12-29T05:04:12Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2111412,
+    "summary": "Different messages use the same Fluent id in browser/aiWindow.ftl and browser/newtab/onboarding.ftl",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-28T14:26:09Z",
+    "resolvedAt": "2026-12-31T09:47:16Z"
   },
   {
     "source": "bugzilla",
