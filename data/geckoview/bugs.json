@@ -136,15 +136,6 @@
   },
   {
     "source": "bugzilla",
-    "id": 1977950,
-    "summary": "Investigate whether we can define both android:isolatedProcess on GeckoChildProcessServices",
-    "product": "GeckoView",
-    "component": "General",
-    "filedAt": "2025-07-17T23:23:21Z",
-    "resolvedAt": "2026-10-02T14:53:40Z"
-  },
-  {
-    "source": "bugzilla",
     "id": 1980466,
     "summary": "Android 10 gv-junit failures: MediaSessionTest",
     "product": "GeckoView",
@@ -331,15 +322,6 @@
     "component": "Media",
     "filedAt": "2026-08-21T16:39:13Z",
     "resolvedAt": "2026-10-15T09:47:18Z"
-  },
-  {
-    "source": "bugzilla",
-    "id": 2067617,
-    "summary": "Forward shift+arrow selection intermittently reaches the Java InputConnection editable as a collapsed caret",
-    "product": "GeckoView",
-    "component": "IME",
-    "filedAt": "2026-08-31T01:05:01Z",
-    "resolvedAt": "2026-10-02T16:32:18Z"
   },
   {
     "source": "bugzilla",
@@ -1159,6 +1141,15 @@
     "component": "General",
     "filedAt": "2026-12-04T15:14:41Z",
     "resolvedAt": "2026-12-05T09:49:02Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2101747,
+    "summary": "Intermittent org.mozilla.geckoview.test.AccessibilityTest#testLiveRegion | single tracking bug",
+    "product": "GeckoView",
+    "component": "General",
+    "filedAt": "2026-12-04T23:33:41Z",
+    "resolvedAt": "2026-12-31T09:46:27Z"
   },
   {
     "source": "bugzilla",
