@@ -4411,6 +4411,15 @@
   },
   {
     "source": "bugzilla",
+    "id": 2093449,
+    "summary": "Security and privacy review of what Action Strip sends",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-11-16T15:21:19Z",
+    "resolvedAt": "2027-01-01T09:54:50Z"
+  },
+  {
+    "source": "bugzilla",
     "id": 2094298,
     "summary": "clean up Smart Window pref defaults and lazy getters for aiwindow AGENTS.md",
     "product": "Core",
@@ -5200,6 +5209,42 @@
     "component": "Machine Learning: Frontend",
     "filedAt": "2026-12-29T00:21:01Z",
     "resolvedAt": "2026-12-30T01:49:18Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2112101,
+    "summary": "High frequency [tier 2] browser/components/aiwindow/ui/test/browser/tasks/browser_research_notifications.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-30T06:15:41Z",
+    "resolvedAt": "2027-01-01T09:55:15Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2112105,
+    "summary": "Intermittent TV TEST-UNEXPECTED-FAIL | browser/components/aiwindow/ui/test/browser/smartformfill/telemetry/browser_smartwindow_smartformfill_telemetry_window_mode.js | Smart Form Fill window mode telemetry / records the window a fill's values were generat",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-30T06:30:16Z",
+    "resolvedAt": "2027-01-01T09:55:19Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2112373,
+    "summary": "[Research][FE] \"Manage in Tasks\" on the research notification bar needs two clicks to open the Tasks page",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-30T16:37:36Z",
+    "resolvedAt": "2026-12-31T21:40:30Z"
+  },
+  {
+    "source": "bugzilla",
+    "id": 2112793,
+    "summary": "Intermittent browser/components/aiwindow/ui/test/browser/smartformfill/browser_smartwindow_smartformfill_classic_window.js | single tracking bug",
+    "product": "Core",
+    "component": "Machine Learning: Frontend",
+    "filedAt": "2026-12-31T13:30:08Z",
+    "resolvedAt": "2027-01-01T11:12:13Z"
   },
   {
     "source": "bugzilla",
